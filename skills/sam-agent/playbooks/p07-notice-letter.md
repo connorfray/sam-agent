@@ -7,7 +7,7 @@ The user has decided not to renew (or to terminate) and wants the notice ready. 
 ## Gather
 
 1. The executed document that governs renewal: the section on term and renewal, the notice days, how notice must be given (mail, email, a portal) and the notice address or addresses.
-2. If the notice address lives only in the vendor's online terms, fetch the public page, save a dated copy in the drafts folder and mark the address `[Candidate]`: the version at signature may differ. If an email address is obscured on the page, read the raw page.
+2. If the notice address lives only in the vendor's online terms, fetch the public page (or read the saved copy the user points to) and save a dated copy in the drafts folder. Mark every address taken from it `[Candidate]` in the notes and in the final report, and say why: the version in force at signature may differ, especially when the page was updated after signature. If an email address is obscured on the page, read the raw page.
 3. Whether a reseller sits between the company and the vendor (doctrine point 13): renewal mechanics usually follow the vendor's terms, the transaction the reseller's.
 
 ## Compute
@@ -16,9 +16,20 @@ The user has decided not to renew (or to terminate) and wants the notice ready. 
 
 ## Write
 
-The letter, in the shape in [../reference/deliverables.md](../reference/deliverables.md): the intent not to renew, the section relied on, the effective date (the end of the current term), and a request for written confirmation of receipt and that no further charges will be billed. No reason is given while an exit is being evaluated.
+The letter, in the shape in [../reference/deliverables.md](../reference/deliverables.md). It must contain all of these:
 
-Timing advice in the notes: where email notice is allowed, send at least one business day before the deadline; where the contract names two routes, use both; keep the sent copy and the confirmation.
+1. The intent not to renew.
+2. The section relied on.
+3. The effective date (the end of the current term).
+4. A request that the vendor confirm in writing that it received the notice.
+5. A request that the vendor confirm in writing that no further charges will be billed after the effective date.
+
+No reason is given while an exit is being evaluated.
+
+Timing advice, in the notes and in the final report:
+- Send at least one business day before the deadline. With email notice, a cutoff time or a non-business day can push receipt to the next day.
+- When the contract or terms accept more than one route (email and courier, say), use every route, not one as a backup.
+- Keep the sent copy and the confirmation.
 
 ## Output
 

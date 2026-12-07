@@ -1,0 +1,40 @@
+To: legal@fernhollow.example
+Cc:
+Subject: Legal Notice: Non-renewal of Order Form FH-2210
+
+Courier copy to: Fernhollow Software, Inc., Attn: Legal Department, 1180 Harbor Street, Suite 400, Portland, OR 97209
+
+Larkfield Group gives notice that it will not renew Order Form FH-2210 for Fernhollow Forms, Business plan.
+
+This notice is given under Section 2 of Order Form FH-2210, dated February 20, 2025, and Section 14 of the Fernhollow Terms of Service.
+
+Order Form FH-2210 ends at the end of the current term on February 28, 2027. It will not renew after that date.
+
+Please confirm in writing that you received this notice.
+
+Please also confirm in writing that Fernhollow will bill no further charges after February 28, 2027.
+
+Thanks,
+Dana Whitlock
+SAM Lead, Larkfield Group
+500 West Monroe Street, Chicago, IL 60661
+
+---
+Notes for Dana (not part of the notice):
+
+Timing
+- Last day to send written non-renewal notice: 2026-12-30 (Wednesday), 23 days from 2026-12-07 [SAM Ask notice_deadline]. Without notice, the order renews on its own for one year from 2027-03-01 [Order FH-2210 p.2, Term 2].
+- Term end, which is also the effective date in the letter: 2027-02-28 [Order FH-2210 p.1].
+- Send by 2026-12-29 at the latest, and earlier is better because of the holiday week. Notice is effective when received, and an email received after 5:00 p.m. Pacific time or on a non-business day counts as received the next business day [Fernhollow Terms §14.1, §14.2, Candidate].
+- Use both routes, email and courier, the same day. Neither is a backup for the other.
+- Keep the sent email, the courier tracking receipt and Fernhollow's written confirmation.
+
+Addresses
+- Both notice addresses come from the saved Fernhollow Terms page, "Last updated: September 2, 2026" [Fernhollow Terms §14.2, §14.3, Candidate]. That update came after the order was signed on 2025-02-20, so the notice clause in force at signature may differ. The order form itself names no notice address [Order FH-2210 p.2, Term 3].
+- The email address is obscured on the page as "legal [at] fernhollow [dot] example"; it reads as legal@fernhollow.example. The subject line must contain "Legal Notice" [Fernhollow Terms §14.2].
+
+Do not disclose
+- No reason is given for leaving. Do not mention the move to another forms tool, its timing or its vendor, on this thread or anywhere Fernhollow will read it [Tracker FY27, Fernhollow Forms row, Notes].
+
+Thread
+- Send as a new email, not a reply on any existing thread with the account executive.

@@ -33,6 +33,8 @@ Notes for <user> (not sent):
 
 ## Check
 
+Every figure in the email, including the current price, each option, any cap and any total, appears in the notes with its source tag. Go through the email figure by figure and tick each one off against the notes.
+
 Run `style_check` in email mode on the whole draft. Fix every fail. Fix each warning or say in the notes why it stays. Run it again until there are 0 fails.
 
 ## Output

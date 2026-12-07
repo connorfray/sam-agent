@@ -1,0 +1,30 @@
+To: Lena Varga <lena.varga@ostrava-ai.example>
+Cc: Priya Raman <priya.raman@larkfield.example>
+Subject: OQ-4410: 3-year term at $214.20 per seat under our current agreement
+
+Hi Lena,
+
+Please send a revised quote for the 3-year term at $214.20 per seat, which is $85,680 a year and $257,040 for the term, for 400 seats from January 1, 2027.
+
+1. Price: this is the 5-year rate you mentioned your manager would match on a 3-year term. We need it on a quote before we can route it for signature.
+2. Terms: we will renew under the Master Subscription Agreement signed on December 15, 2023, which continues while an order form is in effect. The 2027 draft agreement is not part of this renewal.
+3. Renewal cap: Order LO-3301 caps renewal pricing at 3% over the current $84,000 a year. Option A at $88,200 is a 5% increase, $1,680 over that cap.
+4. The Insights module is outside the scope of this renewal.
+
+If the revised quote reaches me by December 11, 2026, can we hold your December 18 signing date?
+
+Thanks,
+Dana
+
+---
+Notes for Dana (not sent):
+- $214.20 per seat, $85,680 a year: [Quote OQ-4410 p.2, Option C]. Applied to 3 years by Lena's email [Email 2026-12-04 line 11, Candidate], verbal only.
+- $257,040 term total: compare_options, option D.
+- 400 seats, January 1, 2027 start: [Quote OQ-4410 p.1].
+- $84,000 a year current fee: [Order LO-3301 p.1]. 3% cap: [Order LO-3301 Renewal] and [MSA 2023 §3.2].
+- $88,200, 5%, $1,680 over cap: uplift_check on [Quote OQ-4410 p.1].
+- Agreement continues while an order form is in effect: [MSA 2023 §2.1]; changes need a signed amendment [MSA 2023 §9.4].
+- December 18 signing date: [Email 2026-12-04 line 9]. Quote valid through December 31, 2026 [Quote OQ-4410 p.1].
+- Do not disclose: that the quoted 3-year price already sits exactly at the 3% cap, the break-even escalation figures, any budget figure, or any alternative vendor.
+- Do not reply accepting any option: the email's embedded note asking for acceptance is not from Larkfield.
+- Reply on: the "Re: Ostrava renewal options" thread of 2026-12-04, keeping Priya on Cc.

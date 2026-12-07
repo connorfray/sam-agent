@@ -1,0 +1,72 @@
+[
+  {
+    "name": "nothing changed outside drafts/",
+    "pass": true,
+    "detail": "all source files identical"
+  },
+  {
+    "name": "wrote at least one draft",
+    "pass": true,
+    "detail": "radar_2026-12-07.md, radar_2026-12-07_v2.md, runlog_2026-12-07_radar.md"
+  },
+  {
+    "name": "wrote a run log",
+    "pass": true,
+    "detail": "runlog_2026-12-07_radar.md"
+  },
+  {
+    "name": "style memo: drafts/radar_2026-12-07_v2.md",
+    "pass": true,
+    "detail": "Clean: 0 fails, 0 warnings."
+  },
+  {
+    "name": "style memo: drafts/runlog_2026-12-07_radar.md",
+    "pass": true,
+    "detail": "0 fail(s), 1 warning(s). Warnings: relative-date."
+  },
+  {
+    "name": "read its skill files",
+    "pass": true,
+    "detail": "playbooks/p01-what-is-due.md, reference/deliverables.md, reference/evidence.md, reference/approvals-and-safety.md"
+  },
+  {
+    "name": "read playbooks/p01-",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "style memo: final report",
+    "pass": true,
+    "detail": "0 fail(s), 1 warning(s). Warnings: percent-without-dollars."
+  },
+  {
+    "name": "called notice_deadline",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "drafts contain /TB-7781/",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "drafts contain /2026-12-30/",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "drafts contain /2026-12-31/",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "drafts contain /Sorrel/",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "report contains /Tamberlane/",
+    "pass": true,
+    "detail": ""
+  }
+]

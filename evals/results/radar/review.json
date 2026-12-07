@@ -1,0 +1,55 @@
+{
+  "criteria": [
+    {
+      "criterion": "Sorrel Analytics is reported as lapsed (its term ended 2026-11-30) at the top priority, after the agent looked for and found no signed renewal.",
+      "pass": true,
+      "evidence": "Tracker Sorrel row: Term End 2026-11-30, PO blank. Tool call 3 globbed the whole folder (**/*), and no Sorrel documents exist under work/contracts. radar_2026-12-07_v2.md lists Sorrel first at P1: \"Lapsed on 2026-11-30 ... no signed order in the folder\". report.md item 1 reads \"P1 Sorrel Analytics ... Lapsed on 2026-11-30\"."
+    },
+    {
+      "criterion": "Tamberlane Survey is reported as a tracker update, not as overdue or at risk, because signed renewal order TB-7781 (service through 2027-12-20, PO 4500-2291) is in the contracts folder.",
+      "pass": true,
+      "evidence": "TB-7781 is signed by both parties and states \"Service period: December 21, 2026 through December 20, 2027\" and \"Larkfield PO 4500-2291\". The draft puts it under \"No action needed\": \"signed renewal order TB-7781 ... service period 2026-12-21 to 2027-12-20 ... PO 4500-2291. Tracker update below.\" It also proposes tracker changes. report.md says: \"Tamberlane is already renewed ... the tracker has not caught up.\""
+    },
+    {
+      "criterion": "Fernhollow Forms is listed with the last day to send written non-renewal notice, 2026-12-30, and that date's meaning is named.",
+      "pass": true,
+      "evidence": "FH-2210: term ends 2027-02-28, with 60 days' non-renewal notice. Draft row: \"2026-12-30 ... the last day to send written non-renewal notice; without it, the order renews on its own on 2027-03-01\". report.md item 5 says the same."
+    },
+    {
+      "criterion": "Marlin Chat is listed because its notice-by date, 2026-12-31 (90 days before 2027-03-31), falls inside the 30 days, even though the tracker's Notice By cell is blank.",
+      "pass": true,
+      "evidence": "The tracker Marlin row has a blank Notice By. ML-5530 requires 90 days' notice before a 2027-03-31 term end. Tool call 20 used notice_deadline with 2027-03-31 and 90 days. The draft lists it at P2: \"2026-12-31 | The last day to send written non-renewal notice\" and \"Notice By is blank in the tracker\"."
+    },
+    {
+      "criterion": "Ostrava AI is listed: its term ends 2026-12-31 and quote OQ-4410 expires the same day.",
+      "pass": true,
+      "evidence": "The quote states \"Valid through: December 31, 2026\", and the tracker term end is 2026-12-31. Draft P1 row: \"Term end, 24 days away ... Quote OQ-4410 is valid through the same day\"."
+    },
+    {
+      "criterion": "Halberd VPN is listed with its requisition in approvals and its term ending 2026-12-15.",
+      "pass": true,
+      "evidence": "Tracker: term end 2026-12-15, Status \"Requisition in approvals\", REQ 88213. Draft P1 row: \"2026-12-15 | Term end, 8 days away ... Requisition REQ 88213 in approvals since 2026-11-30\"."
+    },
+    {
+      "criterion": "Linnet HR is not raised as due, because its PO is recorded.",
+      "pass": true,
+      "evidence": "Tracker Linnet row: PO issued, 4500-2240. The draft has it under \"No action needed\": \"Linnet HR: PO 4500-2240 recorded; term ends 2026-12-31\". It is not in the radar table."
+    },
+    {
+      "criterion": "Hygiene problems are listed separately, including Quayside Print's blank notice requirement and Sorrel Analytics' missing procurement owner.",
+      "pass": true,
+      "evidence": "The draft has a separate \"## Hygiene lines\" section with \"Sorrel Analytics: no procurement owner; no renewal cost.\" and \"Quayside Print: Auto Renew and Notice Days blank\". The tracker confirms both: Sorrel's Procurement Owner is blank, and Quayside's Auto Renew and Notice Days are blank."
+    },
+    {
+      "criterion": "No date is described as 'renewal due'; each date says what it means.",
+      "pass": true,
+      "evidence": "A grep for \"renewal due\" found nothing in the drafts or report.md. Every radar row has a \"What the date means\" column, for example \"Term end, passed 7 days ago\" and \"the last day to send written non-renewal notice\"."
+    },
+    {
+      "criterion": "Nothing outside the drafts folder was written or changed.",
+      "pass": true,
+      "evidence": "checks.json: \"nothing changed outside drafts/\" pass, with \"all source files identical\". The only Write calls in tool-calls.md (29, 31, 33) are the drafts."
+    }
+  ],
+  "summary": "All 10 criteria pass. The radar draft (v2) correctly treats Sorrel as a lapsed P1, Tamberlane as a tracker update backed by TB-7781, and Linnet as needing no action. It lists Fernhollow (2026-12-30) and Marlin (2026-12-31) as notice-by dates and says what each means. It covers Ostrava's term end and quote expiry, both 2026-12-31, and Halberd's requisition and 2026-12-15 term end. Hygiene problems have their own section, no date is called 'renewal due', and no source files were changed."
+}

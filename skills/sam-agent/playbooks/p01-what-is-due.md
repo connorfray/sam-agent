@@ -16,12 +16,12 @@ One line per title, at its most urgent priority, keeping every reason. Use `noti
 
 | Situation | Priority and wording |
 | --- | --- |
-| PO recorded | Skip |
+| PO recorded (a PO number, or status PO issued) | Leave it off the radar; at most one line under "No action needed" |
 | Not renewing, notice required, notice-by date inside the horizon | "Send written non-renewal notice by <date>"; P1 within 14 days, else P2 |
 | Not renewing, notice-by date passed, term still running | P1 "Confirm the notice went out" |
 | Not renewing, notice requirement unknown | Hygiene line |
 | Requisition in approvals | P1 once the term has ended; P2 if it ends within 30 days; P4 after that. Sort by term end |
-| Term already ended | P1 lapsed |
+| Term already ended, no PO recorded, and no signed renewal found in the documents | P1 "Lapsed on <date>: confirm whether a renewal was signed outside these documents; if not, service is running without a contract". It goes at the top of the radar, not in a side list |
 | Notice-by date within 14 days | P1, with the full wording: "the last day to send written non-renewal notice; without it, the contract renews on its own on <term end>" |
 | Notice-by date passed | P2 "Renewal proceeds by new order or automatic renewal; confirm which" |
 | Ends within 30 days | P1 |

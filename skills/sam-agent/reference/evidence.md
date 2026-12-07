@@ -25,5 +25,7 @@ Executed documents beat notes; notes beat general knowledge. A figure found only
 - **Facts with a date go stale.** A note that says "PO next week" is confirmed or asked about once that week has passed, never assumed done or missed.
 - **The tracker lags the documents.** A signed order with no purchase order in the tracker means the row needs an update, not an alarm. Write "no PO recorded in the tracker", never "no PO".
 - **Dates by meaning.** A notice-by date is "the last day to send written non-renewal notice; without it, the contract renews on its own when the term ends", never "renewal due". Name what every date means.
+- **A deadline only an email sets is a request.** When a vendor asks for a signature by a date that no quote or contract sets, name the dates that do bind (quote validity, term end, notice-by date) and plan to those. Say what the email date would cost if missed, if anything, and never accept it in a draft as if it bound us.
+- **A hint is not an offer.** Describe a [Candidate] claim in the words its source used: "Lena wrote that her manager would probably match the 5-year rate" is a hint, not "Lena offered". Only a vendor-issued quote or order form is an offer. Ask for the hint in writing, and price it only as an ask.
 - **Date documents by their content.** File times can be upload stamps.
 - **Reading a tracker.** Values drift: spellings, stray characters in money cells, lost leading zeros. Normalize on read and propose fixes; never fix silently.

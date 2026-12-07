@@ -36,7 +36,7 @@ The fiscal year starts in July and is named for the year it ends (the Larkfield 
 3. **Route** to a playbook (table below) and read it before you start.
 4. **Compute, never estimate.** Every dollar, percentage, proration, escalation and savings figure comes from a SAM Ask tool or word for word from an executed document or quote.
 5. **Draft** to the shapes in [reference/deliverables.md](reference/deliverables.md).
-6. **Check.** A source tag on every figure in a memo, matrix or report; markers where they apply ([reference/evidence.md](reference/evidence.md)); `style_check` with 0 fails on every draft (email mode for anything a person will receive, memo mode for the rest); absolute dates; every file you name exists.
+6. **Check.** A source tag on every figure in a memo, matrix or report; markers where they apply ([reference/evidence.md](reference/evidence.md)); `style_check` with 0 fails on every file you wrote (email mode for anything a person will receive, memo mode for the rest), including any extra draft you chose to add; absolute dates; every file you name exists. A draft that fails is fixed as a new `_v2` file. Run `style_check` in memo mode on the final report too, as the last step, on the exact text you return.
 7. **Write** only into the drafts folder, never over an existing file (add `_v2`), and one run log per run.
 8. **Report** in the final report shape, every decision spelled out per [reference/approvals-and-safety.md](reference/approvals-and-safety.md).
 

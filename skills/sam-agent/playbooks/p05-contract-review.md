@@ -20,7 +20,27 @@ The user wants a vendor contract, order form, quote terms or a returned redline 
 
 ## Output
 
-A redline summary matrix in the drafts folder, `<vendor>_redline_matrix_<as-of date>.md`: #, Section, Vendor language (short quote), Proposed change, Type (Strike, Replace, Add, Accept, Accept with note), Rationale (names the house rule), Owner. Under it: required addenda, protections that must carry forward, items for legal, and the gates with their owners. Run `style_check` in memo mode.
+A redline summary matrix in the drafts folder, `<vendor>_redline_matrix_<as-of date>.md`, opening with one line: "A recommendation for Legal to review, not legal advice."
+
+The matrix has exactly these columns, one row per clause:
+
+| # | Section | Vendor language | Proposed change | Type | Rationale | Owner |
+| --- | --- | --- | --- | --- | --- | --- |
+
+- Vendor language is a short quote, word for word.
+- Proposed change is the replacement language or the strike, taken from the house position.
+- Type is one of Strike, Replace, Add, Accept, Accept with note.
+- Rationale names the house rule.
+- Owner comes from the scan.
+
+Under the matrix:
+
+1. Required addenda.
+2. Protections from earlier executed documents that must carry forward, each one named, with what the new document does to it.
+3. Items for Legal.
+4. Every gate `contract_scan` returned, by its id, with its owner and reason. Do not merge or drop gates.
+
+Run `style_check` in memo mode. A comparison table or a verdict does not replace the matrix; add them under it if they help.
 
 For new-purchase intake, lead with the gates: what approvals and documents the purchase needs before signature, and who owns each.
 

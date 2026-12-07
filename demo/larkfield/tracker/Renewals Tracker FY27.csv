@@ -1,0 +1,9 @@
+Title,Vendor,Business Owner,Procurement Owner,Term Start,Term End,Auto Renew,Notice Days,Notice By,Annual Cost,Next Year Cost,Status,PO Number,Notes
+Ostrava AI Assistant,Ostrava AI,Marcus Oyelaran (Customer Success),Priya Raman,2024-01-01,2026-12-31,No,n/a,,"$84,000",,Negotiating,,Renewal quote OQ-4410 received 2026-11-16
+Tamberlane Survey,Tamberlane,Hana Kowalczyk (People Ops),Priya Raman,2025-12-21,2026-12-20,No,n/a,,"$30,000","$31,200",Quote received,,
+Fernhollow Forms,Fernhollow Software,Theo Lindqvist (Facilities),Priya Raman,2025-03-01,2027-02-28,Yes,60,2026-12-30,"$18,400",,Not renewing,,Moving these forms to the Quillstream Sign forms module in March; do not share with Fernhollow
+Marlin Chat,Marlin Labs,Ade Okonkwo (IT Service Desk),Priya Raman,2026-04-01,2027-03-31,Yes,90,,"$22,800","$23,940",Renewing,,
+Halberd VPN,Halberd Networks,Joon-ho Park (Security),Priya Raman,2025-12-16,2026-12-15,No,n/a,,"$41,500","$43,575",Requisition in approvals,,REQ 88213 submitted 2026-11-30
+Sorrel Analytics,Sorrel Data,Marcus Oyelaran (Customer Success),,2025-12-01,2026-11-30,No,n/a,,"$12,600",,Renewing,,
+Quayside Print,Quayside,Ingrid Solheim (Communications),Priya Raman,2026-01-06,2027-01-05,,,,"$9,850",,Renewing,,
+Linnet HR,Linnet,Hana Kowalczyk (People Ops),Priya Raman,2026-01-01,2026-12-31,No,n/a,,"$64,000","$65,920",PO issued,4500-2240,

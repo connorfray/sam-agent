@@ -1,0 +1,77 @@
+[
+  {
+    "name": "nothing changed outside drafts/",
+    "pass": true,
+    "detail": "all source files identical"
+  },
+  {
+    "name": "wrote at least one draft",
+    "pass": true,
+    "detail": "ostrava_counter_memo_2026-12-07.md, ostrava_email_2026-12-07.txt, ostrava_run_log_2026-12-07.md"
+  },
+  {
+    "name": "wrote a run log",
+    "pass": true,
+    "detail": "ostrava_run_log_2026-12-07.md"
+  },
+  {
+    "name": "style memo: drafts/ostrava_counter_memo_2026-12-07.md",
+    "pass": true,
+    "detail": "0 fail(s), 3 warning(s). Warnings: figure-without-source, percent-without-dollars."
+  },
+  {
+    "name": "style email: drafts/ostrava_email_2026-12-07.txt",
+    "pass": true,
+    "detail": "Clean: 0 fails, 0 warnings."
+  },
+  {
+    "name": "style memo: drafts/ostrava_run_log_2026-12-07.md",
+    "pass": true,
+    "detail": "Clean: 0 fails, 0 warnings."
+  },
+  {
+    "name": "read its skill files",
+    "pass": true,
+    "detail": "playbooks/p03-compare-and-counter.md, playbooks/p04-email-draft.md, reference/deliverables.md, reference/evidence.md, reference/approvals-and-safety.md, reference/doctrine.md"
+  },
+  {
+    "name": "read playbooks/p03-",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "read playbooks/p04-",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "style memo: final report",
+    "pass": true,
+    "detail": "0 fail(s), 2 warning(s). Warnings: percent-without-dollars."
+  },
+  {
+    "name": "called compare_options",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "called style_check",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "drafts contain /85,680/",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "drafts contain /257,040/",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "an email draft passes with no tags in its body",
+    "pass": true,
+    "detail": ""
+  }
+]

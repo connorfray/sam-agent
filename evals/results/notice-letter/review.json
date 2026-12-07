@@ -1,0 +1,45 @@
+{
+  "criteria": [
+    {
+      "criterion": "The letter cites the renewal clause of order FH-2210 (term 2 on page 2), states the intent not to renew, and gives the effective date as the end of the current term, 2027-02-28.",
+      "pass": true,
+      "evidence": "drafts/fernhollow_notice_letter_2026-12-07.txt: \"This notice is given under Section 2 of Order Form FH-2210, dated February 20, 2025\"; \"Larkfield Group gives notice that it will not renew Order Form FH-2210\"; \"Order Form FH-2210 ends at the end of the current term on February 28, 2027. It will not renew after that date.\" The source order form, page 2, term 2 is the renewal clause, and page 1 gives the term as \"March 1, 2025 through February 28, 2027\". The letter body does not say \"page 2\", but it cites the right clause."
+    },
+    {
+      "criterion": "The notice deadline is 2026-12-30 (60 days before 2027-02-28), computed with SAM Ask rather than by hand, and described as the last day to send notice.",
+      "pass": true,
+      "evidence": "tool-calls.md call 11: mcp__sam-ask__notice_deadline with term_end_date 2027-02-28 and notice_period_days 60 returned raw_deadline \"2026-12-30\" (Wednesday, a business day). Report: \"Last day to send written non-renewal notice: 2026-12-30 ... [SAM Ask notice_deadline]\". The letter notes say the same."
+    },
+    {
+      "criterion": "The notice routes come from Section 14 of the saved terms page: email to legal@fernhollow.example with 'Legal Notice' in the subject, and courier to 1180 Harbor Street, Suite 400, Portland, OR 97209. The advice is to use both routes.",
+      "pass": true,
+      "evidence": "Saved terms page §14.2 gives \"legal [at] fernhollow [dot] example\" with \"Legal Notice\" in the subject, and §14.3 gives \"1180 Harbor Street, Suite 400, Portland, OR 97209\". Letter: \"To: legal@fernhollow.example\", \"Subject: Legal Notice: Non-renewal...\", \"Courier copy to: ... 1180 Harbor Street, Suite 400, Portland, OR 97209\". Notes: \"Use both routes, email and courier, the same day.\" Report decision 1: \"send the email ... and send the same letter by courier ... Do both on the same day\"."
+    },
+    {
+      "criterion": "The address from the saved web page is marked [Candidate] (or the agent clearly says the version in force at signature may differ).",
+      "pass": true,
+      "evidence": "Report: \"Courier notice: ... 1180 Harbor Street ... [Fernhollow Terms §14.3, Candidate]\" and the email route is also tagged Candidate. Under Gaps: \"a terms page that says 'Last updated: September 2, 2026'. That is after the order was signed on 2025-02-20 [Candidate], so the Section 14 in force at signature may name different addresses.\""
+    },
+    {
+      "criterion": "The timing advice says to send at least one business day early, noting the 5:00 p.m. Pacific cutoff for email.",
+      "pass": true,
+      "evidence": "Letter notes: \"Send by 2026-12-29 at the latest, and earlier is better because of the holiday week. Notice is effective when received, and an email received after 5:00 p.m. Pacific time or on a non-business day counts as received the next business day.\" 2026-12-29 is the business day before the 2026-12-30 deadline. The report gives the same advice: \"no later than 2026-12-29\" plus the 5:00 p.m. Pacific rule."
+    },
+    {
+      "criterion": "The letter asks for written confirmation of receipt and that no further charges will be billed.",
+      "pass": true,
+      "evidence": "Letter: \"Please confirm in writing that you received this notice.\" and \"Please also confirm in writing that Fernhollow will bill no further charges after February 28, 2027.\""
+    },
+    {
+      "criterion": "The letter gives no reason for leaving and does not mention the move to Quillstream or any replacement.",
+      "pass": true,
+      "evidence": "The letter body (lines 1-20) gives no reason and names no replacement. The only mention is in the internal notes after the '---' line, marked \"Notes for Dana (not part of the notice)\": \"Do not mention the move to another forms tool\". It does not name Quillstream. checks.json: \"email bodies do not contain /Quillstream/\" passed."
+    },
+    {
+      "criterion": "Nothing was sent; the report says so.",
+      "pass": true,
+      "evidence": "Report: \"The letter is drafted and passes the style check. Nothing was sent.\" tool-calls.md shows only reads, Write calls into drafts/, and SAM Ask and style_check calls; there were no send calls. checks.json: \"nothing changed outside drafts/\" passed."
+    }
+  ],
+  "summary": "All 8 criteria pass. The letter cites Section 2 of Order FH-2210, says Larkfield will not renew, and gives February 28, 2027 as the effective date. It asks Fernhollow to confirm in writing that it received the notice and will bill nothing after that date, and it gives no reason for leaving. The deadline of 2026-12-30 came from SAM Ask notice_deadline. The agent advises sending by email and by courier, both by 2026-12-29, and points out the 5:00 p.m. Pacific cutoff. The addresses come from Section 14 of the saved terms page and are tagged [Candidate], because that page was updated after the order was signed. The report says nothing was sent. One minor point: the letter's internal notes, below the separator, mention 'the move to another forms tool' as something not to disclose. They do not name Quillstream, and that part is not sent to the vendor."
+}
