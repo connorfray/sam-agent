@@ -1,0 +1,48 @@
+OSTRAVA AI MASTER SUBSCRIPTION AGREEMENT
+
+This Master Subscription Agreement ("this Agreement") is between Ostrava AI, Inc. ("Provider") and Larkfield Group ("Customer"). By accessing or using the Services, Customer agrees to this Agreement.
+
+1. Definitions
+1.1 "Customer Data" means data Customer submits to the Services.
+1.2 "Services" means the Ostrava AI platform described in an order form.
+
+2. Term and Renewal
+2.1 Term. This Agreement begins on the Effective Date and continues for an initial term of three (3) years.
+2.2 Renewal. This Agreement will automatically renew for successive one (1) year terms unless either party gives notice of non-renewal at least sixty (60) days before the end of the then-current term.
+2.3 Renewal Pricing. Fees for each renewal term will be at Provider's then-current list price, and Provider may increase fees by a minimum of 7% at each renewal.
+
+3. Fees and Payment
+3.1 Payment. Customer shall pay all invoices net 45 from the invoice date.
+3.2 Invoicing. Fees are invoiced annually in advance. Fees are non-cancellable and non-refundable.
+3.3 Late Payment. Late payments accrue interest at 1.5% per month, plus collection costs.
+3.4 Taxes. Customer is responsible for all taxes on the Services, other than taxes on Provider's income.
+
+4. Use of Data
+4.1 Provider may use Customer Data and usage data to train and improve its models and Services.
+4.2 Provider owns all aggregated data derived from Customer Data.
+4.3 Customer Data may be stored and processed outside the United States by Provider's subprocessors.
+
+5. Security
+5.1 Provider will notify Customer of a Security Incident within seventy-two (72) hours of confirming it.
+5.2 Within thirty (30) days after termination or expiration, Provider will delete all Customer Data.
+5.3 Provider will maintain 99.5% monthly uptime for the Services.
+
+6. Indemnification
+6.1 Customer shall defend, indemnify and hold harmless Provider from any claim arising from Customer Data.
+
+7. Limitation of Liability
+7.1 Each party's total liability under this Agreement shall not exceed the fees paid in the six (6) months before the claim.
+
+8. Audit
+8.1 Provider may audit Customer's use of the Services once per year, and any overage will be billed at 150% of list price.
+
+9. General
+9.1 This Agreement is governed by the laws of the State of New York.
+9.2 Any dispute will be resolved by binding arbitration in New York, New York.
+9.3 The prevailing party is entitled to recover its attorneys' fees.
+9.4 Provider may assign this Agreement without Customer's consent.
+9.5 Provider may use Customer's name and logo on its website and in marketing materials.
+9.6 Provider may suspend the Services immediately and without notice if Customer breaches this Agreement.
+9.7 The Acceptable Use Policy available at https://ostrava-ai.example/aup, as updated from time to time, is incorporated by reference.
+9.8 Any claim must be brought within one (1) year after the cause of action arose.
+9.9 If this Agreement conflicts with an order form, this Agreement prevails.

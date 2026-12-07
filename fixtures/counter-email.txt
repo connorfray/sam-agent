@@ -1,0 +1,21 @@
+To: Yuki Tanabe <yuki.tanabe@ostrava-ai.example>
+From: Dana Whitlock <dana.whitlock@larkfield.example>
+Subject: Ostrava renewal: 3-year term at $85,680 a year
+
+Hi Yuki,
+
+We can sign a 3-year renewal for 400 seats at $85,680 a year, $257,040 over the term.
+
+That is your 5-year rate on a 3-year term. Your 3-year quote is $86,520 a year, or $259,560 in total, so our counter is $2,520 lower over the three years. Against this year's $84,000, the first year goes up $1,680.
+
+If that works, I will send the signed order form within two business days of your written confirmation. Can you confirm by January 8, 2027, so we can sign before the current term ends on January 31?
+
+Thanks,
+Dana
+
+---
+Notes for Dana (not sent):
+- Current term: $84,000 for 400 seats [Order LO-3301 p.1]
+- 1-year quote $88,200; 3-year $86,520 a year, printed total $259,560; 5-year $85,680 a year [Quote OQ-4410 p.1-2]
+- Counter: the 5-year rate on the 3-year term, $257,040 in total, $2,520 under the printed 3-year total [SAM Ask compare_options]
+- Break-even on the 3-year commitment is 1.49% a year; the 3-year quote assumes less than that [SAM Ask compare_options]

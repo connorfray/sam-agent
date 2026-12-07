@@ -1,0 +1,31 @@
+{
+  "name": "sam-agent",
+  "version": "0.1.0",
+  "description": "SAM Agent: a negotiation and renewals agent for software asset management, with a plain-English style check and contract triage driven by a house positions file. Fictional company data only.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "main": "dist/index.js",
+  "bin": {
+    "sam-agent-checks": "dist/cli.js"
+  },
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.test.json",
+    "test": "node --test \"test/**/*.test.ts\"",
+    "start": "node dist/index.js",
+    "check": "node src/cli.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "^2.4.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "^2.4.0",
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2"
+  }
+}
