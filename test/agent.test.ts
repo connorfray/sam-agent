@@ -87,10 +87,10 @@ describe("agent text", () => {
     }
   });
 
-  test("the skill routes to all ten playbooks", () => {
+  test("the skill routes to all eleven playbooks", () => {
     const skill = read(`${skillDir}/SKILL.md`);
     for (const p of PLAYBOOKS) assert.ok(skill.includes(`playbooks/${p.file}`), p.file);
-    assert.equal(readdirSync(join(root, skillDir, "playbooks")).length, 10);
+    assert.equal(readdirSync(join(root, skillDir, "playbooks")).length, 11);
   });
 
   test("agent and skill frontmatter", () => {

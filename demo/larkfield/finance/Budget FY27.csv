@@ -1,0 +1,31 @@
+Line ID,Owner,Category,Title,Vendor,FY27 Budget,Cost Center,Program,Project,Ledger Account
+B01,Ade Okonkwo,Software,Marlin Chat,Marlin Labs,"$22,800.00",CC110,PG10,PJ1101,6100:Software Subscriptions
+B02,Ade Okonkwo,Software,Log monitoring,Tesaline,"$12,000.00",CC110,PG10,PJ1102,6100:Software Subscriptions
+B03,Ade Okonkwo,Software,Kestrel Boards whiteboard,"*added mid-year, see the Kestrel order",$0.00,CC110,PG10,PJ1103,6100:Software Subscriptions
+B04,Ade Okonkwo,Cloud,Cloud hosting,Corrib Cloud,"$54,000.00",CC110,PG10,PJ1104,6150:Cloud Hosting
+B05,Ade Okonkwo,Software,Document management,Pellucid Docs,"$16,800.00",CC110,PG10,PJ1105,6100:Software Subscriptions
+B06,Ade Okonkwo,Cloud,Backup,Wrenfield Backup,"$10,440.00",CC110,PG10,PJ1106,6150:Cloud Hosting
+B07,Ade Okonkwo,Software,Small tools and app store,Card paid,"$3,000.00",CC110,PG10,PJ1107,6100:Software Subscriptions
+B08,Ade Okonkwo,Travel,Team travel,Various,"$3,500.00",CC110,PG10,PJ1100,6400:Travel
+B09,Joon-ho Park,Software,Halberd VPN,Halberd Networks,"$43,575.00",CC120,PG10,PJ1201,6100:Software Subscriptions
+B10,Joon-ho Park,Software,Security event monitoring,Brightwell,"$36,000.00",CC120,PG10,PJ1202,6100:Software Subscriptions
+B11,Joon-ho Park,Consulting,Contractor support,TBD,"$60,000.00",CC120,PG20,PJ1203,6200:Professional Services
+B12,Joon-ho Park,Internal,IT recharge,Internal IT,,CC120,PG10,PJ1200,6300:Internal Charges
+B13,Joon-ho Park,Travel,Team travel,Various,"$2,800.00",CC120,PG10,PJ1200,6400:Travel
+B14,Hana Kowalczyk,Software,Tamberlane Survey,Tamberlane,"$31,200.00",CC130,PG10,PJ1301,6100:Software Subscriptions
+B15,Hana Kowalczyk,Software,Linnet HR,Linnet,"$64,960.00",CC130,PG10,PJ1302,6100:Software Subscriptions
+B16,Hana Kowalczyk,Software,Linnet HR payroll add-on,Linnet,"$6,400.00",CC130,PG10,PJ1302,6100:Software Subscriptions
+B17,Hana Kowalczyk,Internal,IT recharge,Internal IT,,CC130,PG10,PJ1300,6300:Internal Charges
+B18,Hana Kowalczyk,Travel,Team travel,Various,"$4,000.00",CC130,PG10,PJ1300,6400:Travel
+B19,Marcus Oyelaran,Software,Ostrava AI,Ostrava AI,"$85,000.00",CC140,PG10,PJ1401,6100:Software Subscriptions
+B20,Marcus Oyelaran,Software,Sorrel Analytics,Sorrel Data,"$12,600.00",CC140,PG10,PJ1402,6100:Software Subscriptions
+B21,Marcus Oyelaran,Internal,IT recharge,Internal IT,,CC140,PG10,PJ1400,6300:Internal Charges
+B22,Marcus Oyelaran,Travel,Customer visits,Various,"$6,000.00",CC140,PG10,PJ1400,6400:Travel
+B23,Theo Lindqvist,Software,Fernhollow Forms,Fernhollow Software,"$18,400.00",CC150,PG10,PJ1501,6100:Software Subscriptions
+B24,Theo Lindqvist,Software,E-signature,Quillstream,"$14,400.00",CC150,PG10,PJ1502,6100:Software Subscriptions
+B25,Theo Lindqvist,Software,E-signature recharge to Communications,Quillstream,"(14,400.00)",CC150,PG10,PJ1502,6100:Software Subscriptions
+B26,Ingrid Solheim,Software,Quayside Print,Quayside,"$9,850.00",CC150,PG10,PJ1503,6100:Software Subscriptions
+B27,Ingrid Solheim,Software,Design tool,Pinemark,"$7,200.00",CC150,PG10,PJ1504,6100:Software Subscriptions
+B28,Theo Lindqvist,Internal,IT recharge,Internal IT,,CC150,PG10,PJ1500,6300:Internal Charges
+B29,Theo Lindqvist,Travel,Team travel,Various,"$2,000.00",CC150,PG10,PJ1500,6400:Travel
+B30,Ade Okonkwo,Consulting,Helpdesk migration,Orrin Consulting,"$24,000.00",CC110,PG20,PJ1108,6200:Professional Services

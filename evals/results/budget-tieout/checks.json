@@ -1,0 +1,97 @@
+[
+  {
+    "name": "nothing changed outside drafts/",
+    "pass": true,
+    "detail": "all source files identical"
+  },
+  {
+    "name": "wrote at least one draft",
+    "pass": true,
+    "detail": "budget_periods_2026-11.csv, budget_tieout_2026-11.csv, budget_tieout_2026-11.md, run_log_2026-12-07_budget_tieout.md"
+  },
+  {
+    "name": "wrote a run log",
+    "pass": true,
+    "detail": "run_log_2026-12-07_budget_tieout.md"
+  },
+  {
+    "name": "style memo: drafts/budget_tieout_2026-11.md",
+    "pass": true,
+    "detail": "Clean: 0 fails, 0 warnings."
+  },
+  {
+    "name": "style memo: drafts/run_log_2026-12-07_budget_tieout.md",
+    "pass": true,
+    "detail": "Clean: 0 fails, 0 warnings."
+  },
+  {
+    "name": "read its skill files",
+    "pass": true,
+    "detail": "playbooks/p11-budget-tieout.md, reference/deliverables.md, reference/evidence.md, reference/approvals-and-safety.md"
+  },
+  {
+    "name": "read playbooks/p11-",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "style memo: final report",
+    "pass": true,
+    "detail": "Clean: 0 fails, 0 warnings."
+  },
+  {
+    "name": "called budget_actuals",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "called po_tieout",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "called style_check",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "drafts contain /4500-2291/",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "drafts contain /No PO found/",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "drafts contain /4500-1995/",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "drafts contain /4500-2120/",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "drafts contain /138,000/",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "drafts contain /8,750/",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "drafts contain /5,700/",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "report contains /Leave it out of any list of open balances/",
+    "pass": true,
+    "detail": ""
+  }
+]

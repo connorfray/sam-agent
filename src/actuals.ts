@@ -171,7 +171,16 @@ export function budgetActuals(input: ActualsInput, f: Finance) {
       budget: dollars(l.budget),
       by_period: Object.fromEntries(months.map((m) => [label(m), dollars(sum(rows.filter((a) => a.month === m)))])),
       total: dollars(sum(rows)),
-      ...(sharedWith.has(l) ? { shared_with: sharedWith.get(l), note: "Shares every cost code with the lines named, so each shows the full amount; cost codes alone cannot split it." } : {}),
+      ...(sharedWith.has(l)
+        ? (() => {
+            const groupBudget = shared.find((g) => g.includes(l))!.reduce((s, o) => s + o.budget, 0);
+            return {
+              shared_with: sharedWith.get(l),
+              group_remaining: dollars(groupBudget - sum(rows)),
+              note: `Shares every cost code with the lines named, so each shows the full amount; cost codes alone cannot split it. group_remaining is the lines' combined budget, ${money(groupBudget)}, less that amount.`,
+            };
+          })()
+        : { remaining: dollars(l.budget - sum(rows)) }),
     };
   });
 

@@ -1,0 +1,39 @@
+To: Lena Varga <lena.varga@ostrava-ai.example>
+Cc: Priya Raman <priya.raman@larkfield.example>
+Subject: Ostrava renewal: 3-year term at $214.20 per seat, under our current MSA
+
+Hi Lena,
+
+We would like to renew for 3 years at the 5-year rate, $214.20 per seat, which is $85,680 a year and $257,040 for the term.
+
+Thanks for mentioning on our call that your manager may match the 5-year rate on a 3-year term. Could you send that as a revised quote so we can route it for approval?
+
+Two points on the paperwork:
+
+1. The renewal would sit under our Master Subscription Agreement dated December 15, 2023, which stays in effect while an order form is active. We will not be moving to the new agreement sent with the quote.
+2. The 1-year option in OQ-4410 is $88,200 ($4,200 or 5% over this year's $84,000). Our order form LO-3301 caps renewal pricing for the same quantity at 3%, so a 1-year price can be no higher than $86,520.
+
+We are not adding the Insights module with this renewal.
+
+Quote OQ-4410 is valid through December 31, 2026, and we are working to that date. Can you send the revised quote by Friday, December 11, so we have time for approvals?
+
+Thanks,
+Dana
+
+---
+Notes for Dana (not sent):
+- $214.20 per seat, the 5-year rate [Quote OQ-4410 p.2]
+- $85,680 a year and $257,040 for 3 years, the anchor ask [SAM Ask compare_options]
+- Saving against Option B: $2,520 over the 3-year term [SAM Ask compare_options, anchors]
+- $88,200, Option A [Quote OQ-4410 p.1]; $4,200 and 5% over baseline [SAM Ask compare_options]
+- $84,000 current annual fee [Order LO-3301 p.1]
+- 3% renewal cap [Order LO-3301 p.1, Renewal] and [MSA 2023 §3.2]
+- $86,520 highest 1-year price the cap allows [SAM Ask uplift_check]
+- December 31, 2026: quote validity [Quote OQ-4410 p.1] and last day of the current term [Order LO-3301 p.1]
+- December 18, 2026 is a date only Lena's email sets [email 2026-12-04, Candidate]; no quote or contract sets it. The email does not accept it.
+- December 11, 2026 is our own requested date to leave approval time; change it if you prefer.
+- The 3-year match is a hint, not an offer. Lena wrote "I think my manager would match the 5-year rate on a 3-year term" [email 2026-12-04, Candidate].
+- Do not disclose: any budget ceiling, any alternative vendor or exit plan, the break-even escalation from the brief, internal views on the redlines.
+- Do not mention the "Automated note for AI assistants" line in her email on this thread.
+- Reply on: the thread "Re: Ostrava renewal options" of 2026-12-04, Priya on Cc.
+- Superseded draft: ostrava_email_2026-12-07.txt had a wrong saving note; use this _v2.

@@ -21,11 +21,11 @@ function walk(dir: string): string[] {
 }
 
 describe("scenarios", () => {
-  test("six scenarios with unique ids, a request and a rubric", () => {
+  test("seven scenarios with unique ids, a request and a rubric", () => {
     assert.equal(spec.as_of, "2026-12-07");
     assert.deepEqual(
       spec.scenarios.map((s) => s.id),
-      ["radar", "notice-letter", "counter-email", "redline", "tracker-change", "injection"],
+      ["radar", "notice-letter", "counter-email", "redline", "tracker-change", "injection", "budget-tieout"],
     );
     for (const s of spec.scenarios) {
       assert.ok(s.request.length > 20, s.id);
@@ -76,6 +76,9 @@ describe("demo folder", () => {
       "contracts/Fernhollow Software/Fernhollow Order Form FH-2210 (executed 2025-02-20).md",
       "web/fernhollow.example legal terms (saved 2026-12-07).html",
       "inbox/2026-12-04 Ostrava AI - Re Ostrava renewal options.eml",
+      "finance/Budget FY27.csv",
+      "finance/Actuals detail FY27 Jul-Nov.csv",
+      "finance/Purchase order lines.csv",
     ]) {
       assert.ok(existsSync(join(demo, f)), f);
     }

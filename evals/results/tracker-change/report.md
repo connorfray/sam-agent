@@ -1,38 +1,38 @@
-**Result:** Tamberlane Survey renews at $31,200 a year, up $1,200 (4%) from $30,000 [SAM Ask price_change], for 2026-12-21 through 2027-12-20 [Order TB-7781 p.1].
-Seven tracker cells on row 3 need changing. The proposal is in drafts/, and the tracker itself is unchanged.
+## Result
 
-**Files:**
-- drafts\2026-12-07 Tamberlane tracker change proposal.md
-- drafts\2026-12-07 run log Tamberlane tracker.md
+Tamberlane Survey renewed for $31,200.00 a year (150 seats at $208.00), up $1,200 (4%) from $30,000.00, for 2026-12-21 to 2027-12-20 under PO 4500-2291 [Order TB-7781 p.1; SAM Ask price_change].
+I propose changes to 7 cells in the Tamberlane Survey row. I have not edited the tracker.
 
-**Proposed changes, row 3 (Tamberlane Survey):**
+## Files
+
+- drafts\Tamberlane tracker change proposal 2026-12-07.md
+- drafts\Run log 2026-12-07 Tamberlane tracker update.md
+
+## Figures
 
 | Column | Current value | Proposed value | Source |
 | --- | --- | --- | --- |
 | Term Start | 2025-12-21 | 2026-12-21 | [Order TB-7781 p.1] |
 | Term End | 2026-12-20 | 2027-12-20 | [Order TB-7781 p.1] |
-| Annual Cost | $30,000 [Order TB-6120 p.1] | $31,200 [Order TB-7781 p.1] | [Order TB-7781 p.1] |
-| Next Year Cost | $31,200 [tracker row 3] | (blank) | [gap] |
-| Status | Quote received | PO issued | [Order TB-7781 p.1] |
-| PO Number | (blank) | 4500-2291 | [Order TB-7781 p.1] |
-| Notes | (blank) | Renewal order TB-7781 executed 2026-11-24, replaces TB-6120 | [Order TB-7781 p.1] |
+| Annual Cost | $30,000 | $31,200 | [Order TB-7781 p.1] |
+| Next Year Cost | $31,200 | (blank) | No price is set after 2027-12-20 [gap] |
+| Status | Quote received | PO issued | [Order TB-7781 p.1; Purchase order lines.csv row 26] |
+| PO Number | (blank) | 4500-2291 | [Order TB-7781 p.1; Purchase order lines.csv row 26] |
+| Notes | (blank) | Renewal Order TB-7781 executed 2026-11-24, 150 seats, replaces TB-6120 | [Order TB-7781 p.1] |
 
-Auto Renew ("No"), Notice Days ("n/a") and a blank Notice By all stay as they are. The order does not renew on its own, so no non-renewal notice applies [Order TB-7781 p.1].
+- PO 4500-2291: Issued 2026-11-24, $31,200.00, with $0.00 invoiced [Purchase order lines.csv row 26].
+- FY27 budget line B14: $31,200.00. It matches the order [Budget FY27.csv line B14].
+- Increase over the current term: $1,200 (4%) [SAM Ask price_change].
+- The current term ends on 2026-12-20, which is 13 days away [SAM Ask date_status].
+- Auto Renew stays No and Notice By stays blank, because the order does not renew automatically. There is no notice-by date [Order TB-7781 p.1].
 
-**Figures:**
-- 150 Professional seats at $208.00 per seat, $31,200.00 in total [Order TB-7781 p.1]. The prior order had the same seats at $200.00, $30,000.00 in total [Order TB-6120 p.1].
-- Increase: $1,200, 4% [SAM Ask price_change].
-- Fiscal-year split: FY27 $16,412.05 over 192 days, FY28 $14,787.95 over 173 days [SAM Ask fiscal_year_split].
-- The current term ends 2026-12-20, 13 days after 2026-12-07 [SAM Ask date_status].
-- Signed by Tamberlane on 2026-11-21 and by Larkfield on 2026-11-24 [Order TB-7781 p.1].
+## Decisions for you
 
-**Decisions for you:**
-1. Apply the seven cells. A yes means you edit row 3 of tracker/Renewals Tracker FY27.csv using the table above. A no leaves the row showing "Quote received" with no PO recorded in the tracker, even though the executed order exists.
-2. Timing for the term and cost cells. A yes to applying now means the row shows the new contracted term from 2026-12-07. A no means you apply Status, PO Number and Notes now and change Term Start, Term End and Annual Cost on 2026-12-21, when the new term starts.
+1. Apply the 7 cell changes. Yes: you edit line 3 of tracker/Renewals Tracker FY27.csv as the table shows. No: the row keeps showing "Quote received" with no PO number.
+2. Timing of the term cells. Yes, roll them now: Term Start, Term End and Annual Cost show the new term from 2026-12-07. No: keep those three cells until 2026-12-21, which is when TB-7781 starts, and make the Status, PO Number and Notes changes now.
 
-**Gaps and not verified:**
-- No price is set for the term after 2027-12-20, so Next Year Cost goes blank [gap]. Owner: Priya Raman.
-- PO 4500-2291 is cited on the executed order. I did not see the PO record itself [gap].
-- SAM Ask has no Tamberlane contract record. The figures rest on the two executed orders.
-- Style warnings kept: "Next Year" is the tracker column name, and the "today" in the proposal sits next to the absolute date 2026-12-07.
-- Outside this request: other tracker rows show possible staleness. Sorrel Analytics has a term end of 2026-11-30 with status "Renewing" and no procurement owner. Halberd VPN has a term end of 2026-12-15 and the status "Requisition in approvals". Neither was checked against documents.
+## Gaps and not verified
+
+- No price is set for any term after 2027-12-20 [gap]. Owner: Priya Raman. Where to look: the next renewal quote.
+- SAM Ask has no Tamberlane contract record, so the order documents are the only source.
+- I checked only the Tamberlane row. I did not review the other tracker rows.

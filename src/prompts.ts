@@ -1,5 +1,5 @@
 /**
- * The ten playbooks as MCP prompts, for clients without Claude Code skills (Claude Desktop and others).
+ * The eleven playbooks as MCP prompts, for clients without Claude Code skills (Claude Desktop and others).
  * Each prompt carries the agent's rules, one playbook and the deliverable shapes, read from the same
  * Markdown files the Claude Code skill uses, so there is one copy of the text.
  */
@@ -29,6 +29,7 @@ export const PLAYBOOKS: Playbook[] = [
   { name: "invoice_dispute", file: "p08-invoice-dispute.md", title: "Invoice dispute", description: "Timeline, recomputed invoice, open items and an escalation ladder." },
   { name: "meeting_prep", file: "p09-meeting-prep.md", title: "Meeting prep", description: "One page: five facts, unit-price breakdown, goals, ten questions, do-not-disclose list." },
   { name: "executive_summary", file: "p10-executive-summary.md", title: "Executive summary", description: "Background, challenges, actions, and cost avoidance, savings and value add." },
+  { name: "budget_tieout", file: "p11-budget-tieout.md", title: "Budget tie-out", description: "Actuals by budget line and period, purchase orders matched to budget lines, and the open money no line explains." },
 ];
 
 /** The agent's rules from agents/sam-agent.md, without the frontmatter and the Claude Code skill loading step. */
@@ -49,7 +50,7 @@ export function playbookText(file: string): string {
 export function promptText(p: Playbook, request?: string, asOf?: string): string {
   const parts = [
     agentRules(),
-    "The ten playbooks normally point to reference files; in this prompt the deliverable shapes follow the playbook.",
+    "The playbooks normally point to reference files; in this prompt the deliverable shapes follow the playbook.",
     playbookText(p.file),
     read("skills/sam-agent/reference/deliverables.md").trim(),
     `As-of date: ${asOf?.trim() || "today"}.`,

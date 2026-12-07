@@ -132,6 +132,14 @@ export function poTieout(input: TieoutInput, f: Finance) {
   const usableVendor = (v: string) => v.trim() !== "" && !v.trim().startsWith(f.vendor_note_prefix) && !notes.has(v.trim().toUpperCase());
   const invoicedOn = (line: BudgetLine, po: string) => actuals.filter((a) => a.pos.includes(po) && onLine(line, a)).reduce((s, a) => s + a.net, 0);
 
+  /** The PO lines whose service overlaps the fiscal year. */
+  const inYear = (lines: PoLine[]) => lines.filter((l) => overlaps(l.service_start, l.service_end, fy.start, fy.end));
+  /** The last service day the PO's fiscal-year lines cover, or null when no line has dates. */
+  const coveredThrough = (lines: PoLine[]): string | null => {
+    const ends = inYear(lines).map((l) => l.service_end).filter((d): d is string => d !== null).sort();
+    return ends[ends.length - 1] ?? null;
+  };
+
   type Row = ReturnType<typeof tieLine>;
 
   function tieLine(line: BudgetLine) {
@@ -155,13 +163,14 @@ export function poTieout(input: TieoutInput, f: Finance) {
         status,
         suggested_po: chosen?.po.po ?? null,
         supplier: chosen?.po.supplier ?? null,
-        description: onCc[0]?.description ?? null,
+        description: chosen ? (inYear(onCc).length ? inYear(onCc) : onCc).map((l) => l.description).join("; ") : null,
         po_date: chosen?.po.po_date ?? null,
         service_start: starts[0] ?? null,
         service_end: ends[ends.length - 1] ?? null,
         po_total: chosen ? dollars(chosen.po.po_total) : null,
         amount_on_cost_center: chosen ? dollars(onCc.reduce((s, l) => s + l.line_amount, 0)) : null,
-        lines_in_fiscal_year: chosen ? onCc.filter((l) => overlaps(l.service_start, l.service_end, fy.start, fy.end)).length : null,
+        lines_in_fiscal_year: chosen ? inYear(onCc).length : null,
+        covered_through: chosen ? coveredThrough(onCc) : null,
         open_on_cost_center: chosen ? dollars(onCc.reduce((s, l) => s + l.open_amount, 0)) : null,
         invoiced_to_date: chosen && chosen.po.invoiced_total !== null ? dollars(chosen.po.invoiced_total) : null,
         invoiced_this_year_on_line: chosen ? dollars(chosen.invoiced_on_line) : null,
@@ -255,6 +264,9 @@ export function poTieout(input: TieoutInput, f: Finance) {
           ? `within ${f.matching.budget_band_percent}% of the budget`
           : `not within ${f.matching.budget_band_percent}% of the budget`,
     );
+    const through = coveredThrough(chosen.lines_on_cc);
+    if (!inYear(chosen.lines_on_cc).length) parts.push(`no line of this PO covers service in the fiscal year (${fy.start} to ${fy.end})`);
+    else if (through !== null && through < fy.end) parts.push(`it covers service through ${through}; the fiscal year runs to ${fy.end}, so the rest of the year needs a renewal or a new PO`);
     const alsoInvoiced = others.filter((c) => c.invoiced_on_line !== 0).map((c) => c.po.po);
     if (alsoInvoiced.length) parts.push(`also invoiced on this line: ${alsoInvoiced.join(", ")}`);
     return result(chosen.status, `${parts.join("; ")}.`, chosen, others);

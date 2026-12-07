@@ -64,9 +64,10 @@ describe("server over stdio", () => {
     assert.ok(s.positions["auto-renew"]);
   });
 
-  test("offers the ten playbooks as prompts", async () => {
+  test("offers the eleven playbooks as prompts", async () => {
     const { prompts } = await client.listPrompts();
     assert.deepEqual(prompts.map((p) => p.name).sort(), [
+      "budget_tieout",
       "compare_and_counter",
       "contract_review",
       "email_draft",

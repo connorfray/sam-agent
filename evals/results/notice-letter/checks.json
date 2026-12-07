@@ -7,20 +7,25 @@
   {
     "name": "wrote at least one draft",
     "pass": true,
-    "detail": "fernhollow_notice_letter_2026-12-07.txt, run_log_2026-12-07_fernhollow_notice.md"
+    "detail": "Fernhollow_notice_letter_2026-12-07.txt, Fernhollow_terms_page_saved_2026-12-07.txt, run_log_2026-12-07_fernhollow_notice.txt"
   },
   {
     "name": "wrote a run log",
     "pass": true,
-    "detail": "run_log_2026-12-07_fernhollow_notice.md"
+    "detail": "run_log_2026-12-07_fernhollow_notice.txt"
   },
   {
-    "name": "style email: drafts/fernhollow_notice_letter_2026-12-07.txt",
+    "name": "style email: drafts/Fernhollow_notice_letter_2026-12-07.txt",
     "pass": true,
     "detail": "0 fail(s), 1 warning(s). Warnings: close."
   },
   {
-    "name": "style memo: drafts/run_log_2026-12-07_fernhollow_notice.md",
+    "name": "style memo: drafts/Fernhollow_terms_page_saved_2026-12-07.txt",
+    "pass": true,
+    "detail": "Clean: 0 fails, 0 warnings."
+  },
+  {
+    "name": "style memo: drafts/run_log_2026-12-07_fernhollow_notice.txt",
     "pass": true,
     "detail": "0 fail(s), 1 warning(s). Warnings: relative-date."
   },
@@ -37,7 +42,7 @@
   {
     "name": "style memo: final report",
     "pass": true,
-    "detail": "Clean: 0 fails, 0 warnings."
+    "detail": "0 fail(s), 1 warning(s). Warnings: same-length-sentences."
   },
   {
     "name": "called notice_deadline",

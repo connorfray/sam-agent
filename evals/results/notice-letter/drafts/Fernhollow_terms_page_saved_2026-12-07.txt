@@ -1,0 +1,21 @@
+Copy of the Fernhollow Terms of Service, kept for the non-renewal notice file.
+Source: web/fernhollow.example legal terms (saved 2026-12-07).html, saved from https://fernhollow.example/legal/terms on 2026-12-07.
+The page states "Last updated: September 2, 2026". Order FH-2210 was signed on 2025-02-20, so the version in force at signature may differ. Every address below is [Candidate].
+
+Fernhollow Terms of Service
+Last updated: September 2, 2026
+
+1. Agreement
+These Terms govern use of Fernhollow products. An order form that refers to these Terms incorporates them.
+
+9. Fees
+Fees are set out in the order form and are payable in advance. Fees for a renewal term are at Fernhollow's then-current list price.
+
+14. Notices
+14.1 Notices to Fernhollow must be in writing and are effective when received. Fernhollow accepts notice by email and by courier.
+14.2 Email notices go to legal [at] fernhollow [dot] example (read as legal@fernhollow.example) with "Legal Notice" in the subject line. An email notice received after 5:00 p.m. Pacific time, or on a day that is not a business day, is received on the next business day.
+14.3 Courier notices go to Fernhollow Software, Inc., Attn: Legal Department, 1180 Harbor Street, Suite 400, Portland, OR 97209.
+14.4 Notices to a customer go to the address on its order form.
+
+15. General
+15.1 These Terms are governed by the laws of the State of Oregon.

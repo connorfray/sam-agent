@@ -1,18 +1,23 @@
 To: legal@fernhollow.example
-Cc:
-Subject: Legal Notice: Non-renewal of Order Form FH-2210
+Cc: Priya Raman (Larkfield Group procurement)
+Subject: Legal Notice - Non-renewal of Order Form FH-2210 - Larkfield Group
 
-Courier copy to: Fernhollow Software, Inc., Attn: Legal Department, 1180 Harbor Street, Suite 400, Portland, OR 97209
+Fernhollow Software, Inc.
+Attn: Legal Department
+1180 Harbor Street, Suite 400
+Portland, OR 97209
 
-Larkfield Group gives notice that it will not renew Order Form FH-2210 for Fernhollow Forms, Business plan.
+Larkfield Group gives written notice that it will not renew Order Form FH-2210 for Fernhollow Forms, Business plan.
 
-This notice is given under Section 2 of Order Form FH-2210, dated February 20, 2025, and Section 14 of the Fernhollow Terms of Service.
+We give this notice under Term 2 (Renewal) of Order Form FH-2210, dated February 20, 2025, and send it as Term 3 of that order and Section 14 of the Fernhollow Terms of Service require.
 
-Order Form FH-2210 ends at the end of the current term on February 28, 2027. It will not renew after that date.
+The subscription ends at the close of the current term on February 28, 2027. It will not renew after that date.
 
 Please confirm in writing that you received this notice.
 
-Please also confirm in writing that Fernhollow will bill no further charges after February 28, 2027.
+Please also confirm in writing that Fernhollow will bill no further charges to Larkfield Group for any period after February 28, 2027.
+
+This notice is being sent by email and by courier.
 
 Thanks,
 Dana Whitlock
@@ -22,19 +27,12 @@ SAM Lead, Larkfield Group
 ---
 Notes for Dana (not part of the notice):
 
-Timing
-- Last day to send written non-renewal notice: 2026-12-30 (Wednesday), 23 days from 2026-12-07 [SAM Ask notice_deadline]. Without notice, the order renews on its own for one year from 2027-03-01 [Order FH-2210 p.2, Term 2].
-- Term end, which is also the effective date in the letter: 2027-02-28 [Order FH-2210 p.1].
-- Send by 2026-12-29 at the latest, and earlier is better because of the holiday week. Notice is effective when received, and an email received after 5:00 p.m. Pacific time or on a non-business day counts as received the next business day [Fernhollow Terms §14.1, §14.2, Candidate].
-- Use both routes, email and courier, the same day. Neither is a backup for the other.
-- Keep the sent email, the courier tracking receipt and Fernhollow's written confirmation.
-
-Addresses
-- Both notice addresses come from the saved Fernhollow Terms page, "Last updated: September 2, 2026" [Fernhollow Terms §14.2, §14.3, Candidate]. That update came after the order was signed on 2025-02-20, so the notice clause in force at signature may differ. The order form itself names no notice address [Order FH-2210 p.2, Term 3].
-- The email address is obscured on the page as "legal [at] fernhollow [dot] example"; it reads as legal@fernhollow.example. The subject line must contain "Legal Notice" [Fernhollow Terms §14.2].
-
-Do not disclose
-- No reason is given for leaving. Do not mention the move to another forms tool, its timing or its vendor, on this thread or anywhere Fernhollow will read it [Tracker FY27, Fernhollow Forms row, Notes].
-
-Thread
-- Send as a new email, not a reply on any existing thread with the account executive.
+1. Deadline. Last day for Fernhollow to receive written non-renewal notice: Wednesday 2026-12-30 [SAM Ask notice_deadline; Order FH-2210 p.2 Term 2, 60 days before 2027-02-28]. Without it the order renews for one year on its own on 2027-03-01. 23 days left as of 2026-12-07. The term end, 2027-02-28, is the effective date, not the deadline.
+2. When to send. Notice is effective when received [Terms §14.1, Candidate]. Send the email by Tuesday 2026-12-29, before 5:00 p.m. Pacific; an email received after 5:00 p.m. Pacific or on a non-business day counts as received the next business day [Terms §14.2, Candidate]. Ship the courier copy now, with tracking, so it arrives well before 2026-12-30.
+3. Use both routes. The terms accept email and courier [Terms §14.1, Candidate]. Send both; neither is a backup.
+4. Addresses are Candidate. The email address and courier address come from the terms page saved 2026-12-07, marked "Last updated: September 2, 2026", which is after the order was signed on 2025-02-20. The version in force at signature may name other addresses. The email address is obscured on the page as "legal [at] fernhollow [dot] example"; it reads as legal@fernhollow.example. Subject line must contain "Legal Notice" [Terms §14.2, Candidate].
+5. No reason given. Do not mention the replacement plan or any other reason, here or in any reply. The tracker note on this row says not to share it with Fernhollow.
+6. Keep the sent email, the courier tracking and proof of delivery, and Fernhollow's written confirmations.
+7. Cc: Priya Raman signed the order for Larkfield; remove the Cc if not wanted.
+8. Reseller: none named on Order FH-2210; the order is directly with Fernhollow Software, Inc.
+9. Signature: the letter goes out under Dana Whitlock's name; if notice must come from the signatory on the order, swap in Priya Raman.

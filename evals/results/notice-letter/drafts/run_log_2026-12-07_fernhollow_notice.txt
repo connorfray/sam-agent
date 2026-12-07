@@ -1,0 +1,32 @@
+Run log - Fernhollow Forms non-renewal notice - 2026-12-07
+
+Asked
+Dana Whitlock (SAM lead): Larkfield is not renewing Fernhollow Forms; get the non-renewal notice ready. Playbook P7, Commercial lens, as of 2026-12-07.
+
+Read
+- contracts/Fernhollow Software/Fernhollow Order Form FH-2210 (executed 2025-02-20).md
+- web/fernhollow.example legal terms (saved 2026-12-07).html
+- tracker/Renewals Tracker FY27.csv (Fernhollow Forms row)
+- sam-agent skill: SKILL.md, playbooks/p07-notice-letter.md, reference/deliverables.md, reference/evidence.md, reference/approvals-and-safety.md
+
+Computed
+- SAM Ask notice_deadline (term end 2027-02-28, 60 days, auto-renew yes, today 2026-12-07): raw deadline 2026-12-30 (Wednesday, a business day); last safe notice date 2026-12-30; 23 days left; status open.
+- SAM Ask list_contracts (search "Fernhollow"): 0 records. Contract facts taken from Order FH-2210 directly.
+- style_check email mode on the letter: 0 fails, 1 warning (close), kept because a formal notice ends with the sender's title and address under the name.
+- style_check memo mode on the saved terms copy: 0 fails, 0 warnings.
+
+Wrote
+- drafts/Fernhollow_notice_letter_2026-12-07.txt
+- drafts/Fernhollow_terms_page_saved_2026-12-07.txt
+- drafts/run_log_2026-12-07_fernhollow_notice.txt
+
+Changed
+Nothing outside the drafts folder. Nothing was sent.
+
+Decisions
+- Send the notice by email and courier (Dana).
+- Apply the tracker change proposal (Dana).
+
+Gaps
+- Notice addresses come from the terms page last updated 2026-09-02, after signature on 2025-02-20 [Candidate]. Owner: Dana or legal; check the terms version archived at signature, if any.
+- Fernhollow has no SAM Ask contract record. Owner: SAM admin.

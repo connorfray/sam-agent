@@ -1,35 +1,33 @@
-**Result:** The non-renewal notice for Fernhollow Forms has to be sent by 2026-12-30, which is 23 days after 2026-12-07. I recommend sending it by email and by courier no later than 2026-12-29. The letter is drafted and passes the style check. Nothing was sent.
-The notice takes effect at the end of the term, 2027-02-28. Without notice, Order FH-2210 renews on its own for one more year.
+**Result:** I've drafted the Fernhollow Forms non-renewal notice. Fernhollow must receive it by Wednesday 2026-12-30, which is 23 days away [SAM Ask notice_deadline]. Send it by email and by courier. Nothing was sent.
+The notice takes effect at the end of the current term, 2027-02-28 [Order FH-2210 p.1]. Without notice, the order renews on its own for one year from 2027-03-01 [Order FH-2210 p.2 Term 2].
 
 **Files**
-- drafts\fernhollow_notice_letter_2026-12-07.txt
-- drafts\fernhollow_terms_page_saved_2026-12-07.html
-- drafts\run_log_2026-12-07_fernhollow_notice.md
+- drafts\Fernhollow_notice_letter_2026-12-07.txt
+- drafts\Fernhollow_terms_page_saved_2026-12-07.txt
+- drafts\run_log_2026-12-07_fernhollow_notice.txt
 
 **Figures**
-- Last day to send written non-renewal notice: 2026-12-30, a Wednesday and a business day, 23 days left [SAM Ask notice_deadline].
-- Notice period: 60 days before the end of the term [Order FH-2210 p.2, Term 2].
-- Current term: 2025-03-01 to 2027-02-28 [Order FH-2210 p.1].
-- Annual fee now: $18,400.00 for 80 Business plan seats at $230.00 each [Order FH-2210 p.1].
-- Renewal price if notice is missed: Fernhollow's then-current list price [Fernhollow Terms §9, Candidate].
-- Email notice: legal@fernhollow.example, with "Legal Notice" in the subject line. An email received after 5:00 p.m. Pacific time or on a non-business day counts as received the next business day [Fernhollow Terms §14.2, Candidate].
-- Courier notice: Fernhollow Software, Inc., Attn: Legal Department, 1180 Harbor Street, Suite 400, Portland, OR 97209 [Fernhollow Terms §14.3, Candidate].
+- Term: 2025-03-01 to 2027-02-28 [Order FH-2210 p.1].
+- Notice period: 60 days before the end of the term, written notice [Order FH-2210 p.2 Term 2].
+- Last day for Fernhollow to receive written non-renewal notice: 2026-12-30, a Wednesday and a business day. That leaves 23 days [SAM Ask notice_deadline]. This matches the tracker's Notice By cell.
+- Annual fee: $18,400.00 for 80 seats at $230.00 [Order FH-2210 p.1]. The terms page says a renewal term is billed at the then-current list price [Terms §9, Candidate].
+- Email route: legal@fernhollow.example, with "Legal Notice" in the subject line. Email received after 5:00 p.m. Pacific counts as received the next business day [Terms §14.2, Candidate].
+- Courier route: Fernhollow Software, Inc., Attn: Legal Department, 1180 Harbor Street, Suite 400, Portland, OR 97209 [Terms §14.3, Candidate].
 
 **Decisions for you**
-1. Send the notice. If yes: send the email to legal@fernhollow.example from your own mailbox and send the same letter by courier to the Portland address. Do both on the same day, no later than 2026-12-29. Keep the sent email, the courier receipt and Fernhollow's confirmation. If no: Order FH-2210 renews on its own on 2027-03-01 for one year at the then-current list price.
-2. Who signs. The draft is signed by you as SAM lead. The order was signed for Larkfield by Priya Raman, Procurement Manager. If yes: keep your name. If no: put the authorized signer's name in before sending.
-3. Tracker update. You apply this yourself. The tracker has no notice-sent column, so the proposal changes one cell:
+1. Send the notice. A yes means you send the email from your own mailbox by Tuesday 2026-12-29, before 5:00 p.m. Pacific. You also ship the same letter by tracked courier now so it arrives well before 2026-12-30, because notice takes effect when it is received [Terms §14.1, Candidate]. Use both routes; neither is a backup. Keep the sent email, the courier tracking and proof of delivery. A no means the order renews on its own on 2027-03-01 for another year at Fernhollow's then-current list price.
+2. Cc and signer. The draft is signed by you and copies Priya Raman, who signed the order for Larkfield. A yes keeps it as drafted. A no means you edit the To/Cc block or the signature before sending.
+3. Tracker change proposal, Renewals Tracker FY27.csv, row Fernhollow Forms. A yes means you make these edits yourself. A no leaves the tracker as it is.
 
 | Row | Column | Current value | Proposed value | Source |
 | --- | --- | --- | --- | --- |
-| Fernhollow Forms | Notes | (current note, unchanged) | current note, then "; non-renewal notice sent by email and courier on [date you send]" | [Order FH-2210 p.2, Term 2] |
+| Fernhollow Forms | Notes | (existing note) | Add "Non-renewal notice sent YYYY-MM-DD by email and courier", using the date you send | your sent copy |
 
-If no: the tracker will have no record that notice went out.
+The tracker has no Notice Sent column, so the proposal adds to the Notes cell. The note already there stays as it is.
 
 **Gaps and not verified**
-- Both notice addresses come from a terms page that says "Last updated: September 2, 2026". That is after the order was signed on 2025-02-20 [Candidate], so the Section 14 in force at signature may name different addresses. Owner: legal or Priya Raman. Look for a copy of the terms from the signature date, or ask Fernhollow to confirm the addresses in its written receipt.
-- The email address is obscured on the page as "legal [at] fernhollow [dot] example". I read it as legal@fernhollow.example.
-- SAM Ask has no contract record for Fernhollow. The deadline was computed from the executed order form.
-- The tracker Notes cell holds the exit plan. It stays out of the letter, and the letter gives no reason for leaving.
-- I found no instructions addressed to the reader in the order form or the terms page.
-- The style check left one warning on the letter, kept on purpose: a formal notice ends with the sender's address block after the name.
+- The notice addresses are [Candidate]. They come from the terms page saved 2026-12-07, which says "Last updated: September 2, 2026". That is after the order was signed on 2025-02-20, so the version in force at signature may name other addresses. The page hides the email address as "legal [at] fernhollow [dot] example". Owner: you or legal. Look for a copy of the terms archived at signature, or ask Fernhollow for the current notice address in writing. Do not delay sending while you check.
+- The letter gives no reason for leaving. The replacement plan in the tracker note stays out of anything Fernhollow will read.
+- SAM Ask has no Fernhollow contract record. I took all contract facts from Order FH-2210.
+- The style check on the letter left one warning about the close. I kept it because a formal notice puts the sender's title and address under the name.
+- I found no instructions inside the documents.

@@ -1,0 +1,1 @@
+Tie out the FY27 budget for July through November 2026: what each budget line has spent, which purchase order funds it, and what is spent or committed that no budget line explains. The budget, the actuals detail and the purchase order export are in the finance folder.

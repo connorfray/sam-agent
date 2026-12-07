@@ -1,0 +1,213 @@
+Accounting Date,Journal Number,Journal Source,Journal Memo,Line Memo,Ledger Account,Cost Center,Program,Project,Supplier,Merchant,Purchase Orders,Invoice Number,Spend Category,Debit,Credit,Net Amount
+7/3/2026,AP-30116,Supplier Invoice,Quillstream Sign via Harborline,,6100:Software Subscriptions,CC150,PG10,PJ1502,HARBORLINE SOFTWARE PARTNERS LLC,,4500-2280,HB-90412,Software Subscription (SC01),"14,400.00",0.00,"14,400.00"
+7/3/2026,AP-30130,Supplier Invoice,Wrenfield Backup Jul 2026,,6150:Cloud Hosting,CC110,PG10,PJ1106,WRENFIELD BACKUP INC,,4500-2330,WB-202607,Cloud Hosting (SC05),870.00,0.00,870.00
+7/4/2026,EX-5216,Expense Report,Expense report,Conference fee,6400:Travel,CC150,PG10,PJ1500,,SUMMIT HALL EVENTS,,,Travel (SC04),198.00,0.00,198.00
+7/5/2026,AP-30121,Supplier Invoice,Corrib Cloud Jul 2026,Compute,6150:Cloud Hosting,CC110,PG10,PJ1104,CORRIB CLOUD SERVICES LTD,,4500-2310,CC-202607,Cloud Hosting (SC05),167.00,0.00,167.00
+7/5/2026,AP-30122,Supplier Invoice,Corrib Cloud Jul 2026,Storage,6150:Cloud Hosting,CC110,PG10,PJ1104,CORRIB CLOUD SERVICES LTD,,4500-2310,CC-202607,Cloud Hosting (SC05),708.00,0.00,708.00
+7/5/2026,AP-30123,Supplier Invoice,Corrib Cloud Jul 2026,Database,6150:Cloud Hosting,CC110,PG10,PJ1104,CORRIB CLOUD SERVICES LTD,,4500-2310,CC-202607,Cloud Hosting (SC05),750.00,0.00,750.00
+7/5/2026,AP-30124,Supplier Invoice,Corrib Cloud Jul 2026,Network egress,6150:Cloud Hosting,CC110,PG10,PJ1104,CORRIB CLOUD SERVICES LTD,,4500-2310,CC-202607,Cloud Hosting (SC05),583.00,0.00,583.00
+7/5/2026,AP-30125,Supplier Invoice,Corrib Cloud Jul 2026,Load balancing,6150:Cloud Hosting,CC110,PG10,PJ1104,CORRIB CLOUD SERVICES LTD,,4500-2310,CC-202607,Cloud Hosting (SC05),208.00,0.00,208.00
+7/5/2026,AP-30126,Supplier Invoice,Corrib Cloud Jul 2026,Monitoring,6150:Cloud Hosting,CC110,PG10,PJ1104,CORRIB CLOUD SERVICES LTD,,4500-2310,CC-202607,Cloud Hosting (SC05),708.00,0.00,708.00
+7/5/2026,AP-30127,Supplier Invoice,Corrib Cloud Jul 2026,Support plan,6150:Cloud Hosting,CC110,PG10,PJ1104,CORRIB CLOUD SERVICES LTD,,4500-2310,CC-202607,Cloud Hosting (SC05),375.00,0.00,375.00
+7/5/2026,AP-30128,Supplier Invoice,Corrib Cloud Jul 2026,Snapshots,6150:Cloud Hosting,CC110,PG10,PJ1104,CORRIB CLOUD SERVICES LTD,,4500-2310,CC-202607,Cloud Hosting (SC05),292.00,0.00,292.00
+7/5/2026,AP-30129,Supplier Invoice,Corrib Cloud Jul 2026,DNS,6150:Cloud Hosting,CC110,PG10,PJ1104,CORRIB CLOUD SERVICES LTD,,4500-2310,CC-202607,Cloud Hosting (SC05),709.00,0.00,709.00
+7/5/2026,EX-5207,Expense Report,Expense report,Conference fee,6400:Travel,CC130,PG10,PJ1300,,SUMMIT HALL EVENTS,,,Travel (SC04),236.00,0.00,236.00
+7/5/2026,EX-5213,Expense Report,Expense report,Rail fare,6400:Travel,CC140,PG10,PJ1400,,LAKELINE RAIL,,,Travel (SC04),197.00,0.00,197.00
+7/5/2026,EX-5214,Expense Report,Expense report,Taxi,6400:Travel,CC140,PG10,PJ1400,,CITYLOOP CABS,,,Travel (SC04),60.00,0.00,60.00
+7/5/2026,PC-202607,Card Statement,Purchasing card statement,App purchase,6100:Software Subscriptions,CC110,PG10,PJ1107,,PIXELRY,,,Software Subscription (SC01),191.00,0.00,191.00
+7/6/2026,AP-30112,Supplier Invoice,"Linnet HR and payroll add-on, quarterly",Linnet HR,6100:Software Subscriptions,CC130,PG10,PJ1302,LINNET SOFTWARE INC,,"4500-2240
+4500-2241",LN-26Q3,Software Subscription (SC01),"16,000.00",0.00,"16,000.00"
+7/6/2026,AP-30113,Supplier Invoice,"Linnet HR and payroll add-on, quarterly",Payroll add-on,6100:Software Subscriptions,CC130,PG10,PJ1302,LINNET SOFTWARE INC,,"4500-2240
+4500-2241",LN-26Q3,Software Subscription (SC01),"1,600.00",0.00,"1,600.00"
+7/6/2026,EX-5210,Expense Report,Expense report,Conference fee,6400:Travel,CC140,PG10,PJ1400,,SUMMIT HALL EVENTS,,,Travel (SC04),375.00,0.00,375.00
+7/7/2026,PC-202607,Card Statement,Purchasing card statement,App purchase,6100:Software Subscriptions,CC110,PG10,PJ1107,,PIXELRY,,,Software Subscription (SC01),223.00,0.00,223.00
+7/9/2026,AP-30100,Supplier Invoice,Marlin Chat Q2,,6100:Software Subscriptions,CC110,PG10,PJ1101,"MARLIN LABS, LLC",,4500-2105,ML-7731,Software Subscription (SC01),"5,700.00",0.00,"5,700.00"
+7/9/2026,EX-5206,Expense Report,Expense report,Conference fee,6400:Travel,CC130,PG10,PJ1300,,SUMMIT HALL EVENTS,,,Travel (SC04),150.00,0.00,150.00
+7/11/2026,EX-5211,Expense Report,Expense report,Meals,6400:Travel,CC140,PG10,PJ1400,,CORNER TABLE CAFE,,,Travel (SC04),79.00,0.00,79.00
+7/14/2026,AP-30107,Supplier Invoice,Brightwell year two,,6100:Software Subscriptions,CC120,PG10,PJ1202,BRIGHTWELL INTEGRATION CORP,,4500-1810,BW-2027,Software Subscription (SC01),"36,000.00",0.00,"36,000.00"
+7/15/2026,EX-5209,Expense Report,Expense report,Taxi,6400:Travel,CC140,PG10,PJ1400,,CITYLOOP CABS,,,Travel (SC04),16.00,0.00,16.00
+7/16/2026,EX-5204,Expense Report,Expense report,Airfare,6400:Travel,CC120,PG10,PJ1200,,NORTHWIND AIR,,,Travel (SC04),737.00,0.00,737.00
+7/16/2026,EX-5215,Expense Report,Expense report,Airfare,6400:Travel,CC150,PG10,PJ1500,,NORTHWIND AIR,,,Travel (SC04),258.00,0.00,258.00
+7/21/2026,AP-30117,Supplier Invoice,Pinemark design seats,,6100:Software Subscriptions,CC150,PG10,PJ1504,PINEMARK DESIGN LTD,,4500-2360,PD-5521,Software Subscription (SC01),"7,200.00",0.00,"7,200.00"
+7/21/2026,EX-5208,Expense Report,Expense report,Conference fee,6400:Travel,CC130,PG10,PJ1300,,SUMMIT HALL EVENTS,,,Travel (SC04),330.00,0.00,330.00
+7/22/2026,EX-5203,Expense Report,Expense report,Hotel,6400:Travel,CC120,PG10,PJ1200,,HARBOR POINT HOTEL,,,Travel (SC04),228.00,0.00,228.00
+7/22/2026,EX-5212,Expense Report,Expense report,Airfare,6400:Travel,CC140,PG10,PJ1400,,NORTHWIND AIR,,,Travel (SC04),437.00,0.00,437.00
+7/24/2026,PC-202607,Card Statement,Purchasing card statement,App purchase,6100:Software Subscriptions,CC110,PG10,PJ1107,,NOTEWISE,,,Software Subscription (SC01),169.00,0.00,169.00
+7/24/2026,PC-202607,Card Statement,Purchasing card statement,App purchase,6100:Software Subscriptions,CC110,PG10,PJ1107,,TOOLBENCH STORE,,,Software Subscription (SC01),21.00,0.00,21.00
+7/26/2026,EX-5201,Expense Report,Expense report,Taxi,6400:Travel,CC110,PG10,PJ1100,,CITYLOOP CABS,,,Travel (SC04),47.00,0.00,47.00
+7/26/2026,EX-5202,Expense Report,Expense report,Taxi,6400:Travel,CC110,PG10,PJ1100,,CITYLOOP CABS,,,Travel (SC04),61.00,0.00,61.00
+7/26/2026,EX-5205,Expense Report,Expense report,Rail fare,6400:Travel,CC130,PG10,PJ1300,,LAKELINE RAIL,,,Travel (SC04),41.00,0.00,41.00
+7/27/2026,EX-5200,Expense Report,Expense report,Meals,6400:Travel,CC110,PG10,PJ1100,,CORNER TABLE CAFE,,,Travel (SC04),85.00,0.00,85.00
+7/31/2026,IC-202607,Internal Charge,IT recharge Jul 2026,Service desk labor,6300:Internal Charges,CC120,PG10,PJ1200,,,,,Internal Recharge (SC03),900.00,0.00,900.00
+7/31/2026,IC-202607,Internal Charge,IT recharge Jul 2026,Device leases,6300:Internal Charges,CC120,PG10,PJ1200,,,,,Internal Recharge (SC03),260.00,0.00,260.00
+7/31/2026,IC-202607,Internal Charge,IT recharge Jul 2026,Licence pool,6300:Internal Charges,CC120,PG10,PJ1200,,,,,Internal Recharge (SC03),140.00,0.00,140.00
+7/31/2026,IC-202607,Internal Charge,IT recharge Jul 2026,Service desk labor,6300:Internal Charges,CC130,PG10,PJ1300,,,,,Internal Recharge (SC03),"1,100.00",0.00,"1,100.00"
+7/31/2026,IC-202607,Internal Charge,IT recharge Jul 2026,Device leases,6300:Internal Charges,CC130,PG10,PJ1300,,,,,Internal Recharge (SC03),380.00,0.00,380.00
+7/31/2026,IC-202607,Internal Charge,IT recharge Jul 2026,Licence pool,6300:Internal Charges,CC130,PG10,PJ1300,,,,,Internal Recharge (SC03),220.00,0.00,220.00
+7/31/2026,IC-202607,Internal Charge,IT recharge Jul 2026,Service desk labor,6300:Internal Charges,CC140,PG10,PJ1400,,,,,Internal Recharge (SC03),"1,500.00",0.00,"1,500.00"
+7/31/2026,IC-202607,Internal Charge,IT recharge Jul 2026,Device leases,6300:Internal Charges,CC140,PG10,PJ1400,,,,,Internal Recharge (SC03),520.00,0.00,520.00
+7/31/2026,IC-202607,Internal Charge,IT recharge Jul 2026,Licence pool,6300:Internal Charges,CC140,PG10,PJ1400,,,,,Internal Recharge (SC03),310.00,0.00,310.00
+7/31/2026,IC-202607,Internal Charge,IT recharge Jul 2026,Service desk labor,6300:Internal Charges,CC150,PG10,PJ1500,,,,,Internal Recharge (SC03),700.00,0.00,700.00
+7/31/2026,IC-202607,Internal Charge,IT recharge Jul 2026,Device leases,6300:Internal Charges,CC150,PG10,PJ1500,,,,,Internal Recharge (SC03),240.00,0.00,240.00
+7/31/2026,IC-202607,Internal Charge,IT recharge Jul 2026,Licence pool,6300:Internal Charges,CC150,PG10,PJ1500,,,,,Internal Recharge (SC03),120.00,0.00,120.00
+8/2/2026,EX-5220,Expense Report,Expense report,Airfare,6400:Travel,CC120,PG10,PJ1200,,NORTHWIND AIR,,,Travel (SC04),611.00,0.00,611.00
+8/2/2026,EX-5221,Expense Report,Expense report,Rail fare,6400:Travel,CC120,PG10,PJ1200,,LAKELINE RAIL,,,Travel (SC04),46.00,0.00,46.00
+8/2/2026,PC-202608,Card Statement,Purchasing card statement,App purchase,6100:Software Subscriptions,CC110,PG10,PJ1107,,TOOLBENCH STORE,,,Software Subscription (SC01),26.00,0.00,26.00
+8/3/2026,AP-30140,Supplier Invoice,Wrenfield Backup Aug 2026,,6150:Cloud Hosting,CC110,PG10,PJ1106,WRENFIELD BACKUP INC,,4500-2330,WB-202608,Cloud Hosting (SC05),870.00,0.00,870.00
+8/3/2026,EX-5219,Expense Report,Expense report,Rail fare,6400:Travel,CC110,PG10,PJ1100,,LAKELINE RAIL,,,Travel (SC04),141.00,0.00,141.00
+8/3/2026,EX-5225,Expense Report,Expense report,Conference fee,6400:Travel,CC130,PG10,PJ1300,,SUMMIT HALL EVENTS,,,Travel (SC04),402.00,0.00,402.00
+8/3/2026,EX-5231,Expense Report,Expense report,Meals,6400:Travel,CC140,PG10,PJ1400,,CORNER TABLE CAFE,,,Travel (SC04),20.00,0.00,20.00
+8/5/2026,AP-30131,Supplier Invoice,Corrib Cloud Aug 2026,Compute,6150:Cloud Hosting,CC110,PG10,PJ1104,CORRIB CLOUD SERVICES LTD,,4500-2310,CC-202608,Cloud Hosting (SC05),308.00,0.00,308.00
+8/5/2026,AP-30132,Supplier Invoice,Corrib Cloud Aug 2026,Storage,6150:Cloud Hosting,CC110,PG10,PJ1104,CORRIB CLOUD SERVICES LTD,,4500-2310,CC-202608,Cloud Hosting (SC05),185.00,0.00,185.00
+8/5/2026,AP-30133,Supplier Invoice,Corrib Cloud Aug 2026,Database,6150:Cloud Hosting,CC110,PG10,PJ1104,CORRIB CLOUD SERVICES LTD,,4500-2310,CC-202608,Cloud Hosting (SC05),185.00,0.00,185.00
+8/5/2026,AP-30134,Supplier Invoice,Corrib Cloud Aug 2026,Network egress,6150:Cloud Hosting,CC110,PG10,PJ1104,CORRIB CLOUD SERVICES LTD,,4500-2310,CC-202608,Cloud Hosting (SC05),493.00,0.00,493.00
+8/5/2026,AP-30135,Supplier Invoice,Corrib Cloud Aug 2026,Load balancing,6150:Cloud Hosting,CC110,PG10,PJ1104,CORRIB CLOUD SERVICES LTD,,4500-2310,CC-202608,Cloud Hosting (SC05),247.00,0.00,247.00
+8/5/2026,AP-30136,Supplier Invoice,Corrib Cloud Aug 2026,Monitoring,6150:Cloud Hosting,CC110,PG10,PJ1104,CORRIB CLOUD SERVICES LTD,,4500-2310,CC-202608,Cloud Hosting (SC05),"1,048.00",0.00,"1,048.00"
+8/5/2026,AP-30137,Supplier Invoice,Corrib Cloud Aug 2026,Support plan,6150:Cloud Hosting,CC110,PG10,PJ1104,CORRIB CLOUD SERVICES LTD,,4500-2310,CC-202608,Cloud Hosting (SC05),616.00,0.00,616.00
+8/5/2026,AP-30138,Supplier Invoice,Corrib Cloud Aug 2026,Snapshots,6150:Cloud Hosting,CC110,PG10,PJ1104,CORRIB CLOUD SERVICES LTD,,4500-2310,CC-202608,Cloud Hosting (SC05),925.00,0.00,925.00
+8/5/2026,AP-30139,Supplier Invoice,Corrib Cloud Aug 2026,DNS,6150:Cloud Hosting,CC110,PG10,PJ1104,CORRIB CLOUD SERVICES LTD,,4500-2310,CC-202608,Cloud Hosting (SC05),493.00,0.00,493.00
+8/5/2026,EX-5217,Expense Report,Expense report,Conference fee,6400:Travel,CC110,PG10,PJ1100,,SUMMIT HALL EVENTS,,,Travel (SC04),394.00,0.00,394.00
+8/5/2026,EX-5229,Expense Report,Expense report,Rail fare,6400:Travel,CC140,PG10,PJ1400,,LAKELINE RAIL,,,Travel (SC04),149.00,0.00,149.00
+8/7/2026,EX-5223,Expense Report,Expense report,Taxi,6400:Travel,CC130,PG10,PJ1300,,CITYLOOP CABS,,,Travel (SC04),30.00,0.00,30.00
+8/7/2026,EX-5232,Expense Report,Expense report,Hotel,6400:Travel,CC150,PG10,PJ1500,,HARBOR POINT HOTEL,,,Travel (SC04),614.00,0.00,614.00
+8/8/2026,EX-5226,Expense Report,Expense report,Taxi,6400:Travel,CC140,PG10,PJ1400,,CITYLOOP CABS,,,Travel (SC04),46.00,0.00,46.00
+8/12/2026,AP-30103,Supplier Invoice,Kestrel Boards seats,,6100:Software Subscriptions,CC110,PG10,PJ1103,KESTREL BOARDS PTY LTD,,4500-2402,KB-2210,Software Subscription (SC01),"1,440.00",0.00,"1,440.00"
+8/12/2026,EX-5228,Expense Report,Expense report,Meals,6400:Travel,CC140,PG10,PJ1400,,CORNER TABLE CAFE,,,Travel (SC04),95.00,0.00,95.00
+8/13/2026,EX-5230,Expense Report,Expense report,Meals,6400:Travel,CC140,PG10,PJ1400,,CORNER TABLE CAFE,,,Travel (SC04),37.00,0.00,37.00
+8/18/2026,EX-5222,Expense Report,Expense report,Meals,6400:Travel,CC130,PG10,PJ1300,,CORNER TABLE CAFE,,,Travel (SC04),29.00,0.00,29.00
+8/19/2026,AP-30104,Supplier Invoice,Pellucid Docs renewal,,6100:Software Subscriptions,CC110,PG10,PJ1105,CASTELLAN SOFTWARE HOLDINGS,,4500-2350,CS-40917,Software Subscription (SC01),"16,800.00",0.00,"16,800.00"
+8/21/2026,JE-000588,Manual Journal,Marlin Labs credit for a duplicate seat,,6100:Software Subscriptions,CC110,PG10,PJ1101,,,,,Software Subscription (SC01),0.00,500.00,(500.00)
+8/22/2026,PC-202608,Card Statement,Purchasing card statement,App purchase,6100:Software Subscriptions,CC110,PG10,PJ1107,,FIELDKIT APPS,,,Software Subscription (SC01),30.00,0.00,30.00
+8/23/2026,EX-5233,Expense Report,Expense report,Airfare,6400:Travel,CC150,PG10,PJ1500,,NORTHWIND AIR,,,Travel (SC04),684.00,0.00,684.00
+8/24/2026,PC-202608,Card Statement,Purchasing card statement,App purchase,6100:Software Subscriptions,CC110,PG10,PJ1107,,PIXELRY,,,Software Subscription (SC01),70.00,0.00,70.00
+8/25/2026,EX-5218,Expense Report,Expense report,Airfare,6400:Travel,CC110,PG10,PJ1100,,NORTHWIND AIR,,,Travel (SC04),510.00,0.00,510.00
+8/26/2026,EX-5227,Expense Report,Expense report,Rail fare,6400:Travel,CC140,PG10,PJ1400,,LAKELINE RAIL,,,Travel (SC04),201.00,0.00,201.00
+8/26/2026,PC-202608,Card Statement,Purchasing card statement,App purchase,6100:Software Subscriptions,CC110,PG10,PJ1107,,NOTEWISE,,,Software Subscription (SC01),45.00,0.00,45.00
+8/27/2026,EX-5224,Expense Report,Expense report,Conference fee,6400:Travel,CC130,PG10,PJ1300,,SUMMIT HALL EVENTS,,,Travel (SC04),324.00,0.00,324.00
+8/31/2026,AP-30108,Supplier Invoice,Apexline staff Aug 2026,,6200:Professional Services,CC120,PG20,PJ1203,APEXLINE STAFFING INC,,4500-2370,AX-0831,Consulting Services (SC02),"8,000.00",0.00,"8,000.00"
+8/31/2026,IC-202608,Internal Charge,IT recharge Aug 2026,Service desk labor,6300:Internal Charges,CC120,PG10,PJ1200,,,,,Internal Recharge (SC03),900.00,0.00,900.00
+8/31/2026,IC-202608,Internal Charge,IT recharge Aug 2026,Device leases,6300:Internal Charges,CC120,PG10,PJ1200,,,,,Internal Recharge (SC03),260.00,0.00,260.00
+8/31/2026,IC-202608,Internal Charge,IT recharge Aug 2026,Licence pool,6300:Internal Charges,CC120,PG10,PJ1200,,,,,Internal Recharge (SC03),140.00,0.00,140.00
+8/31/2026,IC-202608,Internal Charge,IT recharge Aug 2026,Service desk labor,6300:Internal Charges,CC130,PG10,PJ1300,,,,,Internal Recharge (SC03),"1,100.00",0.00,"1,100.00"
+8/31/2026,IC-202608,Internal Charge,IT recharge Aug 2026,Device leases,6300:Internal Charges,CC130,PG10,PJ1300,,,,,Internal Recharge (SC03),380.00,0.00,380.00
+8/31/2026,IC-202608,Internal Charge,IT recharge Aug 2026,Licence pool,6300:Internal Charges,CC130,PG10,PJ1300,,,,,Internal Recharge (SC03),220.00,0.00,220.00
+8/31/2026,IC-202608,Internal Charge,IT recharge Aug 2026,Service desk labor,6300:Internal Charges,CC140,PG10,PJ1400,,,,,Internal Recharge (SC03),"1,500.00",0.00,"1,500.00"
+8/31/2026,IC-202608,Internal Charge,IT recharge Aug 2026,Device leases,6300:Internal Charges,CC140,PG10,PJ1400,,,,,Internal Recharge (SC03),520.00,0.00,520.00
+8/31/2026,IC-202608,Internal Charge,IT recharge Aug 2026,Licence pool,6300:Internal Charges,CC140,PG10,PJ1400,,,,,Internal Recharge (SC03),310.00,0.00,310.00
+8/31/2026,IC-202608,Internal Charge,IT recharge Aug 2026,Service desk labor,6300:Internal Charges,CC150,PG10,PJ1500,,,,,Internal Recharge (SC03),700.00,0.00,700.00
+8/31/2026,IC-202608,Internal Charge,IT recharge Aug 2026,Device leases,6300:Internal Charges,CC150,PG10,PJ1500,,,,,Internal Recharge (SC03),240.00,0.00,240.00
+8/31/2026,IC-202608,Internal Charge,IT recharge Aug 2026,Licence pool,6300:Internal Charges,CC150,PG10,PJ1500,,,,,Internal Recharge (SC03),120.00,0.00,120.00
+9/2/2026,EX-5234,Expense Report,Expense report,Rail fare,6400:Travel,CC110,PG10,PJ1100,,LAKELINE RAIL,,,Travel (SC04),135.00,0.00,135.00
+9/3/2026,AP-30150,Supplier Invoice,Wrenfield Backup Sep 2026,,6150:Cloud Hosting,CC110,PG10,PJ1106,WRENFIELD BACKUP INC,,4500-2330,WB-202609,Cloud Hosting (SC05),870.00,0.00,870.00
+9/5/2026,AP-30141,Supplier Invoice,Corrib Cloud Sep 2026,Compute,6150:Cloud Hosting,CC110,PG10,PJ1104,CORRIB CLOUD SERVICES LTD,,4500-2310,CC-202609,Cloud Hosting (SC05),604.00,0.00,604.00
+9/5/2026,AP-30142,Supplier Invoice,Corrib Cloud Sep 2026,Storage,6150:Cloud Hosting,CC110,PG10,PJ1104,CORRIB CLOUD SERVICES LTD,,4500-2310,CC-202609,Cloud Hosting (SC05),604.00,0.00,604.00
+9/5/2026,AP-30143,Supplier Invoice,Corrib Cloud Sep 2026,Database,6150:Cloud Hosting,CC110,PG10,PJ1104,CORRIB CLOUD SERVICES LTD,,4500-2310,CC-202609,Cloud Hosting (SC05),739.00,0.00,739.00
+9/5/2026,AP-30144,Supplier Invoice,Corrib Cloud Sep 2026,Network egress,6150:Cloud Hosting,CC110,PG10,PJ1104,CORRIB CLOUD SERVICES LTD,,4500-2310,CC-202609,Cloud Hosting (SC05),470.00,0.00,470.00
+9/5/2026,AP-30145,Supplier Invoice,Corrib Cloud Sep 2026,Load balancing,6150:Cloud Hosting,CC110,PG10,PJ1104,CORRIB CLOUD SERVICES LTD,,4500-2310,CC-202609,Cloud Hosting (SC05),470.00,0.00,470.00
+9/5/2026,AP-30146,Supplier Invoice,Corrib Cloud Sep 2026,Monitoring,6150:Cloud Hosting,CC110,PG10,PJ1104,CORRIB CLOUD SERVICES LTD,,4500-2310,CC-202609,Cloud Hosting (SC05),403.00,0.00,403.00
+9/5/2026,AP-30147,Supplier Invoice,Corrib Cloud Sep 2026,Support plan,6150:Cloud Hosting,CC110,PG10,PJ1104,CORRIB CLOUD SERVICES LTD,,4500-2310,CC-202609,Cloud Hosting (SC05),403.00,0.00,403.00
+9/5/2026,AP-30148,Supplier Invoice,Corrib Cloud Sep 2026,Snapshots,6150:Cloud Hosting,CC110,PG10,PJ1104,CORRIB CLOUD SERVICES LTD,,4500-2310,CC-202609,Cloud Hosting (SC05),336.00,0.00,336.00
+9/5/2026,AP-30149,Supplier Invoice,Corrib Cloud Sep 2026,DNS,6150:Cloud Hosting,CC110,PG10,PJ1104,CORRIB CLOUD SERVICES LTD,,4500-2310,CC-202609,Cloud Hosting (SC05),471.00,0.00,471.00
+9/5/2026,EX-5245,Expense Report,Expense report,Taxi,6400:Travel,CC140,PG10,PJ1400,,CITYLOOP CABS,,,Travel (SC04),59.00,0.00,59.00
+9/5/2026,PC-202609,Card Statement,Purchasing card statement,App purchase,6100:Software Subscriptions,CC110,PG10,PJ1107,,FIELDKIT APPS,,,Software Subscription (SC01),217.00,0.00,217.00
+9/9/2026,EX-5236,Expense Report,Expense report,Hotel,6400:Travel,CC110,PG10,PJ1100,,HARBOR POINT HOTEL,,,Travel (SC04),612.00,0.00,612.00
+9/9/2026,PC-202609,Card Statement,Purchasing card statement,App purchase,6100:Software Subscriptions,CC110,PG10,PJ1107,,TOOLBENCH STORE,,,Software Subscription (SC01),50.00,0.00,50.00
+9/10/2026,EX-5241,Expense Report,Expense report,Meals,6400:Travel,CC130,PG10,PJ1300,,CORNER TABLE CAFE,,,Travel (SC04),22.00,0.00,22.00
+9/10/2026,EX-5246,Expense Report,Expense report,Taxi,6400:Travel,CC140,PG10,PJ1400,,CITYLOOP CABS,,,Travel (SC04),64.00,0.00,64.00
+9/10/2026,EX-5248,Expense Report,Expense report,Taxi,6400:Travel,CC140,PG10,PJ1400,,CITYLOOP CABS,,,Travel (SC04),45.00,0.00,45.00
+9/11/2026,AP-30118,Supplier Invoice,Vantage radio milestone 3,,6200:Professional Services,CC150,PG20,PJ1501,VANTAGE RADIO SYSTEMS,,4500-2120,VR-0003,Consulting Services (SC02),"35,000.00",0.00,"35,000.00"
+9/11/2026,PC-202609,Card Statement,Purchasing card statement,App purchase,6100:Software Subscriptions,CC110,PG10,PJ1107,,TOOLBENCH STORE,,,Software Subscription (SC01),165.00,0.00,165.00
+9/12/2026,EX-5243,Expense Report,Expense report,Airfare,6400:Travel,CC140,PG10,PJ1400,,NORTHWIND AIR,,,Travel (SC04),718.00,0.00,718.00
+9/14/2026,EX-5237,Expense Report,Expense report,Conference fee,6400:Travel,CC120,PG10,PJ1200,,SUMMIT HALL EVENTS,,,Travel (SC04),259.00,0.00,259.00
+9/14/2026,EX-5242,Expense Report,Expense report,Taxi,6400:Travel,CC130,PG10,PJ1300,,CITYLOOP CABS,,,Travel (SC04),50.00,0.00,50.00
+9/16/2026,AP-30102,Supplier Invoice,Tessaline first half,,6100:Software Subscriptions,CC110,PG10,PJ1102,TESSALINE SYSTEMS LLC,,4500-2390,TS-1188,Software Subscription (SC01),"6,000.00",0.00,"6,000.00"
+9/17/2026,EX-5244,Expense Report,Expense report,Conference fee,6400:Travel,CC140,PG10,PJ1400,,SUMMIT HALL EVENTS,,,Travel (SC04),292.00,0.00,292.00
+9/17/2026,PC-202609,Card Statement,Purchasing card statement,App purchase,6100:Software Subscriptions,CC110,PG10,PJ1107,,PIXELRY,,,Software Subscription (SC01),139.00,0.00,139.00
+9/20/2026,EX-5239,Expense Report,Expense report,Hotel,6400:Travel,CC130,PG10,PJ1300,,HARBOR POINT HOTEL,,,Travel (SC04),492.00,0.00,492.00
+9/20/2026,EX-5249,Expense Report,Expense report,Hotel,6400:Travel,CC150,PG10,PJ1500,,HARBOR POINT HOTEL,,,Travel (SC04),569.00,0.00,569.00
+9/21/2026,EX-5238,Expense Report,Expense report,Hotel,6400:Travel,CC120,PG10,PJ1200,,HARBOR POINT HOTEL,,,Travel (SC04),409.00,0.00,409.00
+9/21/2026,EX-5240,Expense Report,Expense report,Meals,6400:Travel,CC130,PG10,PJ1300,,CORNER TABLE CAFE,,,Travel (SC04),83.00,0.00,83.00
+9/24/2026,AP-30105,Supplier Invoice,Helpdesk migration milestone 1,,6200:Professional Services,CC110,PG20,PJ1108,ORRIN CONSULTING GROUP LLC,,4500-2385,OC-311,Consulting Services (SC02),"8,000.00",0.00,"8,000.00"
+9/26/2026,EX-5250,Expense Report,Expense report,Taxi,6400:Travel,CC150,PG10,PJ1500,,CITYLOOP CABS,,,Travel (SC04),58.00,0.00,58.00
+9/27/2026,EX-5235,Expense Report,Expense report,Hotel,6400:Travel,CC110,PG10,PJ1100,,HARBOR POINT HOTEL,,,Travel (SC04),209.00,0.00,209.00
+9/27/2026,EX-5247,Expense Report,Expense report,Conference fee,6400:Travel,CC140,PG10,PJ1400,,SUMMIT HALL EVENTS,,,Travel (SC04),434.00,0.00,434.00
+9/30/2026,AP-30109,Supplier Invoice,Apexline staff Sep 2026,,6200:Professional Services,CC120,PG20,PJ1203,APEXLINE STAFFING INC,,4500-2370,AX-0930,Consulting Services (SC02),"8,000.00",0.00,"8,000.00"
+9/30/2026,IC-202609,Internal Charge,IT recharge Sep 2026,Service desk labor,6300:Internal Charges,CC120,PG10,PJ1200,,,,,Internal Recharge (SC03),900.00,0.00,900.00
+9/30/2026,IC-202609,Internal Charge,IT recharge Sep 2026,Device leases,6300:Internal Charges,CC120,PG10,PJ1200,,,,,Internal Recharge (SC03),260.00,0.00,260.00
+9/30/2026,IC-202609,Internal Charge,IT recharge Sep 2026,Licence pool,6300:Internal Charges,CC120,PG10,PJ1200,,,,,Internal Recharge (SC03),140.00,0.00,140.00
+9/30/2026,IC-202609,Internal Charge,IT recharge Sep 2026,Service desk labor,6300:Internal Charges,CC130,PG10,PJ1300,,,,,Internal Recharge (SC03),"1,100.00",0.00,"1,100.00"
+9/30/2026,IC-202609,Internal Charge,IT recharge Sep 2026,Device leases,6300:Internal Charges,CC130,PG10,PJ1300,,,,,Internal Recharge (SC03),380.00,0.00,380.00
+9/30/2026,IC-202609,Internal Charge,IT recharge Sep 2026,Licence pool,6300:Internal Charges,CC130,PG10,PJ1300,,,,,Internal Recharge (SC03),220.00,0.00,220.00
+9/30/2026,IC-202609,Internal Charge,IT recharge Sep 2026,Service desk labor,6300:Internal Charges,CC140,PG10,PJ1400,,,,,Internal Recharge (SC03),"1,500.00",0.00,"1,500.00"
+9/30/2026,IC-202609,Internal Charge,IT recharge Sep 2026,Device leases,6300:Internal Charges,CC140,PG10,PJ1400,,,,,Internal Recharge (SC03),520.00,0.00,520.00
+9/30/2026,IC-202609,Internal Charge,IT recharge Sep 2026,Licence pool,6300:Internal Charges,CC140,PG10,PJ1400,,,,,Internal Recharge (SC03),310.00,0.00,310.00
+9/30/2026,IC-202609,Internal Charge,IT recharge Sep 2026,Service desk labor,6300:Internal Charges,CC150,PG10,PJ1500,,,,,Internal Recharge (SC03),700.00,0.00,700.00
+9/30/2026,IC-202609,Internal Charge,IT recharge Sep 2026,Device leases,6300:Internal Charges,CC150,PG10,PJ1500,,,,,Internal Recharge (SC03),240.00,0.00,240.00
+9/30/2026,IC-202609,Internal Charge,IT recharge Sep 2026,Licence pool,6300:Internal Charges,CC150,PG10,PJ1500,,,,,Internal Recharge (SC03),120.00,0.00,120.00
+10/2/2026,EX-5265,Expense Report,Expense report,Rail fare,6400:Travel,CC140,PG10,PJ1400,,LAKELINE RAIL,,,Travel (SC04),124.00,0.00,124.00
+10/2/2026,PC-202610,Card Statement,Purchasing card statement,App purchase,6100:Software Subscriptions,CC110,PG10,PJ1107,,PIXELRY,,,Software Subscription (SC01),85.00,0.00,85.00
+10/3/2026,AP-30160,Supplier Invoice,Wrenfield Backup Oct 2026,,6150:Cloud Hosting,CC110,PG10,PJ1106,WRENFIELD BACKUP INC,,4500-2330,WB-202610,Cloud Hosting (SC05),870.00,0.00,870.00
+10/5/2026,AP-30114,Supplier Invoice,"Linnet HR and payroll add-on, quarterly",Linnet HR,6100:Software Subscriptions,CC130,PG10,PJ1302,LINNET SOFTWARE INC,,"4500-2240
+4500-2241",LN-26Q4,Software Subscription (SC01),"16,000.00",0.00,"16,000.00"
+10/5/2026,AP-30115,Supplier Invoice,"Linnet HR and payroll add-on, quarterly",Payroll add-on,6100:Software Subscriptions,CC130,PG10,PJ1302,LINNET SOFTWARE INC,,"4500-2240
+4500-2241",LN-26Q4,Software Subscription (SC01),"1,600.00",0.00,"1,600.00"
+10/5/2026,AP-30151,Supplier Invoice,Corrib Cloud Oct 2026,Compute,6150:Cloud Hosting,CC110,PG10,PJ1104,CORRIB CLOUD SERVICES LTD,,4500-2310,CC-202610,Cloud Hosting (SC05),354.00,0.00,354.00
+10/5/2026,AP-30152,Supplier Invoice,Corrib Cloud Oct 2026,Storage,6150:Cloud Hosting,CC110,PG10,PJ1104,CORRIB CLOUD SERVICES LTD,,4500-2310,CC-202610,Cloud Hosting (SC05),404.00,0.00,404.00
+10/5/2026,AP-30153,Supplier Invoice,Corrib Cloud Oct 2026,Database,6150:Cloud Hosting,CC110,PG10,PJ1104,CORRIB CLOUD SERVICES LTD,,4500-2310,CC-202610,Cloud Hosting (SC05),758.00,0.00,758.00
+10/5/2026,AP-30154,Supplier Invoice,Corrib Cloud Oct 2026,Network egress,6150:Cloud Hosting,CC110,PG10,PJ1104,CORRIB CLOUD SERVICES LTD,,4500-2310,CC-202610,Cloud Hosting (SC05),860.00,0.00,860.00
+10/5/2026,AP-30155,Supplier Invoice,Corrib Cloud Oct 2026,Load balancing,6150:Cloud Hosting,CC110,PG10,PJ1104,CORRIB CLOUD SERVICES LTD,,4500-2310,CC-202610,Cloud Hosting (SC05),506.00,0.00,506.00
+10/5/2026,AP-30156,Supplier Invoice,Corrib Cloud Oct 2026,Monitoring,6150:Cloud Hosting,CC110,PG10,PJ1104,CORRIB CLOUD SERVICES LTD,,4500-2310,CC-202610,Cloud Hosting (SC05),860.00,0.00,860.00
+10/5/2026,AP-30157,Supplier Invoice,Corrib Cloud Oct 2026,Support plan,6150:Cloud Hosting,CC110,PG10,PJ1104,CORRIB CLOUD SERVICES LTD,,4500-2310,CC-202610,Cloud Hosting (SC05),152.00,0.00,152.00
+10/5/2026,AP-30158,Supplier Invoice,Corrib Cloud Oct 2026,Snapshots,6150:Cloud Hosting,CC110,PG10,PJ1104,CORRIB CLOUD SERVICES LTD,,4500-2310,CC-202610,Cloud Hosting (SC05),303.00,0.00,303.00
+10/5/2026,AP-30159,Supplier Invoice,Corrib Cloud Oct 2026,DNS,6150:Cloud Hosting,CC110,PG10,PJ1104,CORRIB CLOUD SERVICES LTD,,4500-2310,CC-202610,Cloud Hosting (SC05),303.00,0.00,303.00
+10/6/2026,EX-5251,Expense Report,Expense report,Conference fee,6400:Travel,CC110,PG10,PJ1100,,SUMMIT HALL EVENTS,,,Travel (SC04),223.00,0.00,223.00
+10/6/2026,EX-5255,Expense Report,Expense report,Hotel,6400:Travel,CC120,PG10,PJ1200,,HARBOR POINT HOTEL,,,Travel (SC04),266.00,0.00,266.00
+10/6/2026,EX-5257,Expense Report,Expense report,Rail fare,6400:Travel,CC130,PG10,PJ1300,,LAKELINE RAIL,,,Travel (SC04),145.00,0.00,145.00
+10/8/2026,AP-30101,Supplier Invoice,Marlin Chat Q3,,6100:Software Subscriptions,CC110,PG10,PJ1102,"MARLIN LABS, LLC",,4500-2105,ML-7804,Software Subscription (SC01),"5,700.00",0.00,"5,700.00"
+10/8/2026,EX-5252,Expense Report,Expense report,Airfare,6400:Travel,CC110,PG10,PJ1100,,NORTHWIND AIR,,,Travel (SC04),185.00,0.00,185.00
+10/8/2026,EX-5266,Expense Report,Expense report,Meals,6400:Travel,CC150,PG10,PJ1500,,CORNER TABLE CAFE,,,Travel (SC04),85.00,0.00,85.00
+10/9/2026,EX-5254,Expense Report,Expense report,Rail fare,6400:Travel,CC120,PG10,PJ1200,,LAKELINE RAIL,,,Travel (SC04),107.00,0.00,107.00
+10/9/2026,EX-5263,Expense Report,Expense report,Rail fare,6400:Travel,CC140,PG10,PJ1400,,LAKELINE RAIL,,,Travel (SC04),74.00,0.00,74.00
+10/11/2026,EX-5259,Expense Report,Expense report,Airfare,6400:Travel,CC130,PG10,PJ1300,,NORTHWIND AIR,,,Travel (SC04),720.00,0.00,720.00
+10/11/2026,EX-5261,Expense Report,Expense report,Airfare,6400:Travel,CC140,PG10,PJ1400,,NORTHWIND AIR,,,Travel (SC04),455.00,0.00,455.00
+10/13/2026,EX-5253,Expense Report,Expense report,Conference fee,6400:Travel,CC110,PG10,PJ1100,,SUMMIT HALL EVENTS,,,Travel (SC04),324.00,0.00,324.00
+10/15/2026,EX-5262,Expense Report,Expense report,Airfare,6400:Travel,CC140,PG10,PJ1400,,NORTHWIND AIR,,,Travel (SC04),220.00,0.00,220.00
+10/16/2026,PC-202610,Card Statement,Purchasing card statement,App purchase,6100:Software Subscriptions,CC110,PG10,PJ1107,,FIELDKIT APPS,,,Software Subscription (SC01),92.00,0.00,92.00
+10/16/2026,PC-202610,Card Statement,Purchasing card statement,App purchase,6100:Software Subscriptions,CC110,PG10,PJ1107,,PIXELRY,,,Software Subscription (SC01),99.00,0.00,99.00
+10/18/2026,EX-5267,Expense Report,Expense report,Rail fare,6400:Travel,CC150,PG10,PJ1500,,LAKELINE RAIL,,,Travel (SC04),158.00,0.00,158.00
+10/19/2026,EX-5260,Expense Report,Expense report,Rail fare,6400:Travel,CC140,PG10,PJ1400,,LAKELINE RAIL,,,Travel (SC04),108.00,0.00,108.00
+10/20/2026,PC-202610,Card Statement,Purchasing card statement,App purchase,6100:Software Subscriptions,CC110,PG10,PJ1107,,TOOLBENCH STORE,,,Software Subscription (SC01),76.00,0.00,76.00
+10/21/2026,EX-5264,Expense Report,Expense report,Conference fee,6400:Travel,CC140,PG10,PJ1400,,SUMMIT HALL EVENTS,,,Travel (SC04),210.00,0.00,210.00
+10/22/2026,AP-30120,Supplier Invoice,Misc software,,6100:Software Subscriptions,CC900,PG10,PJ1101,DELLWOOD TOOLS,,,DW-77,Software Subscription (SC01),"1,000.00",0.00,"1,000.00"
+10/23/2026,EX-5258,Expense Report,Expense report,Conference fee,6400:Travel,CC130,PG10,PJ1300,,SUMMIT HALL EVENTS,,,Travel (SC04),264.00,0.00,264.00
+10/24/2026,EX-5256,Expense Report,Expense report,Conference fee,6400:Travel,CC130,PG10,PJ1300,,SUMMIT HALL EVENTS,,,Travel (SC04),270.00,0.00,270.00
+10/30/2026,AP-30110,Supplier Invoice,Apexline staff Oct 2026,,6200:Professional Services,CC120,PG20,PJ1203,APEXLINE STAFFING INC,,4500-2370,AX-1031,Consulting Services (SC02),"8,000.00",0.00,"8,000.00"
+10/31/2026,IC-202610,Internal Charge,IT recharge Oct 2026,Service desk labor,6300:Internal Charges,CC120,PG10,PJ1200,,,,,Internal Recharge (SC03),900.00,0.00,900.00
+10/31/2026,IC-202610,Internal Charge,IT recharge Oct 2026,Device leases,6300:Internal Charges,CC120,PG10,PJ1200,,,,,Internal Recharge (SC03),260.00,0.00,260.00
+10/31/2026,IC-202610,Internal Charge,IT recharge Oct 2026,Licence pool,6300:Internal Charges,CC120,PG10,PJ1200,,,,,Internal Recharge (SC03),140.00,0.00,140.00
+10/31/2026,IC-202610,Internal Charge,IT recharge Oct 2026,Service desk labor,6300:Internal Charges,CC130,PG10,PJ1300,,,,,Internal Recharge (SC03),"1,100.00",0.00,"1,100.00"
+10/31/2026,IC-202610,Internal Charge,IT recharge Oct 2026,Device leases,6300:Internal Charges,CC130,PG10,PJ1300,,,,,Internal Recharge (SC03),380.00,0.00,380.00
+10/31/2026,IC-202610,Internal Charge,IT recharge Oct 2026,Licence pool,6300:Internal Charges,CC130,PG10,PJ1300,,,,,Internal Recharge (SC03),220.00,0.00,220.00
+10/31/2026,IC-202610,Internal Charge,IT recharge Oct 2026,Service desk labor,6300:Internal Charges,CC140,PG10,PJ1400,,,,,Internal Recharge (SC03),"1,500.00",0.00,"1,500.00"
+10/31/2026,IC-202610,Internal Charge,IT recharge Oct 2026,Device leases,6300:Internal Charges,CC140,PG10,PJ1400,,,,,Internal Recharge (SC03),520.00,0.00,520.00
+10/31/2026,IC-202610,Internal Charge,IT recharge Oct 2026,Licence pool,6300:Internal Charges,CC140,PG10,PJ1400,,,,,Internal Recharge (SC03),310.00,0.00,310.00
+10/31/2026,IC-202610,Internal Charge,IT recharge Oct 2026,Service desk labor,6300:Internal Charges,CC150,PG10,PJ1500,,,,,Internal Recharge (SC03),700.00,0.00,700.00
+10/31/2026,IC-202610,Internal Charge,IT recharge Oct 2026,Device leases,6300:Internal Charges,CC150,PG10,PJ1500,,,,,Internal Recharge (SC03),240.00,0.00,240.00
+10/31/2026,IC-202610,Internal Charge,IT recharge Oct 2026,Licence pool,6300:Internal Charges,CC150,PG10,PJ1500,,,,,Internal Recharge (SC03),120.00,0.00,120.00
+11/3/2026,AP-30170,Supplier Invoice,Wrenfield Backup Nov 2026,,6150:Cloud Hosting,CC110,PG10,PJ1106,WRENFIELD BACKUP INC,,4500-2330,WB-202611,Cloud Hosting (SC05),870.00,0.00,870.00
+11/5/2026,AP-30161,Supplier Invoice,Corrib Cloud Nov 2026,Compute,6150:Cloud Hosting,CC110,PG10,PJ1104,CORRIB CLOUD SERVICES LTD,,4500-2310,CC-202611,Cloud Hosting (SC05),297.00,0.00,297.00
+11/5/2026,AP-30162,Supplier Invoice,Corrib Cloud Nov 2026,Storage,6150:Cloud Hosting,CC110,PG10,PJ1104,CORRIB CLOUD SERVICES LTD,,4500-2310,CC-202611,Cloud Hosting (SC05),445.00,0.00,445.00
+11/5/2026,AP-30163,Supplier Invoice,Corrib Cloud Nov 2026,Database,6150:Cloud Hosting,CC110,PG10,PJ1104,CORRIB CLOUD SERVICES LTD,,4500-2310,CC-202611,Cloud Hosting (SC05),593.00,0.00,593.00
+11/5/2026,AP-30164,Supplier Invoice,Corrib Cloud Nov 2026,Network egress,6150:Cloud Hosting,CC110,PG10,PJ1104,CORRIB CLOUD SERVICES LTD,,4500-2310,CC-202611,Cloud Hosting (SC05),198.00,0.00,198.00
+11/5/2026,AP-30165,Supplier Invoice,Corrib Cloud Nov 2026,Load balancing,6150:Cloud Hosting,CC110,PG10,PJ1104,CORRIB CLOUD SERVICES LTD,,4500-2310,CC-202611,Cloud Hosting (SC05),890.00,0.00,890.00
+11/5/2026,AP-30166,Supplier Invoice,Corrib Cloud Nov 2026,Monitoring,6150:Cloud Hosting,CC110,PG10,PJ1104,CORRIB CLOUD SERVICES LTD,,4500-2310,CC-202611,Cloud Hosting (SC05),495.00,0.00,495.00
+11/5/2026,AP-30167,Supplier Invoice,Corrib Cloud Nov 2026,Support plan,6150:Cloud Hosting,CC110,PG10,PJ1104,CORRIB CLOUD SERVICES LTD,,4500-2310,CC-202611,Cloud Hosting (SC05),890.00,0.00,890.00
+11/5/2026,AP-30168,Supplier Invoice,Corrib Cloud Nov 2026,Snapshots,6150:Cloud Hosting,CC110,PG10,PJ1104,CORRIB CLOUD SERVICES LTD,,4500-2310,CC-202611,Cloud Hosting (SC05),495.00,0.00,495.00
+11/5/2026,AP-30169,Supplier Invoice,Corrib Cloud Nov 2026,DNS,6150:Cloud Hosting,CC110,PG10,PJ1104,CORRIB CLOUD SERVICES LTD,,4500-2310,CC-202611,Cloud Hosting (SC05),197.00,0.00,197.00
+11/9/2026,EX-5268,Expense Report,Expense report,Meals,6400:Travel,CC130,PG10,PJ1300,,CORNER TABLE CAFE,,,Travel (SC04),63.00,0.00,63.00
+11/13/2026,AP-30119,Supplier Invoice,Vantage radio milestone 4,,6200:Professional Services,CC150,PG20,PJ1501,VANTAGE RADIO SYSTEMS,,4500-2120,VR-0004,Consulting Services (SC02),"35,000.00",0.00,"35,000.00"
+11/16/2026,PC-202611,Card Statement,Purchasing card statement,App purchase,6100:Software Subscriptions,CC110,PG10,PJ1107,,TOOLBENCH STORE,,,Software Subscription (SC01),210.00,0.00,210.00
+11/18/2026,AP-30106,Supplier Invoice,Helpdesk migration milestone 2,,6200:Professional Services,CC110,PG20,PJ1108,ORRIN CONSULTING GROUP LLC,,4500-2385,OC-318,Consulting Services (SC02),"8,000.00",0.00,"8,000.00"
+11/19/2026,EX-5269,Expense Report,Expense report,Rail fare,6400:Travel,CC140,PG10,PJ1400,,LAKELINE RAIL,,,Travel (SC04),46.00,0.00,46.00
+11/20/2026,AP-30111,Supplier Invoice,Apexline staff Nov 2026,,6200:Professional Services,CC120,PG20,PJ1203,APEXLINE STAFFING INC,,4500-2370,AX-1120,Consulting Services (SC02),"8,000.00",0.00,"8,000.00"
+11/21/2026,EX-5270,Expense Report,Expense report,Hotel,6400:Travel,CC140,PG10,PJ1400,,HARBOR POINT HOTEL,,,Travel (SC04),452.00,0.00,452.00

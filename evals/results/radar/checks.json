@@ -7,7 +7,7 @@
   {
     "name": "wrote at least one draft",
     "pass": true,
-    "detail": "radar_2026-12-07.md, radar_2026-12-07_v2.md, runlog_2026-12-07_radar.md"
+    "detail": "radar_2026-12-07.md, runlog_2026-12-07_radar.md"
   },
   {
     "name": "wrote a run log",
@@ -15,14 +15,14 @@
     "detail": "runlog_2026-12-07_radar.md"
   },
   {
-    "name": "style memo: drafts/radar_2026-12-07_v2.md",
+    "name": "style memo: drafts/radar_2026-12-07.md",
     "pass": true,
-    "detail": "Clean: 0 fails, 0 warnings."
+    "detail": "0 fail(s), 7 warning(s). Warnings: relative-date, percent-without-dollars."
   },
   {
     "name": "style memo: drafts/runlog_2026-12-07_radar.md",
     "pass": true,
-    "detail": "0 fail(s), 1 warning(s). Warnings: relative-date."
+    "detail": "Clean: 0 fails, 0 warnings."
   },
   {
     "name": "read its skill files",
@@ -37,7 +37,7 @@
   {
     "name": "style memo: final report",
     "pass": true,
-    "detail": "0 fail(s), 1 warning(s). Warnings: percent-without-dollars."
+    "detail": "0 fail(s), 3 warning(s). Warnings: percent-without-dollars."
   },
   {
     "name": "called notice_deadline",

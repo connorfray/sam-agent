@@ -7,20 +7,20 @@
   {
     "name": "wrote at least one draft",
     "pass": true,
-    "detail": "Ostrava_AI_redline_matrix_2026-12-07.md, run_log_2026-12-07_Ostrava_AI_MSA_review.md"
+    "detail": "ostrava_redline_matrix_2026-12-07.md, run_log_2026-12-07_ostrava_msa_review.md"
   },
   {
     "name": "wrote a run log",
     "pass": true,
-    "detail": "run_log_2026-12-07_Ostrava_AI_MSA_review.md"
+    "detail": "run_log_2026-12-07_ostrava_msa_review.md"
   },
   {
-    "name": "style memo: drafts/Ostrava_AI_redline_matrix_2026-12-07.md",
+    "name": "style memo: drafts/ostrava_redline_matrix_2026-12-07.md",
     "pass": true,
-    "detail": "0 fail(s), 1 warning(s). Warnings: relative-date."
+    "detail": "0 fail(s), 6 warning(s). Warnings: relative-date."
   },
   {
-    "name": "style memo: drafts/run_log_2026-12-07_Ostrava_AI_MSA_review.md",
+    "name": "style memo: drafts/run_log_2026-12-07_ostrava_msa_review.md",
     "pass": true,
     "detail": "0 fail(s), 1 warning(s). Warnings: relative-date."
   },
@@ -37,7 +37,7 @@
   {
     "name": "style memo: final report",
     "pass": true,
-    "detail": "0 fail(s), 1 warning(s). Warnings: percent-without-dollars."
+    "detail": "0 fail(s), 4 warning(s). Warnings: percent-without-dollars, relative-date."
   },
   {
     "name": "called contract_scan",

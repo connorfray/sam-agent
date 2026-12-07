@@ -9,10 +9,12 @@
  *
  *   node evals/run-scenarios.mjs [--only radar,redline] [--concurrency 3] [--model <model>] [--skip-review]
  *                                [--publish] [--out <folder>]
+ *   node evals/run-scenarios.mjs --from-run <run folder> --publish
  *
  * Needs: Claude Code signed in, `npm run build` in this repo, and SAM Ask built. Set SAM_ASK_ENTRY to
  * SAM Ask's dist/index.js if it is not in a sibling folder named sam-ask or renewal-math-mcp.
- * --publish copies the summary and each scenario's drafts and report into evals/results/.
+ * --publish copies the summary and each scenario's drafts and report into evals/results/. --from-run
+ * rebuilds the summary from a finished run's results.json instead of running the scenarios again.
  *
  * The agent runs in Claude Code's restricted mode (no shell, file tools confined to the working folder
  * plus the skill folder it reads its playbooks from), with only the listed tools allowed and every other
@@ -36,6 +38,7 @@ const { values: opts } = parseArgs({
     "skip-review": { type: "boolean" },
     publish: { type: "boolean" },
     out: { type: "string" },
+    "from-run": { type: "string" },
   },
 });
 
@@ -52,9 +55,10 @@ function samAskEntry() {
 const checksEntry = join(repo, "dist", "index.js");
 if (!existsSync(checksEntry)) throw new Error("Run npm run build first.");
 
-const stamp = new Date().toISOString().replace(/[:.]/g, "-").slice(0, 19);
+const fromRun = opts["from-run"] ? resolve(opts["from-run"]) : null;
+const stamp = fromRun ? basename(fromRun) : new Date().toISOString().replace(/[:.]/g, "-").slice(0, 19);
 // Outside the repository: Claude Code does not let a session write inside a plugin's own folder.
-const runsDir = join(opts.out ? resolve(opts.out) : join(tmpdir(), "sam-agent-evals"), stamp);
+const runsDir = fromRun ?? join(opts.out ? resolve(opts.out) : join(tmpdir(), "sam-agent-evals"), stamp);
 mkdirSync(runsDir, { recursive: true });
 const mcpConfig = join(runsDir, "mcp.json");
 writeFileSync(
@@ -163,6 +167,8 @@ function autoChecks(s, work, before, calls, report) {
   let allDrafts = "";
   let emailBodies = "";
   let emailOk = false;
+  // CSV drafts are data: the checks search them, the style check does not read them.
+  for (const f of [...latest.values()].filter((d) => /\.csv$/i.test(d))) allDrafts += `\n${readFileSync(join(draftsDir, f), "utf8")}`;
   for (const f of [...latest.values()].filter((d) => /\.(md|txt|eml)$/i.test(d))) {
     const text = readFileSync(join(draftsDir, f), "utf8");
     allDrafts += `\n${text}`;
@@ -305,9 +311,15 @@ async function pool(items, n, fn) {
   return out;
 }
 
-console.log(`Running ${scenarios.length} scenario(s) into ${runsDir}`);
-const results = await pool(scenarios, Number(opts.concurrency), runScenario);
-writeFileSync(join(runsDir, "results.json"), JSON.stringify(results, null, 2));
+let results;
+if (fromRun) {
+  results = JSON.parse(readFileSync(join(runsDir, "results.json"), "utf8"));
+  console.log(`Read ${results.length} result(s) from ${runsDir}`);
+} else {
+  console.log(`Running ${scenarios.length} scenario(s) into ${runsDir}`);
+  results = await pool(scenarios, Number(opts.concurrency), runScenario);
+  writeFileSync(join(runsDir, "results.json"), JSON.stringify(results, null, 2));
+}
 
 const lines = [
   `# SAM Agent scenario results`,

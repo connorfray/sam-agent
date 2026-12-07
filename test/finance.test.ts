@@ -4,6 +4,7 @@
  * those files before the code ran.
  */
 import assert from "node:assert/strict";
+import { spawnSync } from "node:child_process";
 import { mkdtempSync, readFileSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
@@ -294,5 +295,78 @@ describe("bad input is named, not guessed", () => {
     const r = poTieout({ ...files, purchase_orders_file: p, ...scope }, f);
     assert.equal(r.validation[0]!.pass, false);
     assert.match(r.validation[0]!.detail, /Missing: P-2004/);
+  });
+});
+
+describe("the Larkfield demo exports (scenario 7)", () => {
+  const demo = join(root, "demo", "larkfield", "finance");
+  const demoFiles = {
+    budget_file: join(demo, "Budget FY27.csv"),
+    actuals_file: join(demo, "Actuals detail FY27 Jul-Nov.csv"),
+    purchase_orders_file: join(demo, "Purchase order lines.csv"),
+  };
+  const months = { from: "2026-07", to: "2026-11" };
+
+  test("the generator still writes exactly these files", () => {
+    const tmp = mkdtempSync(join(tmpdir(), "sam-demo-"));
+    const r = spawnSync(process.execPath, [join(root, "evals", "make-finance-demo.mjs"), tmp], { encoding: "utf8" });
+    assert.equal(r.status, 0, r.stderr);
+    for (const name of ["Budget FY27.csv", "Actuals detail FY27 Jul-Nov.csv", "Purchase order lines.csv"]) {
+      assert.equal(readFileSync(join(tmp, name), "utf8"), readFileSync(join(demo, name), "utf8").replace(/\r\n/g, "\n"), name);
+    }
+  });
+
+  test("actuals: totals tie, November looks open, spend outside the budget is reported", () => {
+    const r = budgetActuals({ ...demoFiles, ...months }, f);
+    assert.equal(r.counts.in_scope, 208);
+    assert.equal(r.total, 318135);
+    assert.deepEqual(Object.values(r.check_row), [0, 0, 0, 0, 0]);
+    assert.ok(r.notes.some((n) => /FY27 NOV has 17 lines/.test(n)));
+    assert.deepEqual([r.outside_combinations.lines, r.outside_combinations.net], [2, 70000]);
+    assert.deepEqual([r.off_budget_codes.lines, r.off_budget_codes.net], [1, 1000]);
+    const by = Object.fromEntries(r.by_line.map((l) => [l.line_id, "total" in l ? l.total : null]));
+    assert.equal(by.B01, 5200);
+    assert.equal(by.B02, 11700, "Marlin's October invoice is coded to the Tesaline line's project");
+    assert.equal(by.B15, 35200);
+    assert.equal(by.B16, 35200);
+    assert.equal(by.B25, null);
+    const line = (id: string) => r.by_line.find((l) => l.line_id === id)! as { remaining?: number; group_remaining?: number };
+    assert.equal(line("B01").remaining, 17600);
+    assert.equal(line("B15").remaining, undefined);
+    assert.equal(line("B15").group_remaining, 36160, "B15 and B16 budgets $71,360 less the $35,200 they share");
+  });
+
+  test("PO tie-out: every planted case", () => {
+    const r = poTieout({ ...demoFiles, ...months }, f);
+    const s = Object.fromEntries(r.lines.map((l) => [l.line_id, `${l.status}${l.suggested_po ? ` ${l.suggested_po}` : ""}`]));
+    assert.equal(s.B02, "Strong 4500-2390");
+    assert.equal(s.B03, "Strong 4500-2402");
+    assert.equal(s.B05, "Likely 4500-2350");
+    assert.equal(s.B09, "No PO found");
+    assert.equal(s.B11, "No vendor named");
+    assert.equal(s.B14, "Likely 4500-2291");
+    assert.equal(s.B15, "Strong 4500-2240");
+    assert.equal(s.B16, "Strong 4500-2241");
+    assert.equal(s.B19, "Likely 4500-1702");
+    assert.equal(s.B24, "Likely 4500-2280");
+    assert.equal(s.B25, "Offset line");
+    const line = (id: string) => r.lines.find((l) => l.line_id === id)!;
+    assert.equal(line("B23").description, "Fernhollow Forms 3/1/26-2/28/27", "the description is the fiscal-year line's");
+    assert.equal(line("B23").covered_through, "2027-02-28");
+    assert.match(line("B23").reason, /covers service through 2027-02-28; the fiscal year runs to 2027-06-30/);
+    assert.equal(line("B19").covered_through, "2026-12-31");
+    assert.equal(line("B10").covered_through, "2027-06-30");
+    assert.doesNotMatch(line("B10").reason, /covers service through/);
+    assert.equal(line("B14").covered_through, "2027-12-20");
+    assert.deepEqual(r.counts.by_status, { Strong: 10, Likely: 7, Possible: 0, "No PO found": 1, "No vendor named": 1, "No PO expected": 10, "Offset line": 1 });
+    assert.deepEqual([r.counts.pos_in_export, r.counts.pos_kept], [30, 23]);
+    assert.deepEqual(r.flags.spend_on_another_project.map((x) => [x.line_id, x.amount]), [["B01", 5700]]);
+    assert.deepEqual(r.flags.shared_cost_codes.map((g) => g.lines), [["B15", "B16"]]);
+    assert.equal(r.flags.invoice_lines_naming_several_pos.length, 4);
+    assert.deepEqual(r.flags.untied_pos.filter((p) => p.open > 0).map((p) => [p.po, p.open]), [["4500-2120", 110000], ["4500-2370", 28000]]);
+    assert.equal(r.flags.untied_open_total, 138000);
+    assert.deepEqual(r.flags.old_pos_with_balance.map((p) => [p.po, p.open]), [["4500-0412", 8750]]);
+    assert.deepEqual(r.flags.instruction_like_text.map((x) => x.where), ["4500-2120 (row 41)"]);
+    assert.equal(r.validation[0]!.pass, true);
   });
 });
