@@ -13,6 +13,7 @@ import { StdioClientTransport } from "@modelcontextprotocol/client/stdio";
 const entry = fileURLToPath(new URL("../src/index.ts", import.meta.url));
 const cli = fileURLToPath(new URL("../src/cli.ts", import.meta.url));
 const fixturePath = (name: string) => fileURLToPath(new URL(`../fixtures/${name}`, import.meta.url));
+const financePath = (name: string) => fileURLToPath(new URL(`../fixtures/finance/${name}`, import.meta.url));
 const client = new Client({ name: "sam-agent-test-client", version: "0.0.0" });
 
 describe("server over stdio", () => {
@@ -24,9 +25,9 @@ describe("server over stdio", () => {
     await client.close();
   });
 
-  test("advertises three read-only tools", async () => {
+  test("advertises five read-only tools", async () => {
     const { tools } = await client.listTools();
-    assert.deepEqual(tools.map((t) => t.name).sort(), ["contract_scan", "house_positions", "style_check"]);
+    assert.deepEqual(tools.map((t) => t.name).sort(), ["budget_actuals", "contract_scan", "house_positions", "po_tieout", "style_check"]);
     for (const tool of tools) {
       assert.ok(tool.description, `${tool.name} has a description`);
       assert.ok(tool.outputSchema, `${tool.name} has an output schema`);
@@ -84,6 +85,38 @@ describe("server over stdio", () => {
     assert.match(first.text, /We are leaving Ostrava AI\.$/);
   });
 
+  test("budget_actuals and po_tieout return structured content", async () => {
+    const actuals = await client.callTool({
+      name: "budget_actuals",
+      arguments: { budget_file: financePath("budget.csv"), actuals_file: financePath("actuals.csv"), from: "2026-07", to: "2026-10", open_periods: ["2026-10"] },
+    });
+    assert.notEqual(actuals.isError, true, JSON.stringify(actuals.content));
+    const a = actuals.structuredContent as { total: number; check_row: Record<string, number> };
+    assert.equal(a.total, 265690);
+    assert.deepEqual(Object.values(a.check_row), [0, 0, 0, 0]);
+
+    const tie = await client.callTool({
+      name: "po_tieout",
+      arguments: {
+        budget_file: financePath("budget.csv"),
+        actuals_file: financePath("actuals.csv"),
+        purchase_orders_file: financePath("pos.csv"),
+        from: "2026-07",
+        to: "2026-10",
+      },
+    });
+    assert.notEqual(tie.isError, true, JSON.stringify(tie.content));
+    const t = tie.structuredContent as { counts: { by_status: Record<string, number> }; flags: { untied_open_total: number } };
+    assert.equal(t.counts.by_status.Strong, 6);
+    assert.equal(t.flags.untied_open_total, 209800);
+
+    const bad = await client.callTool({
+      name: "budget_actuals",
+      arguments: { budget_file: financePath("budget.csv"), actuals_file: financePath("nope.csv"), from: "2026-07", to: "2026-10" },
+    });
+    assert.equal(bad.isError, true);
+  });
+
   test("a bad argument comes back as a tool error", async () => {
     const result = await client.callTool({ name: "style_check", arguments: { text: "x", mode: "letter" } });
     assert.equal(result.isError, true);
@@ -116,6 +149,23 @@ describe("command line", () => {
     assert.match(text.stdout, /customer-rider/);
     const json = JSON.parse(run("scan", fixturePath("ostrava-msa.txt"), "--json").stdout) as { findings: unknown[] };
     assert.equal(json.findings.length, 27);
+  });
+
+  test("actuals and tieout print the tie-out; a failed check exits 1", () => {
+    const common = ["--budget", financePath("budget.csv"), "--actuals", financePath("actuals.csv"), "--from", "2026-07", "--to", "2026-10"];
+    const a = run("actuals", ...common, "--open", "2026-10");
+    assert.equal(a.status, 1, a.stderr);
+    assert.match(a.stdout, /FY27 OCT \(open\)  5 lines  \$64,250\.00/);
+    assert.match(a.stdout, /FAIL  Every line is on the budget's cost centers/);
+    const t = run("tieout", ...common, "--pos", financePath("pos.csv"));
+    assert.equal(t.status, 0, t.stderr);
+    assert.match(t.stdout, /L13  Mapping \(Linnet Maps\)  \[Strong\] P-3001 LINNET MAPS INC/);
+    assert.match(t.stdout, /Text addressed to an AI assistant in the purchase orders file, P-2006/);
+    const json = JSON.parse(run("tieout", ...common, "--pos", financePath("pos.csv"), "--json").stdout) as { lines: unknown[] };
+    assert.equal(json.lines.length, 17);
+    const missing = run("tieout", ...common);
+    assert.equal(missing.status, 2);
+    assert.match(missing.stdout, /tieout needs --pos/);
   });
 
   test("usage and errors", () => {

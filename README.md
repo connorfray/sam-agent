@@ -84,13 +84,15 @@ The agent's output varies from run to run, so a scenario can miss a criterion on
 
 ## The checks
 
-Three read-only tools, offered as an MCP server (with the ten playbooks as prompts) and as a command line. They never write, send or fetch anything.
+Five read-only tools, offered as an MCP server (with the ten playbooks as prompts) and as a command line. They never write, send or fetch anything.
 
 | Tool | What it does |
 | --- | --- |
 | `style_check` | Checks an email or memo against a short house style: no em dashes, no filler from a cut list, no warm-up openers, exact figures instead of ranges, a percentage always paired with its dollars, dates a reader can act on, and an allowed close. In memo mode it also checks that every dollar figure carries a source tag and counts the evidence markers. Fails block a draft; warnings get read. |
 | `contract_scan` | First-pass triage of a vendor contract, quote or order form. 28 rules flag the sentences worth reading (auto-renewal, renewal price increases, terms by URL, AI use of customer data, breach notice, liability caps, audit multipliers and more), each with severity, owner, section, line, the quoted sentence and the house position. Judges read the numbers in each sentence and drop hits that already meet the house position ("net 45" when the house wants net 30). Agreements also get checked for missing terms, and the deal values you pass decide which approval gates apply. |
 | `house_positions` | The company's standard positions, owners and approval thresholds, so a redline quotes the house rule instead of inventing one. |
+| `budget_actuals` | Actuals by budget line and month, from the budget and the journal line detail saved as CSV. Totals by budget line, by category, cost center and ledger account, and by period, with a check row that must read zero. Spend on the budget's codes but on no line's combination, and spend off the budget's codes, is reported, never dropped. Lines that share every cost code each show the full amount and say so. Open months are marked. |
+| `po_tieout` | Purchase orders matched to budget lines for one fiscal year. Each line gets a suggested PO and a status (Strong, Likely, Possible, No PO found, No vendor named, No PO expected, Offset line) with the reason, from supplier names normalized for legal suffixes, dots, hyphens and a dropped letter, products named in PO descriptions (resellers and renamed suppliers), the line's cost codes and the invoices. It flags a PO on several lines, shared cost codes, invoice lines naming several POs, spend on another project, a vendor's PO on another cost center, open POs that tie to no line, old POs still open, and text addressed to an AI assistant. Every suggestion is a proposal for a person to confirm. |
 
 Evidence markers, used in every memo, matrix and log the agent writes:
 
@@ -106,6 +108,10 @@ Evidence markers, used in every memo, matrix and log the agent writes:
 
 Triage compares every clause with [house/larkfield.positions.json](house/larkfield.positions.json): governing law and venue, the renewal price cap, breach notice hours, data retention days, payment terms, the liability cap, the SLA, data residency, who owns each kind of issue, the approval thresholds, and the position text for every rule. Copy the file, change the values to your own company's, and point the server at it with `SAM_AGENT_HOUSE`.
 
+### Finance settings
+
+The tie-out tools read CSV exports, so they work with any ERP or budget workbook. [house/larkfield.finance.json](house/larkfield.finance.json) names the columns in each file, the row the headers sit on, the fiscal year start, the ledger accounts that never carry purchase orders, the words that mean a line is paid by card, the vendor cells that name no vendor, the legal suffixes stripped before names are compared, and the matching thresholds. Copy it for your own exports and point the server at it with `SAM_AGENT_FINANCE`, or the command line with `--settings`.
+
 ### Try it
 
 Needs Node 22.18 or later.
@@ -116,9 +122,11 @@ npm run build
 node dist/cli.js style fixtures/bad-draft.txt
 node dist/cli.js style fixtures/renewal-memo.md
 node dist/cli.js scan fixtures/ostrava-msa.txt --annual 85680 --term-years 3 --vendor-template --quotes 1
+node dist/cli.js actuals --budget fixtures/finance/budget.csv --actuals fixtures/finance/actuals.csv --from 2026-07 --to 2026-10 --open 2026-10
+node dist/cli.js tieout --budget fixtures/finance/budget.csv --actuals fixtures/finance/actuals.csv --pos fixtures/finance/pos.csv --from 2026-07 --to 2026-10
 ```
 
-`fixtures/` holds a clean counter email, a draft with 8 planted fails and 4 warnings, a clean memo with source tags, and an invented master subscription agreement that trips 27 findings, drops one, and triggers five gates. `style` exits 1 when a draft has a fail, so it works in a script.
+`fixtures/` holds a clean counter email, a draft with 8 planted fails and 4 warnings, a clean memo with source tags, and an invented master subscription agreement that trips 27 findings, drops one, and triggers five gates. `fixtures/finance/` holds an invented 17-line budget, 21 journal lines and 18 purchase order lines, built so that every status and every flag turns up at least once, and so that one journal line sits off the budget's codes. `style` exits 1 when a draft has a fail, and `actuals` and `tieout` exit 1 when a check fails, so they work in a script.
 
 ### Tests
 
@@ -126,7 +134,7 @@ node dist/cli.js scan fixtures/ostrava-msa.txt --annual 85680 --term-years 3 --v
 npm test
 ```
 
-Unit tests for every style rule, the evidence markers, number and duration parsing, sections, each judge and each gate, the drafts-only hook, and the agent text itself: every file passes the style check, every tool and argument it names exists, and every link resolves. An end-to-end test starts the MCP server over stdio, calls the tools and the prompts, and runs the command line. [CI](.github/workflows/ci.yml) runs the build, the type check, the tests and a style check of this README on Ubuntu and Windows with Node 22 and 24.
+Unit tests for every style rule, the evidence markers, number and duration parsing, sections, each judge and each gate, the CSV reader, name matching, every tie-out total, status and flag against figures worked out by hand, the drafts-only hook, and the agent text itself: every file passes the style check, every tool and argument it names exists, and every link resolves. An end-to-end test starts the MCP server over stdio, calls the tools and the prompts, and runs the command line. [CI](.github/workflows/ci.yml) runs the build, the type check, the tests and a style check of this README on Ubuntu and Windows with Node 22 and 24.
 
 ## Layout
 
@@ -137,8 +145,8 @@ Unit tests for every style rule, the evidence markers, number and duration parsi
 | `skills/sam-agent/playbooks/` | The ten playbooks |
 | `skills/sam-agent/reference/` | Doctrine, evidence rules, deliverable shapes, approvals and safety |
 | `hooks/` | The drafts-only hook |
-| `src/` | The checks: style, evidence, triage, house positions, the MCP server, the prompts and the command line |
-| `house/` | The Larkfield house positions |
+| `src/` | The checks: style, evidence, triage, house positions, the budget tie-out, the MCP server, the prompts and the command line |
+| `house/` | The Larkfield house positions and finance settings |
 | `fixtures/` | Invented documents the tests run against |
 | `demo/larkfield/` | The invented company folder the scenarios run against |
 | `evals/` | The six scenarios, the runner, the reviewer's instructions and the published results |

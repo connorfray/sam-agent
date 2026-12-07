@@ -1,0 +1,18 @@
+Line ID,Owner,Category,Title,Vendor,FY27 Budget,Cost Center,Program,Project,Ledger Account
+L01,Dana Whitlock,Software,Team chat,Marlin Labs,"$22,800.00",CC100,PG10,PJ1001,6100:Software Subscriptions
+L02,Dana Whitlock,Software,Forms platform,Quillstream,15000,CC100,PG10,PJ1002,6100:Software Subscriptions
+L03,Dana Whitlock,Software,Survey tool,Tamberlane,"31,200",CC100,PG10,PJ1003,6100:Software Subscriptions
+L04,Dana Whitlock,Software,Forms platform offset,Quillstream,"(15,000.00)",CC100,PG10,PJ1002,6100:Software Subscriptions
+L05,Dana Whitlock,Software,Kestrel Boards whiteboard,*manually added,0,CC100,PG10,PJ1004,6100:Software Subscriptions
+L06,Priya Raman,Software,Analytics,Sorrel Analytics,"48,000",CC200,PG10,PJ2001,6100:Software Subscriptions
+L07,Priya Raman,Software,Integration platform,Brightwell,"36,000",CC200,PG10,PJ2002,6100:Software Subscriptions
+L08,Priya Raman,Software,Log monitoring,Tesaline,"12,000",CC200,PG10,PJ2003,6100:Software Subscriptions
+L09,Priya Raman,Consulting,Contractor support,TBD,"60,000",CC200,PG20,PJ2001,6200:Professional Services
+L10,Priya Raman,Internal,Internal IT recharge,Internal IT,,CC200,PG10,PJ2001,6300:Internal Charges
+L11,Joon-ho Park,Software,Firewall subscription,Halberd,"9,800",CC300,PG10,PJ3002,6100:Software Subscriptions
+L12,Joon-ho Park,Software,App store purchases,P-card,"2,400",CC300,PG20,PJ3002,6100:Software Subscriptions
+L13,Joon-ho Park,Software,Mapping,Linnet Maps,"20,000",CC300,PG10,PJ3001,6100:Software Subscriptions
+L14,Joon-ho Park,Software,Mapping add-on,Linnet Maps,"5,000",CC300,PG10,PJ3001,6100:Software Subscriptions
+L15,Dana Whitlock,Software,Coding assistant seats,Ostrava AI,"84,000",CC100,PG10,PJ1005,
+L16,Joon-ho Park,Travel,Conference travel,Various,"4,000",CC300,PG10,PJ3001,6400:Travel
+L17,Priya Raman,Consulting,Monitoring setup,Tessaline,"8,000",CC200,PG10,PJ2003,6200:Professional Services

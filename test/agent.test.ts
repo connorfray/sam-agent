@@ -47,7 +47,17 @@ const SAM_ASK: Record<string, string[]> = {
   daybook_vendor_record: ["vendor", "category_id"],
   daybook_search: ["q", "category", "from", "to", "open_only", "limit"],
 };
-const CHECKS = ["style_check", "contract_scan", "house_positions"];
+const CHECKS = [
+  "style_check",
+  "contract_scan",
+  "house_positions",
+  "budget_actuals",
+  "po_tieout",
+  "budget_file",
+  "actuals_file",
+  "purchase_orders_file",
+  "open_periods",
+];
 const KNOWN = new Set([...Object.keys(SAM_ASK), ...Object.values(SAM_ASK).flat(), ...CHECKS]);
 
 describe("agent text", () => {

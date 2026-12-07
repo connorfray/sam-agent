@@ -1,0 +1,24 @@
+Accounting Date,Journal Number,Journal Source,Journal Memo,Line Memo,Ledger Account,Cost Center,Program,Project,Supplier,Merchant,Purchase Orders,Invoice Number,Spend Category,Debit,Credit,Net Amount
+7/15/2026,AP-10021,Supplier Invoice,Marlin Labs annual,,6100:Software Subscriptions,CC100,PG10,PJ1001,MARLIN LABS INC,,P-1001,ML-2207,Software Subscription (SC01),"22,800.00",0.00,"22,800.00"
+7/3/2026,AP-10007,Supplier Invoice,Quillstream Sign via Harborline,,6100:Software Subscriptions,CC100,PG10,PJ1002,HARBORLINE SOFTWARE PARTNERS LLC,,P-1002,HB-5512,Software Subscription (SC01),"15,000.00",0.00,"15,000.00"
+8/12/2026,AP-10133,Supplier Invoice,Kestrel Boards seats,,6100:Software Subscriptions,CC100,PG10,PJ1004,KESTREL BOARDS PTY LTD,,P-1005,KB-0091,Software Subscription (SC01),"1,200.00",0.00,"1,200.00"
+7/20/2026,AP-10044,Supplier Invoice,Ostrava AI first half CY2026 true-up,,6100:Software Subscriptions,CC100,PG10,PJ1005,OSTRAVA A.I. INC,,P-1010,OS-3301,Software Subscription (SC01),"42,000.00",0.00,"42,000.00"
+9/9/2026,AP-10208,Supplier Invoice,Halberd firewall half year,,6100:Software Subscriptions,CC100,PG10,PJ2001,HALBERD NETWORKS INC,,P-1009,HN-118,Software Subscription (SC01),"4,800.00",0.00,"4,800.00"
+8/18/2026,AP-10150,Supplier Invoice,Northgate renewal,,6100:Software Subscriptions,CC200,PG10,PJ2001,NORTHGATE DATA HOLDINGS,,P-2001,NG-7731,Software Subscription (SC01),"48,000.00",0.00,"48,000.00"
+7/22/2026,AP-10051,Supplier Invoice,Brightwell year two,,6100:Software Subscriptions,CC200,PG10,PJ2001,BRIGHTWELL INTEGRATION CORP,,P-2002,BW-2027,Software Subscription (SC01),"36,000.00",0.00,"36,000.00"
+9/25/2026,AP-10266,Supplier Invoice,Tessaline first half,,6100:Software Subscriptions,CC200,PG10,PJ2003,TESSALINE SYSTEMS,,P-2003,TS-404,Software Subscription (SC01),"6,000.00",0.00,"6,000.00"
+8/30/2026,AP-10171,Supplier Invoice,Apexline August,,6200:Professional Services,CC200,PG20,PJ2001,APEXLINE STAFFING INC,,P-2004,AX-0830,Consulting Services (SC02),"8,000.00",0.00,"8,000.00"
+9/30/2026,AP-10290,Supplier Invoice,Apexline September,,6200:Professional Services,CC200,PG20,PJ2001,APEXLINE STAFFING INC,,P-2004,AX-0930,Consulting Services (SC02),"7,000.00",0.00,"7,000.00"
+10/5/2026,AP-10302,Supplier Invoice,Linnet Maps renewal and add-on,Base platform,6100:Software Subscriptions,CC300,PG10,PJ3001,LINNET MAPS INC,,"P-3001
+P-3002",LM-77,Software Subscription (SC01),"20,000.00",0.00,"20,000.00"
+10/5/2026,AP-10302,Supplier Invoice,Linnet Maps renewal and add-on,Routing add-on,6100:Software Subscriptions,CC300,PG10,PJ3001,LINNET MAPS INC,,"P-3001
+P-3002",LM-77,Software Subscription (SC01),"5,000.00",0.00,"5,000.00"
+7/31/2026,IC-0701,Internal Charge,IT recharge July,,6300:Internal Charges,CC200,PG10,PJ2001,,,,,Internal Recharge (SC03),"3,100.00",0.00,"3,100.00"
+8/31/2026,IC-0801,Internal Charge,IT recharge August,,6300:Internal Charges,CC200,PG10,PJ2001,,,,,Internal Recharge (SC03),"3,100.00",0.00,"3,100.00"
+9/30/2026,IC-0901,Internal Charge,IT recharge September,,6300:Internal Charges,CC200,PG10,PJ2001,,,,,Internal Recharge (SC03),"3,100.00",0.00,"3,100.00"
+10/31/2026,IC-1001,Internal Charge,IT recharge October,,6300:Internal Charges,CC200,PG10,PJ2001,,,,,Internal Recharge (SC03),"3,250.00",0.00,"3,250.00"
+8/14/2026,EX-0412,Expense Report,Expense report travel,Conference train fare,6400:Travel,CC300,PG10,PJ3001,,,,,Travel (SC04),640.00,0.00,640.00
+8/22/2026,EX-0433,Expense Report,Expense report,App store purchase,6100:Software Subscriptions,CC300,PG20,PJ3002,,FIELDKIT APPS,,,Software Subscription (SC01),"1,200.00",0.00,"1,200.00"
+9/12/2026,JE-000412,Manual Journal,Marlin Labs credit memo,,6100:Software Subscriptions,CC100,PG10,PJ1001,,,,,,0.00,500.00,(500.00)
+10/14/2026,AP-10340,Supplier Invoice,Vantage radio milestone 3,,6200:Professional Services,CC300,PG20,PJ3001,VANTAGE RADIO SYSTEMS,,P-2006,VR-0003,Consulting Services (SC02),"35,000.00",0.00,"35,000.00"
+10/20/2026,AP-10355,Supplier Invoice,Misc software,,6100:Software Subscriptions,CC900,PG10,PJ1001,DELLWOOD TOOLS,,,DW-12,Software Subscription (SC01),"1,000.00",0.00,"1,000.00"

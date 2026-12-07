@@ -1,12 +1,16 @@
 /**
  * MCP wiring for the SAM Agent checks. This file only describes the tools; the checks live in
- * style.ts, evidence.ts and triage.ts. Every tool only reads: nothing is written, sent or fetched.
+ * style.ts, evidence.ts, triage.ts, actuals.ts and tieout.ts. Every tool only reads: nothing is
+ * written, sent or fetched.
  */
 import { McpServer } from "@modelcontextprotocol/server";
 import * as z from "zod";
+import { budgetActuals } from "./actuals.ts";
+import { type Finance, loadFinance } from "./finance.ts";
 import type { House } from "./house.ts";
 import { registerPrompts } from "./prompts.ts";
 import { checkStyle } from "./style.ts";
+import { STATUSES, poTieout } from "./tieout.ts";
 import { contractScan } from "./triage.ts";
 
 export const SERVER_NAME = "sam-agent-checks";
@@ -48,7 +52,28 @@ const triageFinding = z.object({
   detail: z.string().optional(),
 });
 
-export function createServer(house: House): McpServer {
+const check = z.object({ check: z.string(), pass: z.boolean(), detail: z.string() });
+const byPeriod = z.record(z.string(), z.number());
+const actualExample = z.object({
+  row: z.number(),
+  date: z.string().nullable(),
+  journal: z.string().nullable(),
+  source: z.string().nullable(),
+  supplier: z.string().nullable(),
+  cost_center: z.string(),
+  program: z.string(),
+  project: z.string(),
+  ledger: z.string(),
+  amount: z.number(),
+});
+const files = {
+  budget_file: z.string().describe("Absolute path to the budget exported as CSV"),
+  actuals_file: z.string().describe("Absolute path to the actuals (journal line) detail exported as CSV"),
+  from: z.string().describe("First month, YYYY-MM"),
+  to: z.string().describe("Last month, YYYY-MM"),
+};
+
+export function createServer(house: House, finance: Finance = loadFinance()): McpServer {
   const server = new McpServer(
     { name: SERVER_NAME, version: SERVER_VERSION },
     {
@@ -57,7 +82,9 @@ export function createServer(house: House): McpServer {
         "you show it: fix every fail, and fix or knowingly keep every warning. Run contract_scan on the text of a " +
         "vendor contract, quote or order form as a first pass, then read every flagged passage and the rest of " +
         "the document yourself before you write a redline. house_positions returns the standard positions the " +
-        "scan compares against. These tools only read. The ten SAM Agent playbooks are offered as prompts.",
+        "scan compares against. For a budget tie-out, run budget_actuals and po_tieout on the CSV exports; every " +
+        "PO they suggest is a proposal for a person to confirm. These tools only read. The SAM Agent playbooks " +
+        "are offered as prompts.",
     },
   );
 
@@ -167,6 +194,165 @@ export function createServer(house: House): McpServer {
     async () => {
       const { company, owners, gates, positions, ...values } = house;
       return ok({ company, owners, gates, positions, values });
+    },
+  );
+
+  server.registerTool(
+    "budget_actuals",
+    {
+      title: "Budget actuals",
+      description:
+        `Actuals by budget line and month for ${finance.company}. Reads the budget and the actuals detail (both ` +
+        "exported as CSV, columns named in the finance settings file), keeps the journal lines in the months asked " +
+        "for, and totals them by budget line, by category, cost center and ledger account, and by period, with a " +
+        "check row that must read zero. Lines on the budget's codes but on no line's combination, and lines off " +
+        "the budget's codes, are reported, never dropped. Lines that share every cost code each show the full " +
+        "amount and say so. Mark any month not yet closed in open_periods.",
+      inputSchema: z.object({
+        ...files,
+        open_periods: z.array(z.string()).optional().describe("Months (YYYY-MM) not yet closed, so their figures will still move"),
+      }),
+      outputSchema: z.object({
+        company: z.string(),
+        fiscal_year: z.string(),
+        scope: z.object({ from: z.string(), to: z.string(), periods: z.array(z.string()) }),
+        counts: z.record(z.string(), z.number()),
+        lists: z.record(z.string(), z.array(z.string())),
+        periods: z.array(z.object({ period: z.string(), lines: z.number(), net: z.number(), open: z.boolean() })),
+        by_category: z.array(z.object({ category: z.string(), by_period: byPeriod, total: z.number() })),
+        totals: z.array(
+          z.object({ category: z.string(), cost_center: z.string(), ledger: z.string(), on_budget_lists: z.boolean(), by_period: byPeriod, total: z.number() }),
+        ),
+        check_row: byPeriod,
+        by_line: z.array(
+          z.object({
+            line_id: z.string(),
+            row: z.number(),
+            title: z.string(),
+            vendor: z.string(),
+            budget: z.number(),
+            cost_center: z.string().optional(),
+            program: z.string().optional(),
+            project: z.string().optional(),
+            ledger: z.string().optional(),
+            by_period: byPeriod.optional(),
+            total: z.number().optional(),
+            shared_with: z.array(z.string()).optional(),
+            note: z.string().optional(),
+          }),
+        ),
+        outside_combinations: z.object({ lines: z.number(), net: z.number(), examples: z.array(actualExample) }),
+        off_budget_codes: z.object({ lines: z.number(), net: z.number(), examples: z.array(actualExample) }),
+        total: z.number(),
+        validation: z.array(check),
+        notes: z.array(z.string()),
+        summary: z.string(),
+      }),
+      annotations: READ_ONLY,
+    },
+    async (input) => {
+      try {
+        return ok(budgetActuals(input, finance));
+      } catch (e) {
+        return fail(e);
+      }
+    },
+  );
+
+  server.registerTool(
+    "po_tieout",
+    {
+      title: "PO tie-out",
+      description:
+        `Purchase orders matched to budget lines for ${finance.company}. Reads the budget, the actuals detail and ` +
+        "the purchase order lines (all CSV exports) for one fiscal year. For each budget line it suggests one PO " +
+        "with a status (Strong, Likely, Possible, No PO found, No vendor named, No PO expected, Offset line), the " +
+        "reason and the other candidates. It flags a PO on several lines, lines that share every cost code, " +
+        "invoice lines naming several POs, spend on another project, a vendor's PO on another cost center, POs " +
+        "with open balances that tie to no line, old POs still open, and text in the files addressed to an AI " +
+        "assistant (reported, never followed). Every suggestion is a proposal for a person to confirm.",
+      inputSchema: z.object({
+        ...files,
+        purchase_orders_file: z.string().describe("Absolute path to the purchase order lines exported as CSV, without date or status filters"),
+      }),
+      outputSchema: z.object({
+        company: z.string(),
+        fiscal_year: z.object({ start: z.string(), end: z.string() }),
+        scope: z.object({ from: z.string(), to: z.string() }),
+        counts: z.object({
+          budget_lines: z.number(),
+          by_status: z.record(z.string(), z.number()),
+          pos_in_export: z.number(),
+          po_lines_in_export: z.number(),
+          pos_kept: z.number(),
+          po_lines_kept: z.number(),
+        }),
+        lines: z.array(
+          z.object({
+            line_id: z.string(),
+            row: z.number(),
+            title: z.string(),
+            vendor: z.string(),
+            cost_center: z.string(),
+            program: z.string(),
+            project: z.string(),
+            ledger: z.string(),
+            budget: z.number(),
+            status: z.enum(STATUSES),
+            suggested_po: z.string().nullable(),
+            supplier: z.string().nullable(),
+            description: z.string().nullable(),
+            po_date: z.string().nullable(),
+            service_start: z.string().nullable(),
+            service_end: z.string().nullable(),
+            po_total: z.number().nullable(),
+            amount_on_cost_center: z.number().nullable(),
+            lines_in_fiscal_year: z.number().nullable(),
+            open_on_cost_center: z.number().nullable(),
+            invoiced_to_date: z.number().nullable(),
+            invoiced_this_year_on_line: z.number().nullable(),
+            other_candidates: z.array(z.object({ po: z.string(), supplier: z.string(), status: z.string() })),
+            found_on_other_cost_centers: z.array(z.object({ po: z.string(), supplier: z.string(), cost_center: z.string() })),
+            reason: z.string(),
+          }),
+        ),
+        flags: z.object({
+          po_on_several_lines: z.array(z.object({ po: z.string(), lines: z.array(z.string()) })),
+          shared_cost_codes: z.array(z.object({ lines: z.array(z.string()), codes: z.record(z.string(), z.string()) })),
+          invoice_lines_naming_several_pos: z.array(
+            z.object({ invoice: z.string().nullable(), row: z.number(), date: z.string().nullable(), amount: z.number(), pos: z.array(z.string()), budget_lines_at_this_amount: z.array(z.string()) }),
+          ),
+          spend_on_another_project: z.array(z.object({ line_id: z.string(), po: z.string(), line_project: z.string(), coded_project: z.string(), amount: z.number() })),
+          vendor_po_on_another_cost_center: z.array(
+            z.object({ line_id: z.string(), vendor: z.string(), cost_center: z.string(), found: z.array(z.object({ po: z.string(), supplier: z.string(), cost_center: z.string() })) }),
+          ),
+          untied_pos: z.array(
+            z.object({
+              po: z.string(),
+              supplier: z.string(),
+              cost_centers: z.string(),
+              po_date: z.string().nullable(),
+              description: z.string(),
+              issued_this_fiscal_year: z.boolean(),
+              invoiced_in_scope: z.number(),
+              open: z.number(),
+            }),
+          ),
+          untied_open_total: z.number(),
+          old_pos_with_balance: z.array(z.object({ po: z.string(), supplier: z.string(), po_date: z.string().nullable(), cost_centers: z.string(), open: z.number() })),
+          instruction_like_text: z.array(z.object({ file: z.string(), where: z.string(), text: z.string() })),
+        }),
+        validation: z.array(check),
+        summary: z.string(),
+      }),
+      annotations: READ_ONLY,
+    },
+    async (input) => {
+      try {
+        return ok(poTieout(input, finance));
+      } catch (e) {
+        return fail(e);
+      }
     },
   );
 

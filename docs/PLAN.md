@@ -10,7 +10,7 @@ Each phase is committed and checked before the next one starts.
 | 3 (done) | The agent: operating loop, the ten playbooks, the three lenses, the approval protocol and the final report shape, as a Claude Code agent and skill, plus MCP prompts for Claude Desktop and a hook that keeps writes in the drafts folder, packaged as a Claude Code plugin | sam-agent |
 | 4 (done) | Fictional Larkfield quotes and contracts, and end-to-end scenarios (radar, notice letter, counter email, redline review, tracker change proposal, an injection attempt) judged by a reviewer agent | sam-agent |
 | 5 (done) | README, a section on the SAM family landing page, CI | sam-agent, sam-family-site |
-| 6a | Budget tie-out tools: actuals by budget line and period, and purchase orders matched to budget lines, read from ERP exports saved as CSV, with a finance settings file and golden tests | sam-agent |
+| 6a (done) | Budget tie-out tools: actuals by budget line and period, and purchase orders matched to budget lines, read from ERP exports saved as CSV, with a finance settings file and golden tests | sam-agent |
 | 6b | The budget tie-out playbook, invented Larkfield budget, actuals and purchase order files with planted traps, and a seventh scenario | sam-agent |
 | 6c | README and landing page updates for the Finance lens | sam-agent, sam-family-site |
 

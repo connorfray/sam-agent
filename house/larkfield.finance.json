@@ -1,0 +1,73 @@
+{
+  "company": "Larkfield Group",
+  "fiscal_year": { "start_month": 7, "named_for": "end_year" },
+  "columns": {
+    "budget": {
+      "line_id": "Line ID",
+      "owner": "Owner",
+      "category": "Category",
+      "title": "Title",
+      "vendor": "Vendor",
+      "budget": "FY27 Budget",
+      "cost_center": "Cost Center",
+      "program": "Program",
+      "project": "Project",
+      "ledger": "Ledger Account"
+    },
+    "actuals": {
+      "date": "Accounting Date",
+      "journal": "Journal Number",
+      "source": "Journal Source",
+      "memo": "Journal Memo",
+      "line_memo": "Line Memo",
+      "ledger": "Ledger Account",
+      "cost_center": "Cost Center",
+      "program": "Program",
+      "project": "Project",
+      "supplier": "Supplier",
+      "merchant": "Merchant",
+      "po": "Purchase Orders",
+      "invoice": "Invoice Number",
+      "spend_category": "Spend Category",
+      "debit": "Debit",
+      "credit": "Credit",
+      "net": "Net Amount"
+    },
+    "purchase_orders": {
+      "po": "PO Number",
+      "status": "PO Status",
+      "supplier": "Supplier",
+      "po_date": "PO Date",
+      "po_total": "PO Total",
+      "invoiced_total": "Total Invoiced",
+      "line": "Line",
+      "description": "Line Description",
+      "line_amount": "Line Amount",
+      "open_amount": "Open Amount",
+      "service_start": "Service Start",
+      "service_end": "Service End",
+      "spend_category": "Spend Category",
+      "cost_center": "Cost Center",
+      "program": "Program",
+      "project": "Project",
+      "memo": "Memo"
+    }
+  },
+  "header_row": { "budget": 1, "actuals": 1, "purchase_orders": 1 },
+  "no_po_ledgers": ["6300", "6400"],
+  "card_paid_markers": ["P-card", "Purchasing card", "Card paid"],
+  "unusable_vendor_values": ["TBD", "Various", "N/A", "Unknown"],
+  "vendor_note_prefix": "*",
+  "strip_words": [
+    "INC", "LLC", "LLP", "CORP", "CORPORATION", "CO", "COMPANY", "LTD", "LIMITED", "PTY", "PLC", "GMBH", "DBA", "THE",
+    "USA", "AMERICA", "INTERNATIONAL", "GROUP", "HOLDINGS", "SOFTWARE", "SYSTEMS", "SOLUTIONS", "SERVICES",
+    "TECHNOLOGIES", "TECHNOLOGY", "GLOBAL", "AND"
+  ],
+  "strip_prefixes": ["Reseller:"],
+  "matching": {
+    "name_similarity": 0.88,
+    "min_word_length": 5,
+    "budget_band_percent": 20,
+    "stale_po_years": 5
+  }
+}
