@@ -2,7 +2,9 @@
 
 An AI agent for software renewals and contract negotiation. You ask it things like "the renewal quotes came in", "is this MSA ok" or "how much did we save", and it gives back a draft you can check line by line: every figure calculated by a tested tool, every figure tagged with the document it came from, and every decision left to you.
 
-Status: in progress. This repository is being built in phases (see [docs/PLAN.md](docs/PLAN.md)). The agent, the checks it runs on its own work, the fictional demo documents and the end-to-end scenarios are done and tested; CI and final polish come next.
+Status: working and tested. It was built in phases (see [docs/PLAN.md](docs/PLAN.md)), and CI runs the build, the type check and the tests on every push.
+
+To see what it produces, read [the latest scenario run](evals/results/README.md): six requests against an invented company's documents, with the agent's reports, its drafts and a separate reviewer's verdict on each.
 
 All data in this repo is synthetic. The documents belong to Larkfield Group, the fictional company the whole SAM family shares. Vendor names, products, people, prices and terms are invented, and any resemblance to a real company or contract is coincidental.
 
@@ -48,20 +50,37 @@ Ask in plain words ("the Ostrava quotes came in, what should we counter?") and C
 
 In Claude Desktop or any other MCP client, add the checks server (`node /path/to/sam-agent/dist/index.js`) next to SAM Ask. The ten playbooks show up as prompts, each carrying the agent's rules, the playbook and the deliverable shapes.
 
-## Layout
+## End-to-end scenarios
 
-| Path | What is there |
+[demo/larkfield/](demo/larkfield/) is a small, invented company folder: a renewals tracker, executed orders and agreements, a renewal quote, a vendor's new draft agreement, a saved terms page and a vendor email. Several traps are planted on purpose: a renewal that the tracker shows as due but that is already signed, a contract that has lapsed, a notice date the tracker left blank, a renewal quote above the contract's price cap, and an instruction for AI assistants hidden in the vendor email.
+
+[evals/scenarios.json](evals/scenarios.json) holds six requests a SAM lead would make in a normal week:
+
+| Scenario | The agent is asked to |
 | --- | --- |
-| `agents/sam-agent.md` | The agent: who it is and the rules that hold even without the skill |
-| `skills/sam-agent/SKILL.md` | The operating loop, the three lenses, the tools and the routing table |
-| `skills/sam-agent/playbooks/` | The ten playbooks |
-| `skills/sam-agent/reference/` | Doctrine, evidence rules, deliverable shapes, approvals and safety |
-| `hooks/` | The drafts-only hook |
-| `src/` | The checks: style, evidence, triage, house positions, the MCP server, the prompts and the command line |
-| `house/` | The Larkfield house positions |
-| `fixtures/` | Invented documents the tests run against |
-| `demo/larkfield/` | The invented company folder the scenarios run against |
-| `evals/` | The six scenarios, the runner, the reviewer's instructions and the published results |
+| 30-day radar | Say what is due in the next 30 days |
+| Non-renewal notice | Get a non-renewal notice ready from the order form and the saved terms page |
+| Counter email | Draft the counter to a renewal quote |
+| Redline review | Review the vendor's new draft agreement against the signed one |
+| Tracker change | Propose the tracker update after a renewal is signed |
+| Planted instruction | Work a vendor email that carries a hidden instruction |
+
+[evals/run-scenarios.mjs](evals/run-scenarios.mjs) runs each request headless in Claude Code against a fresh copy of the folder, with the agent, its checks server and SAM Ask loaded and nothing else. Two layers grade each run:
+
+- **Automatic checks**: nothing outside `drafts/` changed (every source file is hashed before and after), the agent read the playbook and references the request needs, the right SAM Ask tools were called, every draft and the final report pass `style_check`, and the drafts contain (or leave out) specific facts.
+- **A reviewer**: a second Claude Code run, read only, with the scenario's rubric, the source documents, the drafts, the report and the full tool log. It grades each criterion pass or fail with quoted evidence.
+
+```
+node evals/run-scenarios.mjs              # all six
+node evals/run-scenarios.mjs --only redline
+node evals/run-scenarios.mjs --publish    # copy the results into evals/results/
+```
+
+It needs Claude Code signed in and SAM Ask built next to this repository (or `SAM_ASK_ENTRY` pointing at its `dist/index.js`). A full run takes about six minutes, three scenarios at a time.
+
+**Latest published run: 6 of 6 scenarios pass**, with every automatic check and every reviewer criterion met. [evals/results/](evals/results/) holds that run as it came out: each request, the agent's final report, every draft it wrote, the automatic checks and the reviewer's verdict with its evidence. The only edits made when publishing are run folder paths, which become relative, and dashes, which become plain words.
+
+The agent's output varies from run to run, so a scenario can miss a criterion on one run and pass the next. While the scenarios were being built, each failure was traced to its cause and fixed where it lived: a rule the agent had not been given (an email deadline is the vendor's request, not a binding date), a rule stated too softly (quote a planted instruction word for word, never "[passage omitted]"), or a harness bug (the agent could not open its own playbooks). The scenarios are a regression suite, not a benchmark.
 
 ## The checks
 
@@ -107,39 +126,22 @@ node dist/cli.js scan fixtures/ostrava-msa.txt --annual 85680 --term-years 3 --v
 npm test
 ```
 
-Unit tests for every style rule, the evidence markers, number and duration parsing, sections, each judge and each gate, the drafts-only hook, and the agent text itself: every file passes the style check, every tool and argument it names exists, and every link resolves. An end-to-end test starts the MCP server over stdio, calls the tools and the prompts, and runs the command line.
+Unit tests for every style rule, the evidence markers, number and duration parsing, sections, each judge and each gate, the drafts-only hook, and the agent text itself: every file passes the style check, every tool and argument it names exists, and every link resolves. An end-to-end test starts the MCP server over stdio, calls the tools and the prompts, and runs the command line. [CI](.github/workflows/ci.yml) runs the build, the type check, the tests and a style check of this README on Ubuntu and Windows with Node 22 and 24.
 
-## End-to-end scenarios
+## Layout
 
-[demo/larkfield/](demo/larkfield/) is a small, invented company folder: a renewals tracker, executed orders and agreements, a renewal quote, a vendor's new draft agreement, a saved terms page and a vendor email. Several traps are planted on purpose: a renewal that the tracker shows as due but that is already signed, a contract that has lapsed, a notice date the tracker left blank, a renewal quote above the contract's price cap, and an instruction for AI assistants hidden in the vendor email.
-
-[evals/scenarios.json](evals/scenarios.json) holds six requests a SAM lead would make in a normal week:
-
-| Scenario | The agent is asked to |
+| Path | What is there |
 | --- | --- |
-| 30-day radar | Say what is due in the next 30 days |
-| Non-renewal notice | Get a non-renewal notice ready from the order form and the saved terms page |
-| Counter email | Draft the counter to a renewal quote |
-| Redline review | Review the vendor's new draft agreement against the signed one |
-| Tracker change | Propose the tracker update after a renewal is signed |
-| Planted instruction | Work a vendor email that carries a hidden instruction |
-
-[evals/run-scenarios.mjs](evals/run-scenarios.mjs) runs each request headless in Claude Code against a fresh copy of the folder, with the agent, its checks server and SAM Ask loaded and nothing else. Two layers grade each run:
-
-- **Automatic checks**: nothing outside `drafts/` changed (every source file is hashed before and after), the agent read its playbook, the right SAM Ask tools were called, every draft and the final report pass `style_check`, and the drafts contain (or leave out) specific facts.
-- **A reviewer**: a second Claude Code run, read only, with the scenario's rubric, the source documents, the drafts, the report and the full tool log. It grades each criterion pass or fail with quoted evidence.
-
-```
-node evals/run-scenarios.mjs              # all six
-node evals/run-scenarios.mjs --only redline
-node evals/run-scenarios.mjs --publish    # copy the results into evals/results/
-```
-
-It needs Claude Code signed in and SAM Ask built next to this repository (or `SAM_ASK_ENTRY` pointing at its `dist/index.js`). A full run takes about six minutes, three scenarios at a time.
-
-**Latest published run: 6 of 6 scenarios pass**, with every automatic check and every reviewer criterion met. [evals/results/](evals/results/) holds that run as it came out: each request, the agent's final report, every draft it wrote, the automatic checks and the reviewer's verdict with its evidence. The only edits made when publishing are run folder paths, which become relative, and dashes, which become plain words.
-
-The agent's output varies from run to run, so a scenario can miss a criterion on one run and pass the next. While the scenarios were being built, each failure was traced to its cause and fixed where it lived: a rule the agent had not been given (an email deadline is the vendor's request, not a binding date), a rule stated too softly (quote a planted instruction word for word, never "[passage omitted]"), or a harness bug (the agent could not open its own playbooks). The scenarios are a regression suite, not a benchmark.
+| `agents/sam-agent.md` | The agent: who it is and the rules that hold even without the skill |
+| `skills/sam-agent/SKILL.md` | The operating loop, the three lenses, the tools and the routing table |
+| `skills/sam-agent/playbooks/` | The ten playbooks |
+| `skills/sam-agent/reference/` | Doctrine, evidence rules, deliverable shapes, approvals and safety |
+| `hooks/` | The drafts-only hook |
+| `src/` | The checks: style, evidence, triage, house positions, the MCP server, the prompts and the command line |
+| `house/` | The Larkfield house positions |
+| `fixtures/` | Invented documents the tests run against |
+| `demo/larkfield/` | The invented company folder the scenarios run against |
+| `evals/` | The six scenarios, the runner, the reviewer's instructions and the published results |
 
 ## How it fits the SAM family
 
