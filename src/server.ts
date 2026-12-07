@@ -5,6 +5,7 @@
 import { McpServer } from "@modelcontextprotocol/server";
 import * as z from "zod";
 import type { House } from "./house.ts";
+import { registerPrompts } from "./prompts.ts";
 import { checkStyle } from "./style.ts";
 import { contractScan } from "./triage.ts";
 
@@ -56,7 +57,7 @@ export function createServer(house: House): McpServer {
         "you show it: fix every fail, and fix or knowingly keep every warning. Run contract_scan on the text of a " +
         "vendor contract, quote or order form as a first pass, then read every flagged passage and the rest of " +
         "the document yourself before you write a redline. house_positions returns the standard positions the " +
-        "scan compares against. These tools only read.",
+        "scan compares against. These tools only read. The ten SAM Agent playbooks are offered as prompts.",
     },
   );
 
@@ -168,6 +169,8 @@ export function createServer(house: House): McpServer {
       return ok({ company, owners, gates, positions, values });
     },
   );
+
+  registerPrompts(server);
 
   return server;
 }

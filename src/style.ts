@@ -132,9 +132,21 @@ function closeIsAllowed(lines: string[]): boolean {
   return isName(last) && goodEnding(before);
 }
 
+/** Memo mode: fenced code blocks are commands and samples, not prose. Blank them, keeping line numbers. */
+function blankCodeBlocks(lines: string[]): string[] {
+  let inFence = false;
+  return lines.map((l) => {
+    if (/^\s*(```|~~~)/.test(l)) {
+      inFence = !inFence;
+      return "";
+    }
+    return inFence ? "" : l;
+  });
+}
+
 export function checkStyle(text: string, mode: StyleMode): StyleResult {
   if (mode !== "email" && mode !== "memo") throw new Error('mode must be "email" or "memo"');
-  const body: Body = mode === "email" ? emailBody(text) : { start: 0, lines: text.split(/\r?\n/) };
+  const body: Body = mode === "email" ? emailBody(text) : { start: 0, lines: blankCodeBlocks(text.split(/\r?\n/)) };
   const fails: StyleFinding[] = [];
   const warnings: StyleFinding[] = [];
   const add = (severity: "fail" | "warn", rule: string, line: number, found: string, message: string) =>

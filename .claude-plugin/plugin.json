@@ -1,0 +1,15 @@
+{
+  "name": "sam-agent",
+  "version": "0.1.0",
+  "description": "SAM Agent: a software renewals and contract negotiation agent with ten playbooks, a style check, contract triage against a house positions file, and a hook that keeps its writes in the drafts folder. Pair it with SAM Ask for the deal math.",
+  "author": { "name": "Connor Fray" },
+  "repository": "https://github.com/connorfray/sam-agent",
+  "license": "MIT",
+  "keywords": ["software asset management", "renewals", "procurement", "negotiation", "contracts"],
+  "mcpServers": {
+    "sam-agent-checks": {
+      "command": "node",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/dist/index.js"]
+    }
+  }
+}

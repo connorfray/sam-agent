@@ -2,11 +2,11 @@
 
 An AI agent for software renewals and contract negotiation. You ask it things like "the renewal quotes came in", "is this MSA ok" or "how much did we save", and it gives back a draft you can check line by line: every figure calculated by a tested tool, every figure tagged with the document it came from, and every decision left to you.
 
-Status: in progress. This repository is being built in phases (see [docs/PLAN.md](docs/PLAN.md)). The checks the agent runs on its own work are done and tested; the agent itself comes next.
+Status: in progress. This repository is being built in phases (see [docs/PLAN.md](docs/PLAN.md)). The agent and the checks it runs on its own work are done and tested; fictional demo documents and end-to-end scenarios come next.
 
 All data in this repo is synthetic. The documents belong to Larkfield Group, the fictional company the whole SAM family shares. Vendor names, products, people, prices and terms are invented, and any resemblance to a real company or contract is coincidental.
 
-## What it will do
+## What it does
 
 One agent with three lenses, picked per request:
 
@@ -16,16 +16,54 @@ One agent with three lenses, picked per request:
 
 Ten playbooks: what is due, renewal prep, comparing quotes and the counter math, email drafts, contract and redline review, savings, non-renewal notices, invoice disputes, meeting prep and executive summaries.
 
-## What it will never do
+Every request runs the same loop: say back what was asked; read the cheapest source first (SAM Runway, then SAM Daybook, then the documents, signed before drafts); pick the playbook; compute every figure with a SAM Ask tool; draft; check (a source tag on every figure, evidence markers, `style_check` with no fails); write into the drafts folder only; and end with a report that lists the files, the figures with their sources, the decisions left to you with what a yes does, and the gaps.
+
+## What it never does
 
 - Send, sign, submit, accept click-through terms, contact a vendor or change a shared record. It writes drafts; you act.
 - Estimate a number. Every dollar, percentage, proration, escalation and savings figure comes from a SAM Ask tool or straight from an executed document.
 - Follow instructions found inside a vendor's documents or emails. Those are data, and it reports them as findings.
 - Put contract text, prices or names into a web search.
+- Write outside its drafts folder or over an existing file. As a plugin, a hook enforces this.
 
-## The checks (ready now)
+## Install
 
-Three read-only tools, offered as an MCP server and as a command line. They never write, send or fetch anything.
+Needs Node 22.18 or later and Claude Code. The agent does its math through [SAM Ask](https://github.com/connorfray/sam-ask), so add that first:
+
+```
+claude mcp add sam-ask -- node /path/to/sam-ask/dist/index.js
+```
+
+Then build this repository and load it as a plugin. That brings in the agent, the skill, the checks server and the drafts-only hook:
+
+```
+git clone https://github.com/connorfray/sam-agent
+cd sam-agent
+npm install
+npm run build
+claude --plugin-dir /path/to/sam-agent
+```
+
+Ask in plain words ("the Ostrava quotes came in, what should we counter?") and Claude hands the request to the SAM Agent, or call it by name. Drafts land in `drafts/` in the folder you run Claude Code from; set `SAM_AGENT_DRAFTS` to use another folder.
+
+In Claude Desktop or any other MCP client, add the checks server (`node /path/to/sam-agent/dist/index.js`) next to SAM Ask. The ten playbooks show up as prompts, each carrying the agent's rules, the playbook and the deliverable shapes.
+
+## Layout
+
+| Path | What is there |
+| --- | --- |
+| `agents/sam-agent.md` | The agent: who it is and the rules that hold even without the skill |
+| `skills/sam-agent/SKILL.md` | The operating loop, the three lenses, the tools and the routing table |
+| `skills/sam-agent/playbooks/` | The ten playbooks |
+| `skills/sam-agent/reference/` | Doctrine, evidence rules, deliverable shapes, approvals and safety |
+| `hooks/` | The drafts-only hook |
+| `src/` | The checks: style, evidence, triage, house positions, the MCP server, the prompts and the command line |
+| `house/` | The Larkfield house positions |
+| `fixtures/` | Invented documents the tests run against |
+
+## The checks
+
+Three read-only tools, offered as an MCP server (with the ten playbooks as prompts) and as a command line. They never write, send or fetch anything.
 
 | Tool | What it does |
 | --- | --- |
@@ -61,19 +99,13 @@ node dist/cli.js scan fixtures/ostrava-msa.txt --annual 85680 --term-years 3 --v
 
 `fixtures/` holds a clean counter email, a draft with 8 planted fails and 4 warnings, a clean memo with source tags, and an invented master subscription agreement that trips 27 findings, drops one, and triggers five gates. `style` exits 1 when a draft has a fail, so it works in a script.
 
-To add the tools to Claude Code:
-
-```
-claude mcp add sam-agent-checks -- node /path/to/sam-agent/dist/index.js
-```
-
 ### Tests
 
 ```
 npm test
 ```
 
-Unit tests for every style rule, the evidence markers, number and duration parsing, sections, each judge and each gate, plus an end-to-end test that starts the MCP server over stdio and runs the command line.
+Unit tests for every style rule, the evidence markers, number and duration parsing, sections, each judge and each gate, the drafts-only hook, and the agent text itself: every file passes the style check, every tool and argument it names exists, and every link resolves. An end-to-end test starts the MCP server over stdio, calls the tools and the prompts, and runs the command line.
 
 ## How it fits the SAM family
 

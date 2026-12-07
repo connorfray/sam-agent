@@ -129,6 +129,15 @@ describe("style check: rules in both modes", () => {
     assert.deepEqual(rules(checkStyle(p, "memo").warnings), ["same-length-sentences"]);
   });
 
+  test("fenced code blocks are skipped in a memo, and line numbers still count them", () => {
+    const r = checkStyle("Run this:\n\n```\nclaude mcp add x -- node $5,000 robust\n```\n\nWe can leverage it.", "memo");
+    assert.deepEqual(
+      r.fails.map((f) => [f.rule, f.line]),
+      [["leverage", 7]],
+    );
+    assert.equal(r.warnings.length, 0);
+  });
+
   test("bad mode throws", () => {
     assert.throws(() => checkStyle("x", "letter" as "email"), /mode must be/);
   });

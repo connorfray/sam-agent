@@ -7,7 +7,7 @@ Each phase is committed and checked before the next one starts.
 | 0 (done) | Repository skeleton and this plan | sam-agent |
 | 1 (done) | Deal math as tools: option comparison (deltas, unit-rate continuity, reduction penalty, multi-year lock versus serial escalation, break-even escalation, longer-term-rate anchors, stale quotes, printed totals that do not recompute), the stay test, not-to-exceed sizing, proration conventions with back-solve, escalation schedules, savings with a fiscal-year split. Golden cases built from invented Larkfield numbers. | SAM Ask |
 | 2 (done) | Plain-English style check, evidence markers (Validated, Candidate, Conflicting, gap, OCR verify), contract triage rules read from a house positions file (filled in for Larkfield), approval gates, as an MCP server and a command line | sam-agent |
-| 3 | The agent: operating loop, the ten playbooks, the three lenses, the approval protocol and the final report shape, as a Claude Code agent and skill, plus MCP prompts for Claude Desktop | sam-agent |
+| 3 (done) | The agent: operating loop, the ten playbooks, the three lenses, the approval protocol and the final report shape, as a Claude Code agent and skill, plus MCP prompts for Claude Desktop and a hook that keeps writes in the drafts folder, packaged as a Claude Code plugin | sam-agent |
 | 4 | Fictional Larkfield quotes and contracts, and end-to-end scenarios (radar, notice letter, counter email, redline review, tracker change proposal, an injection attempt) judged by a reviewer agent | sam-agent |
 | 5 | README, a section on the SAM family landing page, CI | sam-agent, sam-family-site |
 

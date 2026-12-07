@@ -63,6 +63,27 @@ describe("server over stdio", () => {
     assert.ok(s.positions["auto-renew"]);
   });
 
+  test("offers the ten playbooks as prompts", async () => {
+    const { prompts } = await client.listPrompts();
+    assert.deepEqual(prompts.map((p) => p.name).sort(), [
+      "compare_and_counter",
+      "contract_review",
+      "email_draft",
+      "executive_summary",
+      "invoice_dispute",
+      "meeting_prep",
+      "notice_letter",
+      "renewal_prep",
+      "savings",
+      "what_is_due",
+    ]);
+    const got = await client.getPrompt({ name: "notice_letter", arguments: { request: "We are leaving Ostrava AI." } });
+    const first = got.messages[0]?.content as { type: string; text: string };
+    assert.equal(first.type, "text");
+    assert.match(first.text, /# P7 Non-renewal or termination notice/);
+    assert.match(first.text, /We are leaving Ostrava AI\.$/);
+  });
+
   test("a bad argument comes back as a tool error", async () => {
     const result = await client.callTool({ name: "style_check", arguments: { text: "x", mode: "letter" } });
     assert.equal(result.isError, true);
