@@ -1,6 +1,6 @@
 # SAM Agent
 
-An AI agent for software renewals and contract negotiation. You ask it things like "the renewal quotes came in", "is this MSA ok" or "how much did we save", and it gives back a draft you can check line by line: every figure calculated by a tested tool, every figure tagged with the document it came from, and every decision left to you.
+An AI agent for software renewals, contract negotiation and budget tie-outs. You ask it things like "the renewal quotes came in", "is this MSA ok", "how much did we save" or "tie out the budget", and it gives back a draft you can check line by line: every figure calculated by a tested tool, every figure tagged with the document it came from, and every decision left to you.
 
 Status: working and tested. It was built in phases (see [docs/PLAN.md](docs/PLAN.md)), and CI runs the build, the type check and the tests on every push.
 
@@ -18,7 +18,7 @@ One agent with three lenses, picked per request:
 
 Eleven playbooks: what is due, renewal prep, comparing quotes and the counter math, email drafts, contract and redline review, savings, non-renewal notices, invoice disputes, meeting prep, executive summaries and budget tie-outs.
 
-Every request runs the same loop: say back what was asked; read the cheapest source first (SAM Runway, then SAM Daybook, then the documents, signed before drafts); pick the playbook; compute every figure with a SAM Ask tool; draft; check (a source tag on every figure, evidence markers, `style_check` with no fails); write into the drafts folder only; and end with a report that lists the files, the figures with their sources, the decisions left to you with what a yes does, and the gaps.
+Every request runs the same loop: say back what was asked; read the cheapest source first (SAM Runway, then SAM Daybook, then the documents, signed before drafts); pick the playbook; compute every figure with a SAM Ask tool or one of its own checks tools; draft; check (a source tag on every figure, evidence markers, `style_check` with no fails); write into the drafts folder only; and end with a report that lists the files, the figures with their sources, the decisions left to you with what a yes does, and the gaps.
 
 ## What it never does
 
@@ -92,8 +92,8 @@ Five read-only tools, offered as an MCP server (with the eleven playbooks as pro
 | `style_check` | Checks an email or memo against a short house style: no em dashes, no filler from a cut list, no warm-up openers, exact figures instead of ranges, a percentage always paired with its dollars, dates a reader can act on, and an allowed close. In memo mode it also checks that every dollar figure carries a source tag and counts the evidence markers. Fails block a draft; warnings get read. |
 | `contract_scan` | First-pass triage of a vendor contract, quote or order form. 28 rules flag the sentences worth reading (auto-renewal, renewal price increases, terms by URL, AI use of customer data, breach notice, liability caps, audit multipliers and more), each with severity, owner, section, line, the quoted sentence and the house position. Judges read the numbers in each sentence and drop hits that already meet the house position ("net 45" when the house wants net 30). Agreements also get checked for missing terms, and the deal values you pass decide which approval gates apply. |
 | `house_positions` | The company's standard positions, owners and approval thresholds, so a redline quotes the house rule instead of inventing one. |
-| `budget_actuals` | Actuals by budget line and month, from the budget and the journal line detail saved as CSV. Totals by budget line, by category, cost center and ledger account, and by period, with a check row that must read zero. Spend on the budget's codes but on no line's combination, and spend off the budget's codes, is reported, never dropped. Lines that share every cost code each show the full amount and say so. Open months are marked. |
-| `po_tieout` | Purchase orders matched to budget lines for one fiscal year. Each line gets a suggested PO and a status (Strong, Likely, Possible, No PO found, No vendor named, No PO expected, Offset line) with the reason, from supplier names normalized for legal suffixes, dots, hyphens and a dropped letter, products named in PO descriptions (resellers and renamed suppliers), the line's cost codes and the invoices. It flags a PO on several lines, shared cost codes, invoice lines naming several POs, spend on another project, a vendor's PO on another cost center, open POs that tie to no line, old POs still open, and text addressed to an AI assistant. Every suggestion is a proposal for a person to confirm. |
+| `budget_actuals` | Actuals by budget line and month, from the budget and the journal line detail saved as CSV. Totals by budget line, by category, cost center and ledger account, and by period, with a check row that must read zero. Spend on the budget's codes but on no line's combination, and spend off the budget's codes, is reported, never dropped. Each line shows what is left of its budget. Lines that share every cost code each show the full amount, say so, and show what is left of their combined budget instead. Open months are marked. |
+| `po_tieout` | Purchase orders matched to budget lines for one fiscal year. Each line gets a suggested PO and a status (Strong, Likely, Possible, No PO found, No vendor named, No PO expected, Offset line) with the reason, from supplier names normalized for legal suffixes, dots, hyphens and a dropped letter, products named in PO descriptions (resellers and renamed suppliers), the line's cost codes and the invoices. Each suggestion says how far into the fiscal year the PO's service runs, so a line whose PO stops early shows up before the money runs out. It flags a PO on several lines, shared cost codes, invoice lines naming several POs, spend on another project, a vendor's PO on another cost center, open POs that tie to no line, old POs still open, and text addressed to an AI assistant. Every suggestion is a proposal for a person to confirm. |
 
 Evidence markers, used in every memo, matrix and log the agent writes:
 
@@ -135,7 +135,7 @@ node dist/cli.js tieout --budget fixtures/finance/budget.csv --actuals fixtures/
 npm test
 ```
 
-Unit tests for every style rule, the evidence markers, number and duration parsing, sections, each judge and each gate, the CSV reader, name matching, every tie-out total, status and flag against figures worked out by hand, the drafts-only hook, and the agent text itself: every file passes the style check, every tool and argument it names exists, and every link resolves. An end-to-end test starts the MCP server over stdio, calls the tools and the prompts, and runs the command line. [CI](.github/workflows/ci.yml) runs the build, the type check, the tests and a style check of this README on Ubuntu and Windows with Node 22 and 24.
+Unit tests for every style rule, the evidence markers, number and duration parsing, sections, each judge and each gate, the CSV reader, name matching, every tie-out total, status and flag against figures worked out by hand, the demo finance exports (the generator must reproduce them byte for byte, and every planted case is pinned), the drafts-only hook, and the agent text itself: every file passes the style check, every tool and argument it names exists, and every link resolves. An end-to-end test starts the MCP server over stdio, calls the tools and the prompts, and runs the command line. [CI](.github/workflows/ci.yml) runs the build, the type check, the tests and a style check of this README on Ubuntu and Windows with Node 22 and 24.
 
 ## Layout
 
@@ -156,7 +156,7 @@ Unit tests for every style rule, the evidence markers, number and duration parsi
 
 - **SAM Ask** holds the deal math as MCP tools, so the agent asks and the tools calculate.
 - **SAM Runway** and **SAM Daybook** are where it reads titles, dates and notes, read only.
-- **SAM Agent** (this repo) is the agent itself: instructions, playbooks, a house positions file, demo documents and end-to-end tests.
+- **SAM Agent** (this repo) is the agent itself: instructions, playbooks, the checks tools, a house positions file, finance settings, demo documents and end-to-end tests.
 
 ## License
 

@@ -12,7 +12,7 @@ Each phase is committed and checked before the next one starts.
 | 5 (done) | README, a section on the SAM family landing page, CI | sam-agent, sam-family-site |
 | 6a (done) | Budget tie-out tools: actuals by budget line and period, and purchase orders matched to budget lines, read from ERP exports saved as CSV, with a finance settings file and golden tests | sam-agent |
 | 6b (done) | The budget tie-out playbook, invented Larkfield budget, actuals and purchase order files with planted traps, and a seventh scenario | sam-agent |
-| 6c | README and landing page updates for the Finance lens | sam-agent, sam-family-site |
+| 6c (done) | README and landing page updates for the Finance lens | sam-agent, sam-family-site |
 
 ## Phase 6 design: budget tie-out
 
