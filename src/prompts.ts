@@ -8,7 +8,8 @@ import type { McpServer } from "@modelcontextprotocol/server";
 import * as z from "zod";
 
 const ROOT = new URL("../", import.meta.url);
-const read = (path: string) => readFileSync(new URL(path, ROOT), "utf8");
+/** Line endings are normalized, so a Windows checkout with CRLF gives the same prompts. */
+const read = (path: string) => readFileSync(new URL(path, ROOT), "utf8").replace(/\r\n/g, "\n");
 
 export interface Playbook {
   /** Prompt name, for example "renewal_prep". */

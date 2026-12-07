@@ -13,7 +13,8 @@ import { PLAYBOOKS, agentRules, promptText } from "../src/prompts.ts";
 import { checkStyle } from "../src/style.ts";
 
 const root = fileURLToPath(new URL("../", import.meta.url));
-const read = (p: string) => readFileSync(join(root, p), "utf8");
+// A Windows checkout may have CRLF line endings; the checks read the text as LF.
+const read = (p: string) => readFileSync(join(root, p), "utf8").replace(/\r\n/g, "\n");
 const skillDir = "skills/sam-agent";
 const markdown = [
   "agents/sam-agent.md",
