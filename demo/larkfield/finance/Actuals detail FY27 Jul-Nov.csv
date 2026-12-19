@@ -32,7 +32,7 @@ Accounting Date,Journal Number,Journal Source,Journal Memo,Line Memo,Ledger Acco
 7/21/2026,EX-5208,Expense Report,Expense report,Conference fee,6400:Travel,CC130,PG10,PJ1300,,SUMMIT HALL EVENTS,,,Travel (SC04),330.00,0.00,330.00
 7/22/2026,EX-5203,Expense Report,Expense report,Hotel,6400:Travel,CC120,PG10,PJ1200,,HARBOR POINT HOTEL,,,Travel (SC04),228.00,0.00,228.00
 7/22/2026,EX-5212,Expense Report,Expense report,Airfare,6400:Travel,CC140,PG10,PJ1400,,NORTHWIND AIR,,,Travel (SC04),437.00,0.00,437.00
-7/24/2026,PC-202607,Card Statement,Purchasing card statement,App purchase,6100:Software Subscriptions,CC110,PG10,PJ1107,,NOTEWISE,,,Software Subscription (SC01),169.00,0.00,169.00
+7/24/2026,PC-202607,Card Statement,Purchasing card statement,App purchase,6100:Software Subscriptions,CC110,PG10,PJ1107,,NIBWORTH,,,Software Subscription (SC01),169.00,0.00,169.00
 7/24/2026,PC-202607,Card Statement,Purchasing card statement,App purchase,6100:Software Subscriptions,CC110,PG10,PJ1107,,TOOLBENCH STORE,,,Software Subscription (SC01),21.00,0.00,21.00
 7/26/2026,EX-5201,Expense Report,Expense report,Taxi,6400:Travel,CC110,PG10,PJ1100,,CITYLOOP CABS,,,Travel (SC04),47.00,0.00,47.00
 7/26/2026,EX-5202,Expense Report,Expense report,Taxi,6400:Travel,CC110,PG10,PJ1100,,CITYLOOP CABS,,,Travel (SC04),61.00,0.00,61.00
@@ -82,7 +82,7 @@ Accounting Date,Journal Number,Journal Source,Journal Memo,Line Memo,Ledger Acco
 8/24/2026,PC-202608,Card Statement,Purchasing card statement,App purchase,6100:Software Subscriptions,CC110,PG10,PJ1107,,PIXELRY,,,Software Subscription (SC01),70.00,0.00,70.00
 8/25/2026,EX-5218,Expense Report,Expense report,Airfare,6400:Travel,CC110,PG10,PJ1100,,NORTHWIND AIR,,,Travel (SC04),510.00,0.00,510.00
 8/26/2026,EX-5227,Expense Report,Expense report,Rail fare,6400:Travel,CC140,PG10,PJ1400,,LAKELINE RAIL,,,Travel (SC04),201.00,0.00,201.00
-8/26/2026,PC-202608,Card Statement,Purchasing card statement,App purchase,6100:Software Subscriptions,CC110,PG10,PJ1107,,NOTEWISE,,,Software Subscription (SC01),45.00,0.00,45.00
+8/26/2026,PC-202608,Card Statement,Purchasing card statement,App purchase,6100:Software Subscriptions,CC110,PG10,PJ1107,,NIBWORTH,,,Software Subscription (SC01),45.00,0.00,45.00
 8/27/2026,EX-5224,Expense Report,Expense report,Conference fee,6400:Travel,CC130,PG10,PJ1300,,SUMMIT HALL EVENTS,,,Travel (SC04),324.00,0.00,324.00
 8/31/2026,AP-30108,Supplier Invoice,Apexline staff Aug 2026,,6200:Professional Services,CC120,PG20,PJ1203,APEXLINE STAFFING INC,,4500-2370,AX-0831,Consulting Services (SC02),"8,000.00",0.00,"8,000.00"
 8/31/2026,IC-202608,Internal Charge,IT recharge Aug 2026,Service desk labor,6300:Internal Charges,CC120,PG10,PJ1200,,,,,Internal Recharge (SC03),900.00,0.00,900.00

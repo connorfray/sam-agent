@@ -29,7 +29,7 @@ All printed totals recompute and no option is stale [SAM Ask compare_options].
 
 Anchor on Option C's rate for a 3-year term: $85,680 a year, $257,040 for the term, $2,520 under Option B over the term [SAM Ask compare_options, anchors]. Fallback: Option B as quoted, $259,560 [Quote OQ-4410 p.2]. Do not accept Option A at $88,200 [Quote OQ-4410 p.1]; it breaks the cap.
 
-## Paper
+## Contract
 
 The executed MSA of December 15, 2023 continues while any order form is in effect [MSA 2023 §2.1] and changes need a signed amendment [MSA 2023 §9.4]. Renew on a new order form under it. The vendor draft loses these protections, among others [SAM Agent checks contract_scan: 9 High, 14 Med, 3 Low]:
 

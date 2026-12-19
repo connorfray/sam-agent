@@ -283,7 +283,7 @@ for (const m of MONTHS) {
 }
 
 // Card purchases on the small tools line.
-const merchants = ["FIELDKIT APPS", "TOOLBENCH STORE", "PIXELRY", "NOTEWISE"];
+const merchants = ["FIELDKIT APPS", "TOOLBENCH STORE", "PIXELRY", "NIBWORTH"];
 for (const m of MONTHS) {
   const n = m === "2026-11" ? 1 : 4;
   for (let i = 0; i < n; i++) {
